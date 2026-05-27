@@ -1,0 +1,216 @@
+{
+  "main": [
+    {
+      "label": "Início",
+      "href": "index.html"
+    },
+    {
+      "label": "Caminhos",
+      "href": "caminhos.html"
+    },
+    {
+      "label": "Sistemas",
+      "href": "sistemas.html"
+    },
+    {
+      "label": "Ficha Grimório",
+      "href": "ficha.html"
+    }
+  ],
+  "arcanos": [
+    {
+      "id": "tolo",
+      "label": "0 — O Tolo",
+      "href": "arcano.html?id=tolo",
+      "tema": "theme-tolo"
+    },
+    {
+      "id": "mago",
+      "label": "I — O Mago",
+      "href": "arcano.html?id=mago",
+      "tema": "theme-mago"
+    },
+    {
+      "id": "sacerdotisa",
+      "label": "II — A Sacerdotisa",
+      "href": "arcano.html?id=sacerdotisa",
+      "tema": "theme-sacerdotisa"
+    },
+    {
+      "id": "imperatriz",
+      "label": "III — A Imperatriz",
+      "href": "arcano.html?id=imperatriz",
+      "tema": "theme-imperatriz"
+    },
+    {
+      "id": "imperador",
+      "label": "IV — O Imperador",
+      "href": "arcano.html?id=imperador",
+      "tema": "theme-imperador"
+    },
+    {
+      "id": "hierofante",
+      "label": "V — O Hierofante",
+      "href": "arcano.html?id=hierofante",
+      "tema": "theme-hierofante"
+    },
+    {
+      "id": "enamorados",
+      "label": "VI — Os Enamorados",
+      "href": "arcano.html?id=enamorados",
+      "tema": "theme-enamorados"
+    },
+    {
+      "id": "carruagem",
+      "label": "VII — A Carruagem",
+      "href": "arcano.html?id=carruagem",
+      "tema": "theme-carruagem"
+    },
+    {
+      "id": "justica",
+      "label": "VIII — A Justiça",
+      "href": "arcano.html?id=justica",
+      "tema": "theme-justica"
+    },
+    {
+      "id": "eremita",
+      "label": "IX — O Eremita",
+      "href": "arcano.html?id=eremita",
+      "tema": "theme-eremita"
+    },
+    {
+      "id": "roda-da-fortuna",
+      "label": "X — A Roda da Fortuna",
+      "href": "arcano.html?id=roda-da-fortuna",
+      "tema": "theme-roda"
+    },
+    {
+      "id": "forca",
+      "label": "XI — A Força",
+      "href": "arcano.html?id=forca",
+      "tema": "theme-forca"
+    },
+    {
+      "id": "enforcado",
+      "label": "XII — O Enforcado",
+      "href": "arcano.html?id=enforcado",
+      "tema": "theme-enforcado"
+    },
+    {
+      "id": "morte",
+      "label": "XIII — A Morte",
+      "href": "arcano.html?id=morte",
+      "tema": "theme-morte"
+    },
+    {
+      "id": "temperanca",
+      "label": "XIV — A Temperança",
+      "href": "arcano.html?id=temperanca",
+      "tema": "theme-temperanca"
+    },
+    {
+      "id": "diabo",
+      "label": "XV — O Diabo",
+      "href": "arcano.html?id=diabo",
+      "tema": "theme-diabo"
+    },
+    {
+      "id": "torre",
+      "label": "XVI — A Torre",
+      "href": "arcano.html?id=torre",
+      "tema": "theme-torre"
+    },
+    {
+      "id": "estrela",
+      "label": "XVII — A Estrela",
+      "href": "arcano.html?id=estrela",
+      "tema": "theme-estrela"
+    },
+    {
+      "id": "lua",
+      "label": "XVIII — A Lua",
+      "href": "arcano.html?id=lua",
+      "tema": "theme-lua"
+    },
+    {
+      "id": "sol",
+      "label": "XIX — O Sol",
+      "href": "arcano.html?id=sol",
+      "tema": "theme-sol"
+    },
+    {
+      "id": "julgamento",
+      "label": "XX — O Julgamento",
+      "href": "arcano.html?id=julgamento",
+      "tema": "theme-julgamento"
+    },
+    {
+      "id": "mundo",
+      "label": "XXI — O Mundo",
+      "href": "arcano.html?id=mundo",
+      "tema": "theme-mundo"
+    }
+  ],
+  "sistemas": [
+    {
+      "id": "manual-orientacoes",
+      "label": "Manual de Orientações",
+      "href": "sistema.html?id=manual-orientacoes",
+      "tema": "theme-arcane"
+    },
+    {
+      "id": "combate",
+      "label": "Sistema de Combate",
+      "href": "sistema.html?id=combate",
+      "tema": "theme-combate"
+    },
+    {
+      "id": "horror-sanidade",
+      "label": "Sistema de Horror e Sanidade",
+      "href": "sistema.html?id=horror-sanidade",
+      "tema": "theme-horror"
+    },
+    {
+      "id": "equipamentos-reliquias",
+      "label": "Sistema de Equipamento e Relíquias",
+      "href": "sistema.html?id=equipamentos-reliquias",
+      "tema": "theme-reliquias"
+    },
+    {
+      "id": "rituais-magia",
+      "label": "Sistema de Rituais e Magia Expandida",
+      "href": "sistema.html?id=rituais-magia",
+      "tema": "theme-rituais"
+    },
+    {
+      "id": "investigacao-pistas",
+      "label": "Sistema de Investigação e Pistas",
+      "href": "sistema.html?id=investigacao-pistas",
+      "tema": "theme-investigacao"
+    },
+    {
+      "id": "sonhos-pactos",
+      "label": "Sistema de Sonhos e Pactos",
+      "href": "sistema.html?id=sonhos-pactos",
+      "tema": "theme-sonhos"
+    },
+    {
+      "id": "guia-arcanos",
+      "label": "Guia dos Arcanos Maiores Simbolismo e Interpretação",
+      "href": "sistema.html?id=guia-arcanos",
+      "tema": "theme-arcane"
+    },
+    {
+      "id": "pericias",
+      "label": "Sistema de Perícias",
+      "href": "sistema.html?id=pericias",
+      "tema": "theme-arcane"
+    },
+    {
+      "id": "caracteristicas",
+      "label": "Sistema de Características",
+      "href": "sistema.html?id=caracteristicas",
+      "tema": "theme-arcane"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "1.0",
+  "regraBalanceamento": "Características positivas custam pontos negativos; negativas dão pontos positivos. A soma final deve ser >= 0. Máximo de 5 positivas e 5 negativas.",
+  "positivas": [
+    {
+      "id": "atletico",
+      "nome": "Atlético",
+      "valor": -8,
+      "categoria": "fisica",
+      "efeito": "+2 em Vigor (máx 7). Reduz o custo de PE para ações de movimento em 1."
+    },
+    {
+      "id": "em-forma",
+      "nome": "Em Forma",
+      "valor": -6,
+      "categoria": "fisica",
+      "efeito": "+1 em Vigor. Recupera PE 50% mais rápido durante descanso leve."
+    },
+    {
+      "id": "forte",
+      "nome": "Forte",
+      "valor": -8,
+      "categoria": "fisica",
+      "efeito": "+2 em Força. +1d4 de dano corpo a corpo."
+    },
+    {
+      "id": "robusto",
+      "nome": "Robusto",
+      "valor": -4,
+      "categoria": "fisica",
+      "efeito": "+1 em Força. +10% PV."
+    },
+    {
+      "id": "pele-espessa",
+      "nome": "Pele Espessa",
+      "valor": -6,
+      "categoria": "fisica",
+      "efeito": "Redução de dano 1 contra todos os tipos. Reduz em 50% a chance de infecção de ferimentos."
+    },
+    {
+      "id": "corredor",
+      "nome": "Corredor",
+      "valor": -4,
+      "categoria": "fisica",
+      "efeito": "+5m de deslocamento base. -1 em custo de PE para corrida/perseguição."
+    },
+    {
+      "id": "ginasta",
+      "nome": "Ginasta",
+      "valor": -4,
+      "categoria": "fisica",
+      "efeito": "+2 em testes de Destreza para equilíbrio, escalada e fuga. Pode se levantar como ação bônus."
+    },
+    {
+      "id": "demonio-da-velocidade",
+      "nome": "Demônio da Velocidade",
+      "valor": -2,
+      "categoria": "fisica",
+      "efeito": "+1 em Destreza para controlar veículos. Velocidade máxima em perseguições +20%."
+    },
+    {
+      "id": "aprendizagem-rapida",
+      "nome": "Aprendizagem Rápida",
+      "valor": -6,
+      "categoria": "mental",
+      "efeito": "+30% de XP em todas as perícias, exceto atributos físicos."
+    },
+    {
+      "id": "afortunado",
+      "nome": "Afortunado",
+      "valor": -4,
+      "categoria": "mental",
+      "efeito": "+10% em testes de Sorte. Uma vez por sessão, rerrole um teste de Sorte falho."
+    },
+    {
+      "id": "olho-de-aguia",
+      "nome": "Olho de Águia",
+      "valor": -4,
+      "categoria": "percepcao",
+      "efeito": "+2 em Argúcia para percepção à distância. Alcance de visão +50% em exploração."
+    },
+    {
+      "id": "boa-audicao",
+      "nome": "Boa Audição",
+      "valor": -4,
+      "categoria": "percepcao",
+      "efeito": "+2 em Argúcia para percepção auditiva. Não pode ser surpreendido por trás, salvo situação extrema."
+    },
+    {
+      "id": "acordado",
+      "nome": "Acordado",
+      "valor": -2,
+      "categoria": "mental",
+      "efeito": "Precisa de 2 horas a menos de sono por noite. Imune a penalidades de sono leve."
+    },
+    {
+      "id": "corajoso",
+      "nome": "Corajoso",
+      "valor": -4,
+      "categoria": "mental",
+      "efeito": "+2 em Presença para resistir a medo. Penalidade de Sanidade por criaturas de horror reduzida em 1d4."
+    },
+    {
+      "id": "desperto",
+      "nome": "Desperto",
+      "valor": -2,
+      "categoria": "mental",
+      "efeito": "Percebe naturalmente quando está sonhando. Em sonhos lúcidos, +2 para controlar o sonho."
+    },
+    {
+      "id": "organizado",
+      "nome": "Organizado",
+      "valor": -4,
+      "categoria": "utilidade",
+      "efeito": "+30% de capacidade em inventário. Encontrar itens específicos é ação bônus."
+    },
+    {
+      "id": "manhoso",
+      "nome": "Manhoso",
+      "valor": -6,
+      "categoria": "social",
+      "efeito": "+2 em Presença para enganar, blefar ou manipular. +1 em furtividade."
+    },
+    {
+      "id": "sobrevivencialista",
+      "nome": "Sobrevivencialista",
+      "valor": -4,
+      "categoria": "utilidade",
+      "efeito": "Conhecimentos básicos de herbalismo, caça e rastreamento. +2 para encontrar comida na natureza."
+    },
+    {
+      "id": "herbalista",
+      "nome": "Herbalista",
+      "valor": -2,
+      "categoria": "utilidade",
+      "efeito": "Identifica plantas venenosas e medicinais automaticamente. Pode preparar remédios simples."
+    },
+    {
+      "id": "pe-leve",
+      "nome": "Pé Leve",
+      "valor": -4,
+      "categoria": "utilidade",
+      "efeito": "Passos não fazem barulho. +4 em furtividade para se mover silenciosamente."
+    }
+  ],
+  "negativas": [
+    {
+      "id": "fragil",
+      "nome": "Frágil",
+      "valor": 6,
+      "categoria": "fisica",
+      "efeito": "-2 em Vigor (mínimo 1). -5% PV."
+    },
+    {
+      "id": "acima-do-peso",
+      "nome": "Acima do Peso",
+      "valor": 6,
+      "categoria": "fisica",
+      "efeito": "-1 em Destreza. -5m de deslocamento. Pode perder peso com tempo e esforço narrativo."
+    },
+    {
+      "id": "obeso",
+      "nome": "Obeso",
+      "valor": 10,
+      "categoria": "fisica",
+      "efeito": "-2 em Destreza. -10m de deslocamento. Ações físicas custam +1 PE."
+    },
+    {
+      "id": "abaixo-do-peso",
+      "nome": "Abaixo do Peso",
+      "valor": 6,
+      "categoria": "fisica",
+      "efeito": "-1 em Vigor. Consome 50% mais rações. Pode ganhar peso com o tempo."
+    },
+    {
+      "id": "pele-fina",
+      "nome": "Pele Fina",
+      "valor": 4,
+      "categoria": "fisica",
+      "efeito": "Sangra mais fácil. Ferimentos causam +1d4 de dano inicial. 50% mais chance de infecção."
+    },
+    {
+      "id": "miope",
+      "nome": "Míope",
+      "valor": 2,
+      "categoria": "fisica",
+      "efeito": "-2 em Argúcia para percepção à distância. Pode ser corrigido com óculos; sem eles, penalidade dobra."
+    },
+    {
+      "id": "dificuldade-de-audicao",
+      "nome": "Dificuldade de Audição",
+      "valor": 4,
+      "categoria": "fisica",
+      "efeito": "-4 em Argúcia para percepção auditiva. Não ouve sussurros ou passos leves."
+    },
+    {
+      "id": "curandeiro-lento",
+      "nome": "Curandeiro Lento",
+      "valor": 4,
+      "categoria": "fisica",
+      "efeito": "Ferimentos levam o dobro do tempo para cicatrizar. Habilidades de cura curam metade."
+    },
+    {
+      "id": "estomago-fraco",
+      "nome": "Estômago Fraco",
+      "valor": 3,
+      "categoria": "fisica",
+      "efeito": "100% de chance de intoxicação alimentar com comida estragada/estranha. -2 contra venenos."
+    },
+    {
+      "id": "propenso-a-doencas",
+      "nome": "Propenso a Doenças",
+      "valor": 4,
+      "categoria": "fisica",
+      "efeito": "Pega doenças com o dobro da frequência. -2 em Vigor quando doente."
+    },
+    {
+      "id": "azarado",
+      "nome": "Azarado",
+      "valor": 4,
+      "categoria": "mental",
+      "efeito": "-10% em testes de Sorte. O Mestre pode impor -1 em um teste por sessão."
+    },
+    {
+      "id": "aprendizagem-lenta",
+      "nome": "Aprendizagem Lenta",
+      "valor": 6,
+      "categoria": "mental",
+      "efeito": "-30% de XP em todas as perícias, exceto atributos físicos."
+    },
+    {
+      "id": "covarde",
+      "nome": "Covarde",
+      "valor": 4,
+      "categoria": "mental",
+      "efeito": "-2 em Presença para resistir a medo. Pânico aumenta 50% mais rápido em combate."
+    },
+    {
+      "id": "fumante",
+      "nome": "Fumante",
+      "valor": 4,
+      "categoria": "mental",
+      "efeito": "Precisa fumar a cada 4 horas. Sem fumar: -2 em Presença e risco de tossir."
+    },
+    {
+      "id": "insone",
+      "nome": "Insone",
+      "valor": 4,
+      "categoria": "mental",
+      "efeito": "Precisa de 50% mais sono para descansar. -1 em todos os testes se dormir menos de 8 horas."
+    },
+    {
+      "id": "claustrofobico",
+      "nome": "Claustrofóbico",
+      "valor": 4,
+      "categoria": "mental",
+      "efeito": "Pânico e -4 em testes em espaços fechados pequenos, masmorras e túneis."
+    },
+    {
+      "id": "agorafobico",
+      "nome": "Agorafóbico",
+      "valor": 4,
+      "categoria": "mental",
+      "efeito": "Pânico e -4 em testes em espaços abertos grandes, ruas largas e multidões."
+    },
+    {
+      "id": "desorganizado",
+      "nome": "Desorganizado",
+      "valor": 4,
+      "categoria": "utilidade",
+      "efeito": "-30% de capacidade em inventário. Encontrar item específico é ação padrão."
+    },
+    {
+      "id": "pacifista",
+      "nome": "Pacifista",
+      "valor": 4,
+      "categoria": "social",
+      "efeito": "Hesita em causar dano letal. -2 em dano corpo a corpo. Não executa indefesos sem Presença vs. 16."
+    },
+    {
+      "id": "desengoncado",
+      "nome": "Desengonçado",
+      "valor": 2,
+      "categoria": "fisica",
+      "efeito": "-2 em Destreza para tarefas de coordenação fina."
+    },
+    {
+      "id": "analfabeto",
+      "nome": "Analfabeto",
+      "valor": 8,
+      "categoria": "social",
+      "efeito": "Não pode ler livros, grimórios ou textos. Não aprende rituais por grimórios."
+    },
+    {
+      "id": "notavel",
+      "nome": "Notável",
+      "valor": 2,
+      "categoria": "social",
+      "efeito": "Chama atenção. -2 em furtividade. NPCs lembram do seu rosto."
+    },
+    {
+      "id": "pessimo-motorista",
+      "nome": "Péssimo Motorista",
+      "valor": 2,
+      "categoria": "social",
+      "efeito": "-4 em Destreza para controlar veículos. Dirige 20% mais devagar."
+    }
+  ],
+  "sinergias": [
+    {
+      "caracteristica": "Afortunado",
+      "caminhos": [
+        "Roda da Fortuna",
+        "Louco"
+      ],
+      "efeito": "Benefício de rerrolar testes falhos pode ser usado duas vezes por sessão."
+    },
+    {
+      "caracteristica": "Corajoso",
+      "caminhos": [
+        "Imperador",
+        "Força"
+      ],
+      "efeito": "Imune a efeitos de medo de criaturas de Sequência 7 ou inferior."
+    },
+    {
+      "caracteristica": "Claustrofóbico",
+      "caminhos": [
+        "Eremita",
+        "Lua"
+      ],
+      "efeito": "Pânico em espaços fechados é menor: -2 em vez de -4."
+    },
+    {
+      "caracteristica": "Pacifista",
+      "caminhos": [
+        "Enforcado",
+        "Estrela"
+      ],
+      "efeito": "Pode converter dano reduzido em +1d4 de cura para aliados próximos."
+    },
+    {
+      "caracteristica": "Fumante",
+      "caminhos": [
+        "Diabo",
+        "Morte"
+      ],
+      "efeito": "Fumar pode servir como componente barato em rituais menores de espíritos ou pactos."
+    },
+    {
+      "caracteristica": "Analfabeto",
+      "caminhos": [
+        "Mago",
+        "Hierofante"
+      ],
+      "efeito": "Não aprende rituais por grimórios, mas desenvolve memória oral: +2 em Presença para recitar contratos ou juramentos."
+    }
+  ]
+}

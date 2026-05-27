@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "storageKey": "arcanos-do-destino:ficha:v1",
+  "camposObrigatorios": [
+    "nome",
+    "arcanoAlma",
+    "sequencia",
+    "vigor",
+    "destreza",
+    "argucia",
+    "presenca"
+  ],
+  "atributos": [
+    "Vigor",
+    "Destreza",
+    "Argúcia",
+    "Presença",
+    "Sorte"
+  ],
+  "salvamento": [
+    "localStorage",
+    "exportar-json",
+    "importar-json",
+    "imprimir-pdf"
+  ],
+  "observacoes": "As cartas são tiradas presencialmente; a ficha registra o resultado, não sorteia automaticamente."
+}

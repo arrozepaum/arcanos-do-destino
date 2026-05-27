@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ficha Grimório — Arcanos do Destino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/themes.css" />
+  <link rel="stylesheet" href="assets/css/ficha.css" />
+</head>
+<body class="theme-grimoire">
+  <div class="site-shell">
+    <aside class="sidebar" data-sidebar>
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span><span><strong>Arcanos</strong><small>do Destino</small></span></a>
+      <nav class="sidebar-nav" aria-label="Navegação principal" data-nav-main></nav>
+
+      <div class="sidebar-card">
+        <span class="eyebrow">Salvaguardas</span>
+        <p>Rascunho automático em <strong>localStorage</strong>, exportação <strong>JSON</strong>, importação completa e impressão em <strong>PDF</strong>.</p>
+        <div class="sheet-status" data-save-status>Pronto para editar.</div>
+      </div>
+
+      <div class="toc-card">
+        <span class="eyebrow">Nesta ficha</span>
+        <nav class="toc" data-toc aria-label="Índice da ficha"></nav>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <button class="mobile-menu" type="button" data-sidebar-toggle aria-label="Abrir menu">☰</button>
+
+      <section class="hero reveal-on-scroll" id="topo">
+        <div class="hero-kicker">Ficha de Personagem</div>
+        <h1>Grimório do Investigador</h1>
+        <p>Ficha local com identidade visual do universo, cálculo automático de recursos, perícias vinculadas aos atributos, características, imagem do personagem e salvamento seguro.</p>
+        <div class="hero-actions action-toolbar">
+          <button class="btn btn-primary" type="button" data-save-json>Exportar JSON</button>
+          <button class="btn btn-ghost" type="button" data-load-json-trigger>Importar JSON</button>
+          <button class="btn btn-ghost" type="button" data-save-local>Salvar rascunho</button>
+          <button class="btn btn-ghost" type="button" data-clear-local>Limpar rascunho</button>
+          <button class="btn btn-ghost" type="button" data-print>Imprimir / PDF</button>
+        </div>
+        <input type="file" accept="application/json" hidden data-load-json />
+      </section>
+
+      <section class="character-sheet reveal-on-scroll">
+        <div class="portrait-panel">
+          <label class="portrait-upload">
+            <input type="file" accept="image/*" data-portrait-input />
+            <span data-portrait-preview>Adicionar imagem do personagem</span>
+          </label>
+          <div class="portrait-tools">
+            <button class="btn btn-ghost btn-small" type="button" data-remove-portrait>Remover imagem</button>
+          </div>
+        </div>
+
+        <div class="sheet-panel section">
+          <h2 id="identidade">Identidade</h2>
+          <div class="form-grid">
+            <label>Nome <input type="text" name="nome" placeholder="Ex: Elias Blackwood" /></label>
+            <label>Jogador <input type="text" name="jogador" placeholder="Nome do jogador" /></label>
+            <label>Mestre / Narrador <input type="text" name="mestre" placeholder="Nome do mestre" /></label>
+            <label>Pronome <input type="text" name="pronome" placeholder="Ex: ele/dele" /></label>
+            <label>Idade <input type="number" name="idade" min="0" max="150" /></label>
+            <label>Ocupação <input type="text" name="ocupacao" placeholder="Ex: Investigador ocultista" /></label>
+            <label>Origem <input type="text" name="origem" placeholder="Origem / histórico breve" /></label>
+            <label>Conceito <input type="text" name="conceito" placeholder="Uma frase sobre o personagem" /></label>
+            <label>Arcano da Alma <input type="text" name="arcanoAlma" placeholder="Carta tirada presencialmente" /></label>
+            <label>Caminho Atual <select name="caminhoAtual" data-path-select><option value="">Carregando Caminhos...</option></select></label>
+            <label>Sequência <input type="number" name="sequencia" min="5" max="9" value="9" /></label>
+            <label>Pontos de Sorte <input type="number" name="sorte" min="0" max="10" value="1" /></label>
+          </div>
+        </div>
+
+        <div class="sheet-panel section full-span">
+          <h2 id="atributos">Atributos e Recursos</h2>
+          <div class="attributes-grid">
+            <label>Vigor <input type="number" name="atributo_vigor" value="2" min="1" max="10" data-attribute="Vigor" /></label>
+            <label>Destreza <input type="number" name="atributo_destreza" value="2" min="1" max="10" data-attribute="Destreza" /></label>
+            <label>Argúcia <input type="number" name="atributo_argucia" value="2" min="1" max="10" data-attribute="Argúcia" /></label>
+            <label>Presença <input type="number" name="atributo_presenca" value="2" min="1" max="10" data-attribute="Presença" /></label>
+            <label>Sorte <input type="number" name="atributo_sorte" value="1" min="0" max="10" data-attribute="Sorte" /></label>
+          </div>
+
+          <div class="resource-grid" data-derived-grid>
+            <label>PV Máx <input type="number" name="pvMax" data-derived="pvMax" /></label>
+            <label>PV Atual <input type="number" name="pvAtual" /></label>
+            <label>PE Máx <input type="number" name="peMax" data-derived="peMax" /></label>
+            <label>PE Atual <input type="number" name="peAtual" /></label>
+            <label>SAN Máx <input type="number" name="sanMax" data-derived="sanMax" /></label>
+            <label>SAN Atual <input type="number" name="sanAtual" /></label>
+            <label>Corrupção <input type="number" name="corrupcao" value="0" min="0" /></label>
+            <label>Defesa Base <input type="number" name="defesaBase" value="10" /></label>
+            <label>Deslocamento <input type="text" name="deslocamento" value="9m" /></label>
+            <label>XP / Marco <input type="text" name="xpMarco" placeholder="Ex: 3 XP / próximo marco" /></label>
+          </div>
+          <div class="rules-note">PV, PE e Sanidade são sugeridos automaticamente a partir dos atributos e da Sequência, mas continuam editáveis.</div>
+        </div>
+
+        <div class="sheet-panel section full-span">
+          <h2 id="pericias">Perícias</h2>
+          <div class="table-wrap skill-table-wrap">
+            <table class="skill-table">
+              <thead>
+                <tr>
+                  <th>Perícia</th>
+                  <th>Atributo Base</th>
+                  <th>Descrição</th>
+                  <th>Grad.</th>
+                  <th>Total</th>
+                </tr>
+              </thead>
+              <tbody data-skills-body>
+                <tr><td colspan="5">Carregando perícias...</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="rules-note">Perícias com dois atributos usam o maior valor aplicável como base sugerida. O Mestre pode ajustar caso a situação peça outra leitura.</div>
+        </div>
+
+        <div class="sheet-panel section full-span">
+          <h2 id="caracteristicas">Características</h2>
+          <div class="characteristics-summary">
+            <div class="summary-chip">Positivas: <strong data-positive-count>0</strong>/5</div>
+            <div class="summary-chip">Negativas: <strong data-negative-count>0</strong>/5</div>
+            <div class="summary-chip">Saldo: <strong data-balance-total>0</strong></div>
+            <div class="summary-chip summary-validity" data-balance-status>Válido</div>
+          </div>
+          <div class="characteristics-grid">
+            <div>
+              <h3 class="subheading">Positivas</h3>
+              <div class="characteristics-list" data-positive-list></div>
+            </div>
+            <div>
+              <h3 class="subheading">Negativas</h3>
+              <div class="characteristics-list" data-negative-list></div>
+            </div>
+          </div>
+          <div class="rules-note">Regra de montagem: máximo de 5 positivas e 5 negativas. O saldo final precisa ser <strong>0 ou positivo</strong>.</div>
+        </div>
+
+        <div class="sheet-panel section full-span">
+          <h2 id="grimorio">Grimório, Equipamentos e Notas</h2>
+          <div class="form-grid notes-grid">
+            <label>Rituais Conhecidos <textarea name="rituais" rows="8" placeholder="Liste rituais, custos, observações..."></textarea></label>
+            <label>Equipamentos / Relíquias <textarea name="equipamentos" rows="8" placeholder="Armas, relíquias, kits, itens comuns..."></textarea></label>
+            <label>Traumas / Condições <textarea name="traumas" rows="7" placeholder="Sanidade, fobias, alucinações, condições..." ></textarea></label>
+            <label>Histórico e Anotações <textarea name="notas" rows="7" placeholder="Anotações gerais, vínculos, objetivos, segredos..."></textarea></label>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ficha.js"></script>
+</body>
+</html>

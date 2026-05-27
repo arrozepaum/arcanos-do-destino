@@ -1,0 +1,87 @@
+/* =========================================================
+   Temas cromáticos por família visual.
+   Use body.theme-nome para aplicar.
+   ========================================================= */
+
+body.theme-arcane {
+  --accent: #c3a15d;
+  --accent-2: #402567;
+  --bg: #050509;
+}
+
+body.theme-horror {
+  --accent: #a04a55;
+  --accent-2: #17101f;
+  --border: rgba(160, 74, 85, 0.28);
+  --border-strong: rgba(160, 74, 85, 0.48);
+}
+
+body.theme-grimoire {
+  --accent: #b88746;
+  --accent-2: #1d1830;
+}
+
+body.theme-sol {
+  --accent: #f0c35d;
+  --accent-2: #8c3b22;
+}
+
+body.theme-lua {
+  --accent: #c8d7ff;
+  --accent-2: #514384;
+}
+
+body.theme-diabo {
+  --accent: #c43f52;
+  --accent-2: #2a0b12;
+}
+
+body.theme-morte {
+  --accent: #9fc0b2;
+  --accent-2: #10251f;
+}
+
+body.theme-torre {
+  --accent: #e07b39;
+  --accent-2: #341111;
+}
+
+body.theme-estrela {
+  --accent: #b8d5ff;
+  --accent-2: #17365f;
+}
+
+body.theme-mundo {
+  --accent: #d0b06d;
+  --accent-2: #254235;
+}
+
+
+/* Temas específicos por Arcano/Sistema */
+.theme-tolo { --accent:#d8c7a3; --brass:#b08d57; --bg-1:#09070d; --bg-2:#151022; }
+.theme-mago { --accent:#cfa8ff; --brass:#b08d57; --bg-1:#080711; --bg-2:#17102b; }
+.theme-sacerdotisa { --accent:#d9e7f2; --brass:#9a86d6; --bg-1:#050711; --bg-2:#11182a; }
+.theme-imperatriz { --accent:#d4b06a; --brass:#6fa36c; --bg-1:#080707; --bg-2:#172415; }
+.theme-imperador { --accent:#c49b55; --brass:#a83b2f; --bg-1:#090707; --bg-2:#24120f; }
+.theme-hierofante { --accent:#d8c7a3; --brass:#7a6238; --bg-1:#08080a; --bg-2:#171611; }
+.theme-enamorados { --accent:#d49abc; --brass:#b08d57; --bg-1:#09070c; --bg-2:#21101c; }
+.theme-carruagem { --accent:#c8b36b; --brass:#6f80c7; --bg-1:#070913; --bg-2:#121b31; }
+.theme-justica { --accent:#d8c7a3; --brass:#8ab4c7; --bg-1:#07080c; --bg-2:#101826; }
+.theme-eremita { --accent:#d0b778; --brass:#6c7d87; --bg-1:#07090b; --bg-2:#10181a; }
+.theme-roda { --accent:#d7a94e; --brass:#5b7abf; --bg-1:#07070d; --bg-2:#15122c; }
+.theme-forca { --accent:#d69a45; --brass:#9d3c2d; --bg-1:#090605; --bg-2:#20100a; }
+.theme-enforcado { --accent:#b7c3d8; --brass:#8b6f9e; --bg-1:#06080d; --bg-2:#101829; }
+.theme-morte { --accent:#c8c6bd; --brass:#6e8d85; --bg-1:#050706; --bg-2:#101614; }
+.theme-temperanca { --accent:#d2b069; --brass:#7ba3a4; --bg-1:#070807; --bg-2:#151a18; }
+.theme-diabo { --accent:#d0a85a; --brass:#8f2634; --bg-1:#070508; --bg-2:#1b0b12; }
+.theme-torre { --accent:#d28a42; --brass:#9d2334; --bg-1:#080606; --bg-2:#21100c; }
+.theme-estrela { --accent:#d9e7f2; --brass:#7ea0cf; --bg-1:#050711; --bg-2:#0d1b2d; }
+.theme-lua { --accent:#d9e7f2; --brass:#8b78d6; --bg-1:#050711; --bg-2:#111327; }
+.theme-sol { --accent:#f2c35b; --brass:#d97833; --bg-1:#090805; --bg-2:#201306; }
+.theme-julgamento { --accent:#e0c06f; --brass:#8a6bd6; --bg-1:#07070d; --bg-2:#17142b; }
+.theme-mundo { --accent:#d8c7a3; --brass:#6ba88f; --bg-1:#050707; --bg-2:#121b18; }
+.theme-combate { --accent:#d5964d; --brass:#8f2634; }
+.theme-reliquias { --accent:#c8a75d; --brass:#6754a3; }
+.theme-rituais { --accent:#bfa4ff; --brass:#b08d57; }
+.theme-investigacao { --accent:#d8c7a3; --brass:#586b83; }
+.theme-sonhos { --accent:#d9e7f2; --brass:#806fc8; }

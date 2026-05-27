@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Arcanos do Destino — grimório digital de RPG com caminhos, sistemas e ficha de personagem." />
+  <title>Caminhos — Guia dos Arcanos | Arcanos do Destino</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/themes.css" />
+</head>
+<body class="theme-arcane">
+  <div class="site-shell">
+    <aside class="sidebar" data-sidebar>
+      <a class="brand" href="index.html" aria-label="Página inicial de Arcanos do Destino">
+        <span class="brand-mark">✦</span>
+        <span><strong>Arcanos</strong><small>do Destino</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Navegação principal" data-nav-main></nav>
+
+      <div class="sidebar-context">
+        <span class="eyebrow">Subespaço Atual</span>
+        <h3>Caminhos</h3>
+        <p>Guia dos Arcanos e acesso aos 22 Caminhos.</p>
+      </div>
+      <div class="toc-card">
+        <span class="eyebrow">Nesta página</span>
+        <nav class="toc" data-toc aria-label="Índice da página"></nav>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <button class="mobile-menu" type="button" data-sidebar-toggle aria-label="Abrir menu">☰</button>
+
+      <section class="hero reveal-on-scroll" id="topo">
+        <div class="hero-kicker">Subespaço dos Caminhos</div>
+        <h1>Guia dos Arcanos</h1>
+        <p>Consulte os 22 Caminhos do Tarô. Cada carta leva a uma página própria com visão geral, interpretação, progressão, sequências, habilidades e resumo.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#biblioteca-caminhos">Ver Caminhos</a>
+          <a class="btn btn-ghost" href="index.html">Voltar ao Início</a>
+        </div>
+      </section>
+
+      <section class="section reveal-on-scroll" id="biblioteca-caminhos">
+        <div class="section-heading"><span class="section-number">01</span><h2>Biblioteca dos Caminhos</h2></div>
+        <p class="lead-text">Os cards abaixo são gerados automaticamente a partir do arquivo de dados dos Arcanos.</p>
+        <div class="library-grid arcano-grid" data-home-arcanos>
+          <div class="callout"><strong>Carregando Caminhos...</strong></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Voltar ao topo">↑</button>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

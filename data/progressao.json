@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0",
+  "pvPorSequencia": [
+    {
+      "sequencia": 9,
+      "bonusPV": 2,
+      "pvVigor3": "3×4 + 4 = 16",
+      "peBase": 3,
+      "ganhoPE": "—",
+      "peTotal": 3
+    },
+    {
+      "sequencia": 8,
+      "bonusPV": 4,
+      "pvVigor3": "3×4 + 8 = 20",
+      "peBase": 3,
+      "ganhoPE": "+1",
+      "peTotal": 4
+    },
+    {
+      "sequencia": 7,
+      "bonusPV": 6,
+      "pvVigor3": "3×4 + 12 = 24",
+      "peBase": 3,
+      "ganhoPE": "+2",
+      "peTotal": 5
+    },
+    {
+      "sequencia": 6,
+      "bonusPV": 10,
+      "pvVigor3": "3×4 + 20 = 32",
+      "peBase": 3,
+      "ganhoPE": "+3",
+      "peTotal": 6
+    },
+    {
+      "sequencia": 5,
+      "bonusPV": 15,
+      "pvVigor3": "3×4 + 30 = 42",
+      "peBase": 3,
+      "ganhoPE": "+4",
+      "peTotal": 7
+    },
+    {
+      "sequencia": 4,
+      "bonusPV": 22,
+      "pvVigor3": "3×4 + 44 = 56",
+      "peBase": 3,
+      "ganhoPE": "+5",
+      "peTotal": 8
+    }
+  ],
+  "formulas": {
+    "sanidadeBase": "(Presença × 2) + (Sequência × 2) + 10",
+    "testePadrao": "2d12 + atributo/perícia vs Dificuldade",
+    "pvReferencia": "Vigor × 4 + bônus progressivo de Sequência",
+    "peReferencia": "PE Base 3 + ganho por Sequência"
+  }
+}

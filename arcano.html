@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Arcanos do Destino — grimório digital de RPG com caminhos, sistemas e ficha de personagem." />
+  <title>Caminho — Arcanos do Destino</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/themes.css" />
+</head>
+<body class="theme-arcane">
+  <div class="site-shell">
+    <aside class="sidebar" data-sidebar>
+      <a class="brand" href="index.html" aria-label="Página inicial de Arcanos do Destino">
+        <span class="brand-mark">✦</span>
+        <span><strong>Arcanos</strong><small>do Destino</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Navegação principal" data-nav-main></nav>
+
+      <div class="sidebar-context">
+        <span class="eyebrow">Subespaço</span>
+        <h3>Caminhos</h3>
+        <a class="context-link" href="caminhos.html">← Guia dos Arcanos</a>
+      </div>
+
+      <div class="sidebar-library context-library">
+        <div>
+          <span class="eyebrow">Caminhos</span>
+          <nav class="library-nav" data-nav-arcanos aria-label="Lista de Caminhos"></nav>
+        </div>
+      </div>
+
+      <div class="toc-card">
+        <span class="eyebrow">Sequências e Seções</span>
+        <nav class="toc" data-toc aria-label="Índice do Caminho"></nav>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <button class="mobile-menu" type="button" data-sidebar-toggle aria-label="Abrir menu">☰</button>
+      <div id="arcano-root" class="page-root"></div>
+    </main>
+  </div>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Voltar ao topo">↑</button>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/render-arcano.js"></script>
+</body>
+</html>

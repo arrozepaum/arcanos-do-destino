@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0",
+  "pericias": [
+    {
+      "id": "atletismo",
+      "nome": "Atletismo",
+      "atributos": [
+        "Vigor"
+      ],
+      "descricao": "Correr, saltar, nadar, escalar.",
+      "exemplo": "Perseguição, superar obstáculos."
+    },
+    {
+      "id": "briga",
+      "nome": "Briga",
+      "atributos": [
+        "Vigor"
+      ],
+      "descricao": "Socos, chutes, agarramentos, luta corporal.",
+      "exemplo": "Combate desarmado."
+    },
+    {
+      "id": "armas-brancas",
+      "nome": "Armas Brancas",
+      "atributos": [
+        "Destreza"
+      ],
+      "descricao": "Facas, espadas, bengalas, machados.",
+      "exemplo": "Combate corpo a corpo com armas."
+    },
+    {
+      "id": "armas-de-fogo",
+      "nome": "Armas de Fogo",
+      "atributos": [
+        "Destreza"
+      ],
+      "descricao": "Revólveres, rifles, pistolas.",
+      "exemplo": "Combate à distância."
+    },
+    {
+      "id": "sobrevivencia",
+      "nome": "Sobrevivência",
+      "atributos": [
+        "Vigor",
+        "Argúcia"
+      ],
+      "descricao": "Caça, pesca, acampamento, rastreamento.",
+      "exemplo": "Encontrar comida, se orientar na natureza."
+    },
+    {
+      "id": "alquimia",
+      "nome": "Alquimia",
+      "atributos": [
+        "Argúcia"
+      ],
+      "descricao": "Identificar ingredientes, criar poções.",
+      "exemplo": "Preparar antídotos, curas, explosivos."
+    },
+    {
+      "id": "ocultismo",
+      "nome": "Ocultismo",
+      "atributos": [
+        "Argúcia"
+      ],
+      "descricao": "Conhecimento de rituais, criaturas, selos.",
+      "exemplo": "Identificar um selo mágico, saber fraqueza de um demônio."
+    },
+    {
+      "id": "furtividade",
+      "nome": "Furtividade",
+      "atributos": [
+        "Destreza"
+      ],
+      "descricao": "Andar em silêncio, se esconder, desaparecer.",
+      "exemplo": "Evitar guardas, emboscar inimigos."
+    },
+    {
+      "id": "percepcao",
+      "nome": "Percepção",
+      "atributos": [
+        "Argúcia"
+      ],
+      "descricao": "Observar detalhes, sentir perigos, notar pistas.",
+      "exemplo": "Encontrar armadilhas, notar alguém escondido."
+    },
+    {
+      "id": "investigacao",
+      "nome": "Investigação",
+      "atributos": [
+        "Argúcia"
+      ],
+      "descricao": "Examinar cenas, conectar pistas, interrogar.",
+      "exemplo": "Resolver mistérios, encontrar evidências."
+    },
+    {
+      "id": "intimidacao",
+      "nome": "Intimidação",
+      "atributos": [
+        "Presença"
+      ],
+      "descricao": "Ameaçar, impor medo, coagir.",
+      "exemplo": "Fazer alguém falar pela força da ameaça."
+    },
+    {
+      "id": "persuasao",
+      "nome": "Persuasão",
+      "atributos": [
+        "Presença"
+      ],
+      "descricao": "Convencer, argumentar, negociar.",
+      "exemplo": "Convencer um guarda a deixar você passar."
+    },
+    {
+      "id": "engano",
+      "nome": "Engano",
+      "atributos": [
+        "Presença"
+      ],
+      "descricao": "Mentir, blefar, disfarçar.",
+      "exemplo": "Fingir ser outra pessoa, enganar um inimigo."
+    },
+    {
+      "id": "lideranca",
+      "nome": "Liderança",
+      "atributos": [
+        "Presença"
+      ],
+      "descricao": "Comandar, inspirar, organizar grupos.",
+      "exemplo": "Liderar uma equipe em combate, acalmar uma multidão."
+    },
+    {
+      "id": "empatia",
+      "nome": "Empatia",
+      "atributos": [
+        "Presença",
+        "Argúcia"
+      ],
+      "descricao": "Sentir emoções alheias, entender motivações.",
+      "exemplo": "Perceber que alguém está mentindo, entender um trauma."
+    }
+  ]
+}

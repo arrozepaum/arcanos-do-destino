@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Arcanos do Destino — grimório digital de RPG com caminhos, sistemas e ficha de personagem." />
+  <title>Arcanos do Destino — Grimório Digital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/themes.css" />
+</head>
+<body class="theme-arcane">
+  <div class="site-shell">
+    <aside class="sidebar" data-sidebar>
+      <a class="brand" href="index.html" aria-label="Página inicial de Arcanos do Destino">
+        <span class="brand-mark">✦</span>
+        <span><strong>Arcanos</strong><small>do Destino</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="Navegação principal" data-nav-main></nav>
+
+      <div class="sidebar-card">
+        <span class="eyebrow">Estrutura</span>
+        <p>O grimório foi separado em subespaços: Caminhos, Sistemas e Ficha. Cada área possui sua própria biblioteca interna.</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <button class="mobile-menu" type="button" data-sidebar-toggle aria-label="Abrir menu">☰</button>
+
+      <section class="hero hero-home reveal-on-scroll">
+        <div class="hero-kicker">Grimório Digital</div>
+        <h1>Arcanos do Destino</h1>
+        <p>Entre no arquivo oculto do sistema: escolha um subespaço para consultar Caminhos, sistemas de regras ou a ficha em formato de grimório.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="caminhos.html">Abrir Caminhos</a>
+          <a class="btn btn-ghost" href="sistemas.html">Abrir Sistemas</a>
+          <a class="btn btn-ghost" href="ficha.html">Abrir Ficha</a>
+        </div>
+      </section>
+
+      <section class="section reveal-on-scroll" id="subespacos">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h2>Subespaços do Grimório</h2>
+        </div>
+        <div class="grid cards-grid subspace-grid">
+          <a class="feature-card subspace-card" href="caminhos.html">
+            <span class="icon">☽</span>
+            <h3>Caminhos</h3>
+            <p>Guia dos Arcanos, cartas, progressões, sequências, habilidades, corrupção e resumos de cada Caminho.</p>
+            <span class="subspace-action">Entrar no Guia dos Arcanos →</span>
+          </a>
+          <a class="feature-card subspace-card" href="sistemas.html">
+            <span class="icon">♜</span>
+            <h3>Sistemas</h3>
+            <p>Combate, horror, equipamentos, rituais, investigação, sonhos, pactos, perícias e características em uma biblioteca própria.</p>
+            <span class="subspace-action">Entrar na Biblioteca de Sistemas →</span>
+          </a>
+          <a class="feature-card subspace-card" href="ficha.html">
+            <span class="icon">✦</span>
+            <h3>Ficha Grimório</h3>
+            <p>Registro local de personagem com imagem, atributos, perícias, características, equipamento, JSON e impressão em PDF.</p>
+            <span class="subspace-action">Abrir Registro de Alma →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section reveal-on-scroll" id="arquitetura">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h2>Nova lógica de navegação</h2>
+        </div>
+        <p class="lead-text">A navegação principal agora permanece limpa. Os Caminhos e Sistemas não ficam misturados na barra lateral: cada área abre sua própria biblioteca interna e, dentro de cada página específica, surge um índice contextual.</p>
+        <div class="callout callout-gold">
+          <div class="callout-title">Fluxo sugerido</div>
+          <p><strong>Início → Caminhos → Guia dos Arcanos → Caminho escolhido → Sequências e seções internas.</strong></p>
+          <p><strong>Início → Sistemas → Biblioteca de Sistemas → Sistema escolhido → Tópicos internos.</strong></p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Voltar ao topo">↑</button>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

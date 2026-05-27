@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": "2.0",
+  "description": "Dados dos sistemas principais extraídos dos HTMLs originais.",
+  "sistemas": [
+    {
+      "id": "manual-orientacoes",
+      "ordem": 0,
+      "titulo": "Manual de Orientações",
+      "subtitulo": "Uma Jornada pelos 22 Caminhos da Alma",
+      "heroTexto": "Um RPG de mesa sobre Tarô, Londres Vitoriana, corrupção espiritual e personagens que precisam se tornar seus próprios arquétipos para tocar o impossível.",
+      "tema": "theme-arcane",
+      "essencia": "Destino, corrupção, investigação, horror vitoriano e poderes arcanos. Cada regra deve parecer uma profecia escrita em couro, névoa e ouro antigo.",
+      "nav": [
+        {
+          "label": "Resumo do Sistema",
+          "href": "#resumo"
+        },
+        {
+          "label": "Londres Soturna",
+          "href": "#mundo"
+        },
+        {
+          "label": "Tarô e Dados",
+          "href": "#taro-dados"
+        },
+        {
+          "label": "Sistemas do RPG",
+          "href": "#sistemas"
+        },
+        {
+          "label": "Criação de Personagem",
+          "href": "#criacao"
+        },
+        {
+          "label": "Orientações ao Mestre",
+          "href": "#mestre"
+        },
+        {
+          "label": "Glossário Rápido",
+          "href": "#glossario"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "resumo",
+          "numero": "01",
+          "titulo": "Breve Resumo do Sistema",
+          "html": "<p class=\"lead\">Arcanos do Destino é um RPG de mesa ambientado na Londres Vitoriana onde cada personagem é definido por três Arcanos Maiores do Tarô: Alma, Mente e Corpo.</p>\n<p>Alma representa sua essência e poder; Mente representa sua psique e corrupção; Corpo representa sua jornada e marcas físicas. O sistema combina tiragens de cartas de Tarô com rolagens de 2d12, criando uma curva de sino que privilegia resultados consistentes e torna os extremos — sucessos gloriosos e falhas trágicas — eventos raros e memoráveis.</p>\n<p>A progressão se dá pelas Sequências, do nível 9 ao 0. O personagem deve atuar, viver, vestir-se e pensar de acordo com seu Caminho para digerir sua essência e avançar. Rituais de Transcendência perigosos e a luta constante contra a Corrupção são o preço pelo poder.</p>\n<div class=\"ornament\">☽ ✦ ☾</div>"
+        },
+        {
+          "id": "mundo",
+          "numero": "02",
+          "titulo": "O Mundo — Londres Soturna",
+          "html": "<p class=\"lead\">O ano é 1888. Londres ferve sob a névoa: de um lado, a pompa vitoriana; de outro, os becos infectos de Whitechapel.</p>\n<p>Jack, o Estripador, ainda não foi capturado. E algo muito pior espreita. Por trás das cortinas de fumaça das chaminés, sociedades secretas disputam artefatos, grimórios e almas.</p>\n<p>O Clube do Tarô reúne Beyonders, aqueles que transcendem a humanidade comum, sob codinomes de Arcanos Maiores, oferecendo proteção e missões em troca de lealdade. A Igreja do Deus Sábio caça hereges e controla o conhecimento proibido. Abaixo de tudo, os Caminhos — 22 formas de distorcer a realidade — aguardam aqueles dispostos a pagar o preço.</p>\n<div class=\"callout danger\">\n<div class=\"callout-title\">✦ Dica de Tom</div>\n<p>O horror aqui não é apenas de monstros. É o horror estrutural: instituições corruptas, experimentos científicos que despertam o oculto e a certeza de que quanto mais você sabe, mais perto está da loucura.</p>\n</div>"
+        },
+        {
+          "id": "taro-dados",
+          "numero": "03",
+          "titulo": "Utilização do Tarô e dos Dados",
+          "html": "<h4>3.1. Os Arcanos Maiores na Mesa</h4>\n<ul class=\"rpg-list\">\n<li><strong>Tiragem Inicial — Tríade do Ser:</strong> o jogador puxa três cartas, uma para Alma, uma para Mente e uma para Corpo.</li>\n<li><strong>Arcano da Sessão:</strong> antes de cada sessão, o Mestre puxa uma carta. Ela define o tom, um bônus ou malus universal e exige um evento narrativo relacionado à carta.</li>\n<li><strong>Primeira Impressão:</strong> ao encontrar um NPC importante, o Mestre pode puxar uma carta para determinar sua atitude inicial.</li>\n<li><strong>Eventos Ambientais:</strong> catástrofes, fenômenos místicos ou locais amaldiçoados podem ser regidos por um Arcano, afetando as rolagens dos jogadores.</li>\n</ul>\n<h4>3.2. Rolagens com 2d12</h4>\n<p>O sistema utiliza dois dados de 12 faces somados a um atributo, geralmente Vigor, Destreza, Argúcia ou Presença. O resultado é comparado a uma Dificuldade determinada pelo Mestre.</p>\n<div class=\"table-wrap\">\n<table>\n<caption>Dificuldades Comuns</caption>\n<thead>\n<tr><th>Dificuldade</th><th>Valor</th><th>Exemplo — Era Vitoriana</th></tr>\n</thead>\n<tbody>\n<tr><td>Rotineiro</td><td>8</td><td>Andar em rua iluminada sem tropeçar</td></tr>\n<tr><td>Fácil</td><td>10</td><td>Convencer um jornaleiro a dar informação</td></tr>\n<tr><td>Moderado</td><td>13</td><td>Escalar grade sob chuva</td></tr>\n<tr><td>Desafiador</td><td>16</td><td>Atirar com revólver na névoa</td></tr>\n<tr><td>Difícil</td><td>19</td><td>Rastrear um ser invisível</td></tr>\n<tr><td>Heróico</td><td>22</td><td>Sobreviver ao desabamento de uma casa</td></tr>\n<tr><td>Quase Impossível</td><td>25</td><td>Convencer um Anjo da Morte</td></tr>\n</tbody>\n</table>\n</div>\n<h4>3.3. Favor e Cólera do Arcano</h4>\n<p>Certas situações concedem Favor do Arcano, permitindo rolar 3d12 e descartar o menor resultado, ou impõem Cólera do Arcano, obrigando a rolar 3d12 e descartar o maior.</p>\n<div class=\"table-wrap\">\n<table>\n<caption>Como obter Favor</caption>\n<thead><tr><th>Situação</th><th>Efeito</th></tr></thead>\n<tbody>\n<tr><td>Gastar 1 ponto de Sorte</td><td>Favor em um ataque ou teste</td></tr>\n<tr><td>Arcano da Sessão = sua Alma</td><td>Favor durante toda a sessão, podendo ser usado duas vezes</td></tr>\n<tr><td>Preparação ritualística adequada</td><td>Favor no primeiro ataque do combate</td></tr>\n</tbody>\n</table>\n</div>\n<div class=\"table-wrap\">\n<table>\n<caption>Como obter Cólera</caption>\n<thead><tr><th>Situação</th><th>Efeito</th></tr></thead>\n<tbody>\n<tr><td>Traço de Corrupção ativado</td><td>Cólera por uma cena</td></tr>\n<tr><td>Território hostil</td><td>Cólera enquanto no local</td></tr>\n<tr><td>Arcano da Sessão invertido em relação à sua Alma</td><td>Cólera durante toda a sessão, aplicado duas vezes a escolha do Mestre</td></tr>\n</tbody>\n</table>\n</div>\n<h4>3.4. O Crítico e a Falha</h4>\n<div class=\"trio-grid\">\n<div class=\"mini-card\">\n<div class=\"roman\">12 + 12</div>\n<h5>Crítico Automático</h5>\n<p>Dano máximo em combate ou sucesso espetacular em perícias. O jogador pode ativar um Efeito Arcano.</p>\n</div>\n<div class=\"mini-card\">\n<div class=\"roman\">1 + 1</div>\n<h5>Falha Crítica</h5>\n<p>Algo dá terrivelmente errado: arma falha, queda, pista perdida ou atenção indesejada.</p>\n</div>\n<div class=\"mini-card\">\n<div class=\"roman\">Efeito Arcano</div>\n<h5>Destino Revelado</h5>\n<p>Desarmar, derrubar, intimidar ou recuperar 1 ponto de Sorte temporário.</p>\n</div>\n</div>"
+        },
+        {
+          "id": "sistemas",
+          "numero": "04",
+          "titulo": "Sistemas que Compõem o RPG",
+          "html": "<h4>4.1. Atributos e Pontos de Vida</h4>\n<p>Cinco atributos definem as capacidades de um personagem. Para criação, use 8 pontos distribuídos entre eles. É possível negativar um atributo para ganhar um ponto extra em outro, respeitando mínimo -1 e máximo +5.</p>\n<ul class=\"rpg-list\">\n<li><strong>Vigor:</strong> força física, resistência e imposição corporal.</li>\n<li><strong>Destreza:</strong> agilidade, reflexos, pontaria e furtividade.</li>\n<li><strong>Argúcia:</strong> percepção, intuição, leitura de pessoas e capacidade de notar detalhes.</li>\n<li><strong>Presença:</strong> carisma, força de vontade, intimidação e liderança.</li>\n<li><strong>Sorte:</strong> começa em 1, raramente aumenta, e permite rerrolar um dado ou ativar efeitos especiais.</li>\n</ul>\n<div class=\"callout\">\n<div class=\"callout-title\">✦ Fórmula de PV</div>\n<p><strong>Pontos de Vida:</strong> (Vigor × 4) + (Bônus de Sequência × 2).</p>\n</div>\n<h4>4.2. Sequências e Poderes</h4>\n<p>Cada personagem pertence a um Caminho, definido pelo Arcano Alma, e progride da Sequência 9 à 5 em campanhas comuns, podendo ir além em campanhas maiores. Cada Sequência concede novas habilidades, passivas ou ativas, que custam Pontos de Espírito.</p>\n<p><strong>PE inicial:</strong> 3 + Sequência atual. Recuperam-se com descanso.</p>\n<h4>4.3. Sistema de Atuação</h4>\n<p>Você não ganha XP por matar monstros. Você ganha XP por atuar: viver, vestir, pensar e agir de acordo com a essência do seu Caminho. Para digerir a poção do poder, você precisa se tornar o arquétipo.</p>\n<div class=\"table-wrap\">\n<table>\n<caption>Ganho de XP por Sessão</caption>\n<thead><tr><th>Ação</th><th>XP</th></tr></thead>\n<tbody>\n<tr><td>Participar da sessão</td><td>1 XP</td></tr>\n<tr><td>Atuação Menor</td><td>+1 XP</td></tr>\n<tr><td>Atuação Maior</td><td>+2 XP</td></tr>\n<tr><td>Vestimenta e estética condizentes com o Caminho</td><td>+1 XP</td></tr>\n<tr><td>Proferir uma máxima do Arcano</td><td>+1 XP extra</td></tr>\n</tbody>\n</table>\n</div>\n<div class=\"table-wrap\">\n<table>\n<caption>XP Necessário por Sequência</caption>\n<thead><tr><th>Avanço</th><th>XP Necessário</th></tr></thead>\n<tbody>\n<tr><td>Seq 9 → 8</td><td>6</td></tr>\n<tr><td>Seq 8 → 7</td><td>8</td></tr>\n<tr><td>Seq 7 → 6</td><td>10</td></tr>\n<tr><td>Seq 6 → 5</td><td>12</td></tr>\n<tr><td>Seq 5 → 4</td><td>14, pós-campanha</td></tr>\n</tbody>\n</table>\n</div>\n<h4>4.4. Rituais de Transcendência</h4>\n<p>O XP prepara o corpo e a mente, mas o verdadeiro salto de Sequência exige um Ritual de Transcendência. Cada Caminho tem seus próprios rituais, mas todos compartilham elementos: ingredientes raros, ato central, preço físico ou social e uma tentação perigosa.</p>\n<div class=\"callout example\">\n<div class=\"callout-title\">✦ Exemplo</div>\n<p><strong>Caminho do Enforcado, Seq 7→6:</strong> você deve se amarrar em local público por 24h e não recusar nenhum pedido. Se recusar, falha. Alguém pedirá algo terrível. O ritual força você a escolher entre sua moral e seu poder.</p>\n</div>\n<h4>4.5. Corrupção</h4>\n<p>Sempre que você falha em um teste de Corrupção, exigido em rituais ou ao usar poder extremo, ganha um Traço de Corrupção ligado ao seu Arcano Mente. Três traços tornam o personagem incontrolável em momentos de estresse. A Corrupção nunca é curada, apenas contida com rituais caríssimos.</p>"
+        },
+        {
+          "id": "criacao",
+          "numero": "05",
+          "titulo": "Criação de Personagem",
+          "html": "<h4>Passo a Passo</h4>\n<ol class=\"steps\">\n<li><strong>Distribua 8 pontos entre os atributos:</strong> Vigor, Destreza, Argúcia e Presença. Sorte começa fixo em 1.</li>\n<li><strong>Faça a Tiragem da Tríade:</strong> separe os Arcanos Maiores e puxe uma carta para Alma, Mente e Corpo. Registre se cada carta saiu Direita ou Invertida.</li>\n<li><strong>Defina seu Caminho e Sequência Inicial:</strong> o Arcano Alma determina seu Caminho. Todos começam na Sequência 9.</li>\n<li><strong>Calcule seus PV:</strong> use a fórmula (Vigor × 4) + (Bônus de Sequência × 2). Para Sequência 9, bônus = +2.</li>\n<li><strong>Defina sua Atuação Inicial:</strong> escolha roupas, acessórios e estética condizentes com seu Caminho.</li>\n<li><strong>Registre sua Mente e Corpo:</strong> anote traços psicológicos e marcas físicas sugeridas pela tiragem.</li>\n</ol>\n<h4>Exemplo de Ficha</h4>\n<pre class=\"sheet-block\">NOME: _________________________\nARQUÉTIPOS (Tríade):\n  Alma (Caminho): _____________ (Direito/Invertido)\n  Mente (Psique): _____________ (Direito/Invertido)\n  Corpo (Marca): _____________ (Direito/Invertido)\n\nATRIBUTOS:\n  Vigor: ___   Destreza: ___   Argúcia: ___   Presença: ___   Sorte: 1\n\nSEQUÊNCIA ATUAL: 9 (______________ Caminho)\nXP TOTAL: 0 / 6 (para Seq 8)\n\nPONTOS DE ESPÍRITO (PE): 3 (base) +0 (Seq 9) = 3\nPONTOS DE VIDA (PV): _____\n\nHABILIDADES DA SEQUÊNCIA 9:\n  • _________________________________\n\nTRAÇOS DE CORRUPÇÃO: (nenhum inicialmente)\n\nINVENTÁRIO (Londres 1890):\n  • _________________________________\n\nANOTAÇÕES:\n  • Arcano da Sessão atual: _______</pre>\n<h4>Exemplo de Tiragem e Interpretação</h4>\n<div class=\"trio-grid\">\n<div class=\"mini-card\"><div class=\"roman\">Alma</div><h5>A Estrela</h5><p>Direito. Caminho da Esperança e Cura.</p></div>\n<div class=\"mini-card\"><div class=\"roman\">Mente</div><h5>A Torre</h5><p>Invertido. Raiva contida e tendência à autodestruição.</p></div>\n<div class=\"mini-card\"><div class=\"roman\">Corpo</div><h5>O Enforcado</h5><p>Direito. Marcas de cordas no pescoço; sobreviveu a uma execução.</p></div>\n</div>\n<p>Resultado: um curandeiro que carrega uma raiva reprimida violenta, com cicatriz no pescoço de uma execução falha. Sua Corrupção futura tenderá a surtos de fúria em momentos de estresse.</p>"
+        },
+        {
+          "id": "mestre",
+          "numero": "06",
+          "titulo": "Orientações ao Mestre",
+          "html": "<ul class=\"rpg-list\">\n<li><strong>O Tarô não é aleatório:</strong> use as cartas para responder perguntas, não apenas para gerar números. Pergunte-se o que aquela carta significa para a narrativa agora.</li>\n<li><strong>Arcano da Sessão é seu aliado:</strong> planeje a sessão em torno da carta sorteada. Se saiu A Morte, antecipe transformações, perdas ou renascimentos. Se saiu O Diabo, introduza tentações.</li>\n<li><strong>XP por Atuação:</strong> seja liberal com o bônus de máxima do Arcano. Frases que soam como se saídas de uma carta de Tarô são divertidas e memoráveis.</li>\n<li><strong>Londres Vitoriana é personagem:</strong> use a cidade como fonte de tensão: névoa, multidões, polícia e becos perigosos.</li>\n<li><strong>Horror e Mistério acima de Combate:</strong> um bom combate é letal e rápido. Um bom mistério dura sessões. Equilibre 60% investigação/social, 30% exploração e 10% combate.</li>\n</ul>\n<div class=\"callout danger\">\n<div class=\"callout-title\">✦ Erro Comum</div>\n<p>Não trate o Tarô como um gerador de números. Ele é um parceiro narrativo. Se um jogador puxa O Enforcado durante uma investigação, ofereça uma pista que envolva sacrifício ou um ponto de vista invertido.</p>\n</div>"
+        },
+        {
+          "id": "glossario",
+          "numero": "07",
+          "titulo": "Glossário Rápido",
+          "html": "<div class=\"table-wrap\">\n<table>\n<caption>Termos Essenciais</caption>\n<thead><tr><th>Termo</th><th>Significado</th></tr></thead>\n<tbody>\n<tr><td>Alma</td><td>Um dos três Arcanos do personagem; define seu Caminho e poderes.</td></tr>\n<tr><td>Arcano da Sessão</td><td>Carta puxada pelo Mestre antes da sessão; define tom e bônus/malus.</td></tr>\n<tr><td>Atuação</td><td>Mecânica de ganho de XP baseada em interpretar seu Caminho.</td></tr>\n<tr><td>Beyonder</td><td>Ser que transcendeu a humanidade comum por um Caminho.</td></tr>\n<tr><td>Caminho</td><td>Cada um dos 22 Arcanos Maiores como fonte de poder.</td></tr>\n<tr><td>Cólera do Arcano</td><td>Desvantagem: rolar 3d12 descartando o maior.</td></tr>\n<tr><td>Corrupção</td><td>Traço negativo adquirido por falhas em rituais; ligado à Mente.</td></tr>\n<tr><td>Favor do Arcano</td><td>Vantagem: rolar 3d12 descartando o menor.</td></tr>\n<tr><td>Mente</td><td>Um dos três Arcanos; define traços psicológicos e manifestação da Corrupção.</td></tr>\n<tr><td>Sequência</td><td>Nível de poder dentro de um Caminho, de 9 a 0.</td></tr>\n<tr><td>Tríade do Ser</td><td>Alma, Mente e Corpo: os três Arcanos que definem o personagem.</td></tr>\n</tbody>\n</table>\n</div>"
+        }
+      ],
+      "fonteOriginal": "manual_arcanos_destino_html.html"
+    },
+    {
+      "id": "combate",
+      "ordem": 1,
+      "titulo": "Sistema de Combate",
+      "subtitulo": "Conflitos, Duelos e Sobrevivência nas Ruas de Londres",
+      "heroTexto": "Um módulo para combates rápidos, letais e narrativos, onde cada bala, lâmina, reação e carta revelada pode alterar o destino de uma cena inteira.",
+      "tema": "theme-combate",
+      "essencia": "Combates devem ser rápidos, perigosos e memoráveis. Em Londres, uma lâmina, uma bala ou uma escolha ruim podem encerrar uma lenda.",
+      "nav": [
+        {
+          "label": "Filosofia do Combate",
+          "href": "#filosofia"
+        },
+        {
+          "label": "PV e Ferimentos",
+          "href": "#pv-ferimentos"
+        },
+        {
+          "label": "Defesa e Armadura",
+          "href": "#defesa"
+        },
+        {
+          "label": "Ações em Combate",
+          "href": "#acoes"
+        },
+        {
+          "label": "Modificadores",
+          "href": "#modificadores"
+        },
+        {
+          "label": "Armas e Dano",
+          "href": "#armas"
+        },
+        {
+          "label": "Dano de Sequência",
+          "href": "#habilidades"
+        },
+        {
+          "label": "Iniciativa",
+          "href": "#iniciativa"
+        },
+        {
+          "label": "Escala de Encontros",
+          "href": "#encontros"
+        },
+        {
+          "label": "Exemplo de Combate",
+          "href": "#exemplo"
+        },
+        {
+          "label": "Consulta Rápida",
+          "href": "#consulta"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Combate",
+          "html": "<p class=\"lead\">Em Arcanos do Destino, combate é rápido, letal e narrativo. Um tiro de revólver pode matar um humano comum instantaneamente, e um Beyonder descuidado não dura muito mais.</p>\n<p>A filosofia do sistema é: evite combates desnecessários, mas quando eles acontecerem, que sejam memoráveis. Diferente de sistemas de fantasia heroica, aqui os personagens não são tanques de dano.</p>\n<p>A vantagem dos Beyonders está em seus poderes de Sequência e na capacidade de inclinar o destino, principalmente através do Favor do Arcano, não em acumular pontos de vida.</p>\n<div class=\"callout danger\"><div class=\"callout-title\">✦ Dica de Mestre</div><p>Um combate bem desenhado em Arcanos do Destino dura de 3 a 5 rodadas. Mais que isso, e a sensação de letalidade se perde. Menos que isso, e o confronto parece trivial.</p></div>"
+        },
+        {
+          "id": "pv-ferimentos",
+          "numero": "02",
+          "titulo": "Pontos de Vida e Estados de Ferimento",
+          "html": "<h4>2.1. Cálculo de Pontos de Vida</h4>\n<p>Os Pontos de Vida representam a capacidade de resistir a dano físico, fadiga e choque. A fórmula leva em conta o Vigor, atributo físico, e a Sequência, nível de poder.</p>\n<div class=\"formula\">PV = (Vigor × 4) + (Bônus de Sequência × 2)</div>\n<div class=\"table-wrap\"><table><caption>Bônus de PV por Sequência</caption><thead><tr><th>Sequência</th><th>Bônus de PV</th><th>Exemplo — Vigor 3</th><th>Exemplo — Vigor 5</th></tr></thead><tbody><tr><td>9</td><td>+2</td><td>12+4 = 16</td><td>20+4 = 24</td></tr><tr><td>8</td><td>+4</td><td>12+8 = 20</td><td>20+8 = 28</td></tr><tr><td>7</td><td>+6</td><td>12+12 = 24</td><td>20+12 = 32</td></tr><tr><td>6</td><td>+10</td><td>12+20 = 32</td><td>20+20 = 40</td></tr><tr><td>5</td><td>+15</td><td>12+30 = 42</td><td>20+30 = 50</td></tr><tr><td>4</td><td>+22</td><td>12+44 = 56</td><td>20+44 = 64</td></tr></tbody></table></div>\n<h4>2.2. Estados de Ferimento</h4>\n<p>Conforme o personagem perde PV, ele sofre penalidades progressivas que refletem a dificuldade de agir sob dor e choque.</p>\n<div class=\"table-wrap\"><table><caption>Limiares de Estado</caption><thead><tr><th>% PV Restante</th><th>Estado</th><th>Efeito</th></tr></thead><tbody><tr><td>≥ 50%</td><td>Ileso</td><td>Nenhuma penalidade.</td></tr><tr><td>25% a 49%</td><td>Ferido</td><td>-1 em todos os testes.</td></tr><tr><td>10% a 24%</td><td>Gravemente Ferido</td><td>-2 em todos os testes. Só pode realizar uma ação por turno.</td></tr><tr><td>1% a 9%</td><td>Crítico</td><td>-3 em todos os testes. Só pode se mover ou falar; não pode atacar ou usar habilidades.</td></tr><tr><td>0</td><td>Inconsciente</td><td>Role 2d12 vs. Vigor, Dif 12. Falha: morte em 1d4 turnos. Sucesso: inconsciente por 1d6 horas.</td></tr><tr><td>≤ -5</td><td>Morto</td><td>Personagem morre. Rituais de ressurreição são extremamente raros e perigosos.</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "defesa",
+          "numero": "03",
+          "titulo": "Defesa e Armadura",
+          "html": "<h4>3.1. Defesa Base</h4>\n<p>Em vez de Classe de Armadura, usamos Defesa Base, que representa agilidade natural, esquiva e percepção de perigo do personagem.</p>\n<div class=\"formula\">DB = Destreza + 7 <small>(mínimo 8, máximo 12)</small></div>\n<div class=\"table-wrap\"><table><caption>Destreza e Defesa Base</caption><thead><tr><th>Destreza</th><th>DB</th></tr></thead><tbody><tr><td>-1</td><td>6</td></tr><tr><td>0</td><td>7</td></tr><tr><td>1</td><td>8</td></tr><tr><td>2</td><td>9</td></tr><tr><td>3</td><td>10</td></tr><tr><td>4</td><td>11</td></tr><tr><td>5</td><td>12</td></tr></tbody></table></div>\n<h4>3.2. Reação — Esquiva e Bloqueio</h4>\n<ul class=\"rpg-list\"><li><strong>Esquiva:</strong> ao ser alvo de um ataque, gaste sua Reação para impor Cólera do Arcano ao atacante. Faça Destreza vs. Dif 13. Se passar, reduz o dano à metade.</li><li><strong>Bloqueio:</strong> se estiver com escudo, bengala pesada ou item similar, reduza o dano sofrido em 1d6.</li><li><strong>Ataque de Oportunidade:</strong> se um inimigo sair do seu alcance corpo a corpo sem usar Retirada, você pode atacá-lo gratuitamente.</li></ul>\n<div class=\"callout example\"><div class=\"callout-title\">✦ Exemplo</div><p>Margaret, Destreza 4 e DB 11, é atacada por um capanga. Ela usa Esquiva: o capanga rola com Cólera. Margaret testa Destreza vs. 13, tira 14, e reduz o dano à metade.</p></div>\n<h4>3.3. Armadura na Era Vitoriana</h4>\n<p>Armaduras completas são raras e impraticáveis nas ruas de Londres. O que existe são vestimentas que oferecem Redução de Dano limitada, geralmente com penalidades.</p>\n<div class=\"table-wrap\"><table><caption>Vestuário Protetor</caption><thead><tr><th>Vestuário</th><th>RD</th><th>Penalidade</th></tr></thead><tbody><tr><td>Casacão de couro grosso</td><td>1</td><td>-1 em Destreza</td></tr><tr><td>Colete à prova de balas rudimentar</td><td>2 contra balas, 1 contra lâminas</td><td>-2 em Destreza, muito caro</td></tr><tr><td>Sobretudo de lã pesada</td><td>0</td><td>Nenhuma, apenas estilo</td></tr><tr><td>Roupas com selos místicos</td><td>1 contra dano mágico</td><td>Nenhuma</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "acoes",
+          "numero": "04",
+          "titulo": "Ações em Combate",
+          "html": "<h4>4.1. Estrutura do Turno</h4>\n<ol class=\"steps\"><li>Declaração de Ações, opcional e usada apenas para ações complexas.</li><li>Execução, da maior iniciativa para a menor.</li><li>Reações, que podem interromper a ordem.</li><li>Fim do Turno, quando efeitos de duração diminuem.</li></ol>\n<h4>4.2. Ação Padrão</h4>\n<div class=\"table-wrap\"><table><caption>Ações Padrão — 1 por turno</caption><thead><tr><th>Ação</th><th>Descrição</th></tr></thead><tbody><tr><td>Atacar corpo a corpo</td><td>Rolagem 2d12 + Vigor vs. DB do alvo.</td></tr><tr><td>Atirar à distância</td><td>Rolagem 2d12 + Destreza vs. DB do alvo, ou vs. 10 se surpresa.</td></tr><tr><td>Usar Habilidade de Sequência</td><td>Gasta PE, rolagem conforme a habilidade.</td></tr><tr><td>Ataque em área</td><td>Sequência 5+. Afeta múltiplos alvos; uma rolagem comparada à DB de cada um.</td></tr><tr><td>Preparar Ação</td><td>Define gatilho; gasta Reação para ativar.</td></tr><tr><td>Usar Item</td><td>Poção, bandagem ou grimório.</td></tr><tr><td>Correr</td><td>Move o dobro do deslocamento, de 10m para 20m.</td></tr><tr><td>Retirada</td><td>Move deslocamento normal sem provocar ataque de oportunidade.</td></tr></tbody></table></div>\n<h4>4.3. Ação Bônus</h4>\n<div class=\"table-wrap\"><table><caption>Ações Bônus — 1 por turno, condicional</caption><thead><tr><th>Ação</th><th>Quando permitida</th></tr></thead><tbody><tr><td>Ataque secundário</td><td>Após ataque padrão corpo a corpo com arma principal.</td></tr><tr><td>Sacar ou guardar arma</td><td>Antes ou depois de atacar, não ambos.</td></tr><tr><td>Falar uma frase curta</td><td>Até 10 palavras.</td></tr><tr><td>Mover-se furtivamente</td><td>Após atacar ou usar habilidade, com teste de Destreza.</td></tr><tr><td>Poder de Sequência leve</td><td>Conforme descrição do Caminho.</td></tr><tr><td>Recarregar arma de 1 tiro</td><td>Rifle de caça ou zarabatana.</td></tr></tbody></table></div>\n<div class=\"callout danger\"><div class=\"callout-title\">✦ O que NÃO é ação bônus</div><p>Beber poção, usar kit de primeiros socorros, recarregar revólver, atacar novamente com a mesma arma, a menos que uma habilidade específica permita.</p></div>\n<h4>4.4. Reação</h4>\n<div class=\"table-wrap\"><table><caption>Reações — 1 por rodada, fora do turno</caption><thead><tr><th>Reação</th><th>Gatilho</th><th>Efeito</th></tr></thead><tbody><tr><td>Esquiva</td><td>Ser alvo de ataque</td><td>Imposição de Cólera + possível redução de dano.</td></tr><tr><td>Bloqueio</td><td>Ser alvo de ataque corpo a corpo</td><td>Reduz dano em 1d6.</td></tr><tr><td>Ataque de Oportunidade</td><td>Inimigo sai do alcance sem Retirada</td><td>Um ataque gratuito.</td></tr><tr><td>Contra-ataque</td><td>Ser atingido em corpo a corpo</td><td>Conforme habilidade do Caminho.</td></tr><tr><td>Proteger Aliado</td><td>Aliado adjacente é alvo</td><td>Você se torna o novo alvo do ataque.</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "modificadores",
+          "numero": "05",
+          "titulo": "Modificadores de Ataque",
+          "html": "<h4>5.1. Bônus e Penalidades Circunstanciais</h4>\n<p>Diversas situações no campo de batalha alteram sua rolagem de ataque. A tabela abaixo resume os modificadores mais comuns.</p>\n<div class=\"table-wrap\"><table><caption>Modificadores de Ataque</caption><thead><tr><th>Situação</th><th>Modificador</th></tr></thead><tbody><tr><td>Flanqueando</td><td>+2</td></tr><tr><td>Ataque nas costas</td><td>+4</td></tr><tr><td>Inimigo caído</td><td>+3</td></tr><tr><td>Alvo imóvel</td><td>+6</td></tr><tr><td>Cobertura parcial</td><td>-2</td></tr><tr><td>Cobertura total</td><td>-5</td></tr><tr><td>Clima adverso</td><td>-1 a -3</td></tr><tr><td>Escuridão</td><td>-4</td></tr><tr><td>Ferido</td><td>-1</td></tr><tr><td>Gravemente Ferido</td><td>-2</td></tr><tr><td>Crítico</td><td>-3</td></tr></tbody></table></div>\n<h4>5.2. Favor e Cólera do Arcano</h4>\n<p>Em combate, Favor do Arcano e Cólera do Arcano podem ser obtidos por situações específicas.</p>\n<div class=\"stat-grid\"><div class=\"mini-card\"><div class=\"roman\">Favor</div><h5>3d12, descarte o menor</h5><p>Inclina o destino a seu favor em ataques, testes e momentos decisivos.</p></div><div class=\"mini-card\"><div class=\"roman\">Cólera</div><h5>3d12, descarte o maior</h5><p>O destino se volta contra você, reduzindo drasticamente a chance de extremos positivos.</p></div><div class=\"mini-card\"><div class=\"roman\">Sorte</div><h5>1 ponto</h5><p>Pode conceder Favor em um ataque ou teste importante.</p></div></div>\n<div class=\"table-wrap\"><table><caption>Favor em Combate</caption><thead><tr><th>Situação</th><th>Efeito</th></tr></thead><tbody><tr><td>Gastar 1 ponto de Sorte</td><td>Favor em um ataque.</td></tr><tr><td>Arcano da Sessão = sua Alma</td><td>Favor durante todo o combate, podendo ser usado duas vezes.</td></tr><tr><td>Preparação ritualística pré-combate</td><td>Favor no primeiro ataque.</td></tr><tr><td>Inimigo com medo de você</td><td>Favor por 1 turno.</td></tr></tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Cólera em Combate</caption><thead><tr><th>Situação</th><th>Efeito</th></tr></thead><tbody><tr><td>Traço de Corrupção ativado</td><td>Cólera por toda a cena de combate.</td></tr><tr><td>Território hostil</td><td>Cólera enquanto no local.</td></tr><tr><td>Arcano da Sessão invertido em relação à sua Alma</td><td>Cólera durante todo o combate, aplicado duas vezes a escolha do Mestre.</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "armas",
+          "numero": "06",
+          "titulo": "Armas e Dano",
+          "html": "<h4>6.1. Armas da Era Vitoriana</h4>\n<p>Armas de fogo são letais, barulhentas e lentas de recarregar. Armas brancas são silenciosas e rápidas, mas causam menos dano. A escolha entre uma e outra define estratégias de combate.</p>\n<div class=\"table-wrap\"><table><caption>Armas Corpo a Corpo</caption><thead><tr><th>Arma</th><th>Dano</th><th>Alcance</th><th>Notas</th></tr></thead><tbody><tr><td>Soco</td><td>1d4 + Vigor</td><td>Corpo a corpo</td><td>Pode derrubar, teste Vigor vs. 12.</td></tr><tr><td>Faca/Punhal</td><td>1d6 + Destreza</td><td>Corpo a corpo</td><td>Crítico 19-20 em 2d12.</td></tr><tr><td>Bengala-pesada</td><td>1d8 + Vigor</td><td>Corpo a corpo</td><td>Pode quebrar em crítico, virando 1d6.</td></tr><tr><td>Damasco</td><td>1d8 + Destreza</td><td>Corpo a corpo</td><td>+1 para intimidar.</td></tr><tr><td>Punho de ferro</td><td>1d6 + Vigor</td><td>Corpo a corpo</td><td>Ignora 1 ponto de RD.</td></tr></tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Armas de Fogo</caption><thead><tr><th>Arma</th><th>Dano</th><th>Alcance</th><th>Munição</th><th>Recarga</th></tr></thead><tbody><tr><td>Revólver</td><td>2d6</td><td>15/30/60m</td><td>6</td><td>Ação padrão para 2 tiros; ação completa para 6.</td></tr><tr><td>Rifle de caça</td><td>2d8</td><td>30/60/120m</td><td>1</td><td>Ação bônus.</td></tr></tbody></table></div>\n<h4>6.2. Regras Especiais para Armas de Fogo</h4>\n<ul class=\"rpg-list\"><li><strong>Falha de pólvora:</strong> se tirar 2 natural, a arma falha. Gaste uma ação padrão para limpar e destravar.</li><li><strong>Barulho:</strong> um tiro atrai atenção em 1d4 turnos: policiais, curiosos ou criaturas atraídas pelo som.</li><li><strong>Munição escassa:</strong> balas são fáceis de encontrar, mas o Mestre pode pedir controle de estoque em cercos ou investigações.</li></ul>\n<h4>6.3. Crítico e Falha</h4>\n<div class=\"table-wrap\"><table><caption>Efeitos Especiais</caption><thead><tr><th>Resultado</th><th>Efeito em Combate</th></tr></thead><tbody><tr><td>24 — 12+12</td><td>Dano máximo. Escolha um Efeito Arcano: Desarmar, Derrubar, Intimidação por 1d4 turnos ou recuperar 1 ponto de Sorte temporário.</td></tr><tr><td>2 — 1+1</td><td>Falha crítica. Arma de fogo falha; arma corpo a corpo faz você perder equilíbrio; habilidade de Sequência causa efeito colateral, 1d6 de dano a si mesmo.</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "habilidades",
+          "numero": "07",
+          "titulo": "Dano de Habilidades de Sequência",
+          "html": "<p>As habilidades dos Caminhos têm dano progressivo de acordo com a Sequência. Todas custam Pontos de Espírito e geralmente exigem uma rolagem de ataque com 2d12 + atributo relevante.</p>\n<div class=\"table-wrap\"><table><caption>Dano Base por Sequência</caption><thead><tr><th>Sequência</th><th>Dano Típico</th><th>Exemplo de Habilidade</th></tr></thead><tbody><tr><td>9</td><td>1d6 + Atributo</td><td>Toque Gélido, Sacerdotisa</td></tr><tr><td>8</td><td>1d8 + Atributo</td><td>Lâmina de Sombra, Mago</td></tr><tr><td>7</td><td>2d6 + Atributo</td><td>Explosão de Dor, Enforcado</td></tr><tr><td>6</td><td>2d8 + Atributo</td><td>Raio do Caos, Torre</td></tr><tr><td>5</td><td>3d6 + Atributo</td><td>Tempestade de Sigilos, Mago</td></tr></tbody></table></div>\n<div class=\"callout example\"><div class=\"callout-title\">✦ PE e Recuperação</div><p>Personagens começam com 3 PE na Sequência 9 e ganham +1 PE por Sequência subsequente. Recuperam 1 PE por hora de descanso leve ou todos os PE após uma noite de sono completo de 8 horas.</p></div>"
+        },
+        {
+          "id": "iniciativa",
+          "numero": "08",
+          "titulo": "Iniciativa",
+          "html": "<h4>8.1. Rolagem de Iniciativa</h4>\n<div class=\"formula\">Iniciativa = 2d12 + Argúcia</div>\n<p>A ordem de ação é da maior para a menor. Em caso de empate, o maior atributo de Argúcia decide; se persistir, os personagens agem simultaneamente.</p>\n<h4>8.2. Modificadores de Iniciativa</h4>\n<div class=\"table-wrap\"><table><caption>Situações Especiais</caption><thead><tr><th>Situação</th><th>Modificador</th></tr></thead><tbody><tr><td>Emboscada</td><td>O alvo não rola iniciativa no primeiro turno; age por último.</td></tr><tr><td>Arma sacada vs. não sacada</td><td>+2 para quem já tem a arma na mão.</td></tr><tr><td>Habilidade de Sequência</td><td>Exemplo: Visão de Corvo concede +1d4 na iniciativa.</td></tr><tr><td>Surpresa Total</td><td>Atacante ganha um turno completo antes da iniciativa normal.</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "encontros",
+          "numero": "09",
+          "titulo": "Escala de Encontros para Grupos de 4 a 5 Jogadores",
+          "html": "<p>Para construir combates equilibrados, use esta tabela como guia. Um chefe sozinho é mais perigoso que vários capangas, mas capangas em bando podem sobrecarregar o grupo por ação numérica.</p>\n<div class=\"table-wrap\"><table><caption>Dificuldade por Sequência do Grupo</caption><thead><tr><th>Sequência do Grupo</th><th>Inimigos Comuns</th><th>Inimigo Chefe</th><th>Exemplo</th></tr></thead><tbody><tr><td>9</td><td>4-6 capangas, 8 PV cada</td><td>Humano especial, 20 PV, Seq 8</td><td>Cultistas armados com facas</td></tr><tr><td>8</td><td>6-8 capangas ou 3 monstros menores, 12 PV</td><td>Serial Killer, 28 PV, Seq 7</td><td>Vampiro iniciante</td></tr><tr><td>7</td><td>8-10 capangas com revólveres ou 4 monstros médios, 18 PV</td><td>Beyonder rival, 32 PV, Seq 6</td><td>Inquisidor caído</td></tr><tr><td>6</td><td>10-12 capangas com rifles ou 3 monstros fortes, 25 PV</td><td>Anjo Menor, 45 PV, Seq 5</td><td>Demônio de Névoa</td></tr><tr><td>5</td><td>12-15 capangas ou 4 monstros fortes, 30 PV</td><td>Santo Corrupto, 65 PV, Seq 4</td><td>Mestre do Caos</td></tr></tbody></table></div>\n<h4>9.1. Regras para Capangas em Bando</h4>\n<p>Quando 4 ou mais capangas atacam o mesmo alvo, eles agem no mesmo turno, com iniciativa única, e fazem ataques combinados.</p>\n<div class=\"formula\">Dano = dano base da arma + 1 para cada 2 capangas além do primeiro</div>\n<div class=\"callout example\"><div class=\"callout-title\">✦ Exemplo</div><p>6 capangas com facas, dano 1d6, atacam juntos. Dano = 1d6 + 2, pois há 4 capangas extras e cada 2 concedem +1.</p></div>\n<h4>9.2. Chefes com Ações Lendárias</h4>\n<p>Chefes de Sequência 6 ou superior podem ter Ações Lendárias, ações especiais realizadas fora do próprio turno, gastando Pontos de Ação Lendária. Recuperam 1 por turno, máximo 3.</p>\n<ul class=\"rpg-list\"><li><strong>Ataque de Cauda, 1 ponto:</strong> ataque corpo a corpo em um alvo adjacente.</li><li><strong>Chamado de Ajuda, 2 pontos:</strong> invoca 1d4 capangas.</li><li><strong>Teleporte Sombrio, 2 pontos:</strong> move-se 10m sem provocar ataque de oportunidade.</li><li><strong>Grito de Terror, 3 pontos:</strong> todos em cone de 15m testam Presença vs. 15 ou ficam com medo por 1 rodada.</li></ul>"
+        },
+        {
+          "id": "exemplo",
+          "numero": "10",
+          "titulo": "Exemplo de Combate Resumido",
+          "html": "<p><strong>Cenário:</strong> beco em Whitechapel, chuva fraca, -1 em ataques à distância. Grupo de 4 jogadores, Sequência 8, contra 4 capangas e 1 chefe: Jack, 30 PV.</p>\n<pre class=\"sheet-block\">Turno 1\n\nIniciativa:\nMargaret (20) → Jack (18) → Rebecca (17) → Capangas (10) → Finn (7) → Elias (6).\n\nMargaret usa Visão de Aura em Jack e revela ponto fraco: +2 em ataques contra ele.\n\nJack ataca Rebecca com Lâmina de Sangue, 2d12+3 vs. DB 12. Acerta.\nRebecca usa Esquiva, Destreza vs. 13, sucesso. Dano reduzido à metade: 7 PV.\nRebecca agora está Ferida: -1.\n\nRebecca ataca Jack com Garras de Névoa, 2d12+5-1 vs. DB 10. Acerta.\nDano: 12. Jack fica com 18 PV.\n\nCapangas atacam Finn em bando. Rolagem única. Acertam.\nFinn bloqueia com bengala, reduzindo 1d6. Dano final: 11.\nFinn fica Ferido: -1.\n\nFinn ataca e mata um capanga.\n\nElias usa Símbolo de Alarme, defensivo, +2 DB, e saca revólver.</pre>\n<div class=\"callout example\"><div class=\"callout-title\">✦ Resultado</div><p>Fim do Turno 1: Jack com 18 PV, 3 capangas vivos, Rebecca e Finn Feridos. Combate equilibrado, com vantagem tática para os jogadores devido ao número, mas com perigo real de morte.</p></div>"
+        },
+        {
+          "id": "consulta",
+          "numero": "11",
+          "titulo": "Tabela de Consulta Rápida",
+          "html": "<div class=\"table-wrap\"><table><caption>Resumo de Modificadores e Ações</caption><thead><tr><th>Item</th><th>Valor/Efeito</th></tr></thead><tbody><tr><td>Defesa Base</td><td>Destreza + 7</td></tr><tr><td>Pontos de Vida</td><td>(Vigor × 4) + (Bônus Seq × 2)</td></tr><tr><td>Iniciativa</td><td>2d12 + Argúcia</td></tr><tr><td>Favor do Arcano</td><td>3d12, descarta o menor</td></tr><tr><td>Cólera do Arcano</td><td>3d12, descarta o maior</td></tr><tr><td>Crítico</td><td>Dano máximo + Efeito Arcano</td></tr><tr><td>Falha</td><td>Arma falha ou perde movimento</td></tr><tr><td>Ação Padrão</td><td>Atacar, usar habilidade, correr etc.</td></tr><tr><td>Ação Bônus</td><td>Ataque secundário, sacar arma, falar.</td></tr><tr><td>Reação</td><td>Esquiva, bloqueio, ataque de oportunidade.</td></tr></tbody></table></div>"
+        }
+      ],
+      "fonteOriginal": "Sistema de Combate_AD.html"
+    },
+    {
+      "id": "horror-sanidade",
+      "ordem": 2,
+      "titulo": "Sistema de Horror e Sanidade",
+      "subtitulo": "A mente como campo de batalha · O preço de encarar o inominável",
+      "heroTexto": "Encarar o oculto, testemunhar o impossível e confrontar a própria fragilidade mental não são detalhes da narrativa: são mecânicas centrais. Quando a mente falha, o personagem não morre — ele se transforma.",
+      "tema": "theme-horror",
+      "essencia": "O horror aqui não é punição. É pressão, transformação e consequência. A mente sobrevive — mas nunca volta exatamente igual.",
+      "nav": [
+        {
+          "label": "Filosofia",
+          "href": "#filosofia"
+        },
+        {
+          "label": "Atributo Sanidade",
+          "href": "#sanidade"
+        },
+        {
+          "label": "Eventos de Horror",
+          "href": "#eventos"
+        },
+        {
+          "label": "Traumas Mentais",
+          "href": "#traumas"
+        },
+        {
+          "label": "Níveis de Sanidade",
+          "href": "#limiares"
+        },
+        {
+          "label": "Insanidade Temporária",
+          "href": "#insanidade"
+        },
+        {
+          "label": "Corrupção",
+          "href": "#corrupcao"
+        },
+        {
+          "label": "Horror Coletivo",
+          "href": "#coletivo"
+        },
+        {
+          "label": "Recuperação",
+          "href": "#recuperacao"
+        },
+        {
+          "label": "Caminhos e Horror",
+          "href": "#caminhos"
+        },
+        {
+          "label": "Tabelas do Mestre",
+          "href": "#mestre"
+        },
+        {
+          "label": "Exemplo",
+          "href": "#exemplo"
+        },
+        {
+          "label": "Resumo",
+          "href": "#resumo"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Sistema",
+          "html": "<p class=\"lead\">Em Arcanos do Destino, o horror não é apenas um tempero narrativo — é uma mecânica central.</p>\n<p>Encarar o oculto, testemunhar o impossível e confrontar a fragilidade mental são partes tão importantes quanto o combate. A Sanidade representa a capacidade da mente de processar o horror sem se quebrar. Quando ela falha, o personagem não morre: ele se transforma, temporária ou permanentemente.</p>\n<div class=\"callout danger\"><div class=\"callout-title\">✧ Princípios do Horror</div>\n<ul class=\"rpg-list\">\n<li><strong>O horror é acumulativo:</strong> uma coisa estranha perturba; várias em sequência quebram a mente.</li>\n<li><strong>O horror é pessoal:</strong> cada personagem reage de forma diferente ao mesmo evento.</li>\n<li><strong>O horror é contextual:</strong> o que aterroriza um Mago pode não afetar um Enforcado.</li>\n<li><strong>O horror tem recompensa:</strong> encarar o horror pode trazer poder, conhecimento e crescimento.</li>\n</ul>\n</div>"
+        },
+        {
+          "id": "sanidade",
+          "numero": "02",
+          "titulo": "O Atributo Sanidade",
+          "html": "<p class=\"lead\">Sanidade, ou SAN, é um atributo derivado calculado a partir da Sequência e da Presença.</p>\n<p>Ela representa a resiliência mental do personagem — sua capacidade de processar o horror sem colapsar.</p>\n<div class=\"formula\"><strong>Sanidade Base = (Presença × 2) + (Sequência × 2) + 10</strong><span>Quanto mais próximo do oculto, mais a mente é exigida.</span></div>\n<div class=\"table-wrap\"><table><caption>Exemplos de Sanidade</caption><thead><tr><th>Sequência</th><th>Presença 2</th><th>Presença 3</th><th>Presença 4</th><th>Presença 5</th></tr></thead><tbody>\n<tr><td>9</td><td>32</td><td>34</td><td>36</td><td>38</td></tr>\n<tr><td>8</td><td>30</td><td>32</td><td>34</td><td>36</td></tr>\n<tr><td>7</td><td>28</td><td>30</td><td>32</td><td>34</td></tr>\n<tr><td>6</td><td>26</td><td>28</td><td>30</td><td>32</td></tr>\n<tr><td>5</td><td>24</td><td>26</td><td>28</td><td>30</td></tr>\n</tbody></table></div>\n<div class=\"callout violet\"><div class=\"callout-title\">Nota Narrativa</div><p>Quanto maior a Sequência, menor a Sanidade base. Isso parece contraditório, mas faz sentido: quanto mais poder um Beyonder tem, mais próximo ele está da Corrupção e do horror oculto. Personagens poderosos são mentalmente mais frágeis porque viram demais.</p></div>"
+        },
+        {
+          "id": "eventos",
+          "numero": "03",
+          "titulo": "Eventos de Horror e Testes de Sanidade",
+          "html": "<p class=\"lead\">O Mestre pede um Teste de Sanidade quando o personagem testemunha algo que a mente não deveria processar.</p>\n<div class=\"formula\"><strong>Teste de Sanidade = 2d12 + Presença vs. Dificuldade</strong><span>A dificuldade normalmente varia de 10 a 20+.</span></div>\n<h4>Quando Testar Sanidade</h4>\n<ul class=\"rpg-list\">\n<li>Testemunhar morte brutal: Dif 12–14.</li>\n<li>Encontrar criatura aterrorizante: Dif 10 para comuns; 14–18 para únicas ou horríficas.</li>\n<li>Testemunhar evento sobrenatural extremo: Dif 14–18.</li>\n<li>Falhar em ritual perigoso: Dif 12–16.</li>\n<li>Sofrer efeito de Corrupção: Dif 12–14.</li>\n<li>Sonhar com visões do além: Dif 10–14.</li>\n<li>Ser alvo de habilidade de horror, como Morte, Lua ou Diabo: Dif conforme a habilidade.</li>\n<li>Acumular 3 ou mais traumas ativos: teste diário Dif 12 para não ganhar trauma permanente.</li>\n</ul>\n<div class=\"table-wrap\"><table><caption>Dificuldades por Tipo de Evento</caption><thead><tr><th>Tipo de Evento</th><th>Dificuldade</th><th>Exemplo</th></tr></thead><tbody>\n<tr><td>Horror Leve</td><td>10</td><td>Ver um cadáver em estado normal.</td></tr>\n<tr><td>Horror Moderado</td><td>12</td><td>Ver um espírito pela primeira vez.</td></tr>\n<tr><td>Horror Forte</td><td>14</td><td>Testemunhar uma morte violenta.</td></tr>\n<tr><td>Horror Extremo</td><td>16</td><td>Ver um amigo morrer de forma horrível.</td></tr>\n<tr><td>Horror Traumático</td><td>18</td><td>Ser possuído ou testemunhar evento cósmico.</td></tr>\n<tr><td>Horror Insanidade</td><td>20+</td><td>Encarar um deus menor olho no olho.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Resultados do Teste de Sanidade</caption><thead><tr><th>Resultado</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Sucesso</td><td>Mantém a compostura. Nenhuma perda de Sanidade.</td></tr>\n<tr><td>Falha por 1–4</td><td>Perde 1d4 de Sanidade e ganha Trauma Temporário.</td></tr>\n<tr><td>Falha por 5–9</td><td>Perde 1d6 de Sanidade e ganha Trauma Leve.</td></tr>\n<tr><td>Falha por 10+</td><td>Perde 1d8 de Sanidade, ganha Trauma Moderado e uma Fobia permanente até tratamento.</td></tr>\n<tr><td>Falha Crítica — 2 natural</td><td>Perde 2d6 de Sanidade, ganha Trauma Grave e Insanidade Temporária imediata.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "traumas",
+          "numero": "04",
+          "titulo": "Traumas e Condições Mentais",
+          "html": "<p class=\"lead\">Traumas são marcas mentais causadas pelo horror. Eles podem durar uma cena, horas, dias ou até serem curados por métodos difíceis.</p>\n<div class=\"table-wrap\"><table><caption>Traumas Temporários — até o fim da cena</caption><thead><tr><th>Trauma</th><th>Efeito</th><th>Exemplo de Causa</th></tr></thead><tbody>\n<tr><td>Tremores</td><td>-1 em testes de Destreza.</td><td>Viu algo horrível.</td></tr>\n<tr><td>Náusea</td><td>-1 em testes de Vigor.</td><td>Cheiro de morte.</td></tr>\n<tr><td>Confusão Leve</td><td>-1 em testes de Argúcia.</td><td>Visão perturbadora.</td></tr>\n<tr><td>Hesitação</td><td>-1 em testes de Presença.</td><td>Medo do desconhecido.</td></tr>\n<tr><td>Flashback</td><td>Revê momento horrível e perde a próxima ação.</td><td>Trauma específico ativado.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Traumas Leves — 1d4 horas</caption><thead><tr><th>Trauma</th><th>Efeito</th><th>Exemplo de Causa</th></tr></thead><tbody>\n<tr><td>Medo do Local</td><td>Não pode entrar no local do trauma sem Presença Dif 12.</td><td>Sobreviveu a ataque em um beco.</td></tr>\n<tr><td>Paranoia Leve</td><td>Suspeita de todos. -2 em testes sociais.</td><td>Foi enganado ou traído.</td></tr>\n<tr><td>Insônia Leve</td><td>Precisa de 1 hora extra de descanso para recuperar PE.</td><td>Pesadelos recorrentes.</td></tr>\n<tr><td>Tique Nervoso</td><td>Tique atrapalha furtividade. -2 em testes.</td><td>Estresse pós-traumático.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Traumas Moderados — 1d4 dias</caption><thead><tr><th>Trauma</th><th>Efeito</th><th>Exemplo de Causa</th></tr></thead><tbody>\n<tr><td>Fobia Específica</td><td>Presença Dif 14 para agir normalmente diante da fobia.</td><td>Quase morreu afogado.</td></tr>\n<tr><td>Paranoia Moderada</td><td>-4 em testes sociais. Pode recusar ajuda de aliados.</td><td>Foi traído por alguém próximo.</td></tr>\n<tr><td>Pesadelos Constantes</td><td>Recupera apenas metade dos PE por noite. Presença Dif 12 para sono normal.</td><td>Testemunhou algo insano.</td></tr>\n<tr><td>Alucinações Leves</td><td>Mestre pode inserir pistas falsas. 20% de chance de perceber algo errado por cena.</td><td>Exposição prolongada ao oculto.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Traumas Graves — permanentes até cura difícil</caption><thead><tr><th>Trauma</th><th>Efeito</th><th>Exemplo de Causa</th></tr></thead><tbody>\n<tr><td>Fobia Severa</td><td>Pânico na presença da fobia. Presença Dif 18 para resistir.</td><td>Encarou um deus menor.</td></tr>\n<tr><td>Personalidade Fragmentada</td><td>Segunda personalidade emerge sob estresse. Presença Dif 14 para evitar.</td><td>Corrupção extrema.</td></tr>\n<tr><td>Insanidade Permanente</td><td>Age de forma errática; Mestre controla em momentos de estresse.</td><td>Falha crítica em Dif 20+.</td></tr>\n<tr><td>Corrupção Mental</td><td>Conexão com entidade do além. -4 contra possessão.</td><td>Contato com o inominável.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "limiares",
+          "numero": "05",
+          "titulo": "Níveis de Sanidade e Efeitos",
+          "html": "<p class=\"lead\">À medida que a Sanidade diminui, o personagem se torna mais vulnerável a traumas e mais suscetível à Corrupção.</p>\n<div class=\"table-wrap\"><table><caption>Limiares de Sanidade</caption><thead><tr><th>% de Sanidade</th><th>Estado</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>100%–76%</td><td>Estável</td><td>Nenhum efeito. Processa o horror normalmente.</td></tr>\n<tr><td>75%–51%</td><td>Abalado</td><td>Testes de Sanidade têm +1 de dificuldade. Traumas duram o dobro.</td></tr>\n<tr><td>50%–26%</td><td>Fragilizado</td><td>+2 de dificuldade. Traumas duram o triplo. 20% de chance de flashback relacionado.</td></tr>\n<tr><td>25%–11%</td><td>Instável</td><td>+4 de dificuldade. Traumas duram 4x mais. 50% de chance de alucinações menores por cena.</td></tr>\n<tr><td>10%–1%</td><td>À beira do abismo</td><td>+6 de dificuldade. 50% de chance de alucinações severas. Qualquer falha gera Insanidade Temporária.</td></tr>\n<tr><td>0%</td><td>Colapso Mental</td><td>Insanidade Temporária imediata e Trauma Grave permanente. Recuperação exige meses de terapia ou ritual poderoso.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "insanidade",
+          "numero": "06",
+          "titulo": "Insanidade Temporária",
+          "html": "<p class=\"lead\">Quando um personagem sofre colapso mental, Sanidade 0 ou falha crítica, entra em Insanidade Temporária.</p>\n<p>A duração é de <strong>1d10 rodadas</strong> em combate ou <strong>1d10 minutos</strong> fora de combate.</p>\n<div class=\"table-wrap\"><table><caption>Tabela de Insanidade Temporária</caption><thead><tr><th>1d10</th><th>Tipo</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>1</td><td>Catatonia</td><td>Fica imóvel e não reage. Não pode agir. Aliados podem arrastá-lo.</td></tr>\n<tr><td>2</td><td>Fuga</td><td>Foge em pânico. Para conter: Vigor vs. 18.</td></tr>\n<tr><td>3</td><td>Agressão Cega</td><td>Ataca a criatura mais próxima, aliada ou inimiga.</td></tr>\n<tr><td>4</td><td>Choro Incontrolável</td><td>Não pode agir. Aliados podem acalmar com Presença vs. 14.</td></tr>\n<tr><td>5</td><td>Riso Histérico</td><td>Não pode agir e chama atenção. Ataques contra ele recebem +2.</td></tr>\n<tr><td>6</td><td>Confusão Total</td><td>Role 1d4: ataca, corre, congela ou age falando sem sentido.</td></tr>\n<tr><td>7</td><td>Visões</td><td>Reage a ameaças imaginárias.</td></tr>\n<tr><td>8</td><td>Regressão</td><td>Age como criança e não usa habilidades complexas.</td></tr>\n<tr><td>9</td><td>Obsessão</td><td>Repete a mesma ação várias vezes e não contribui para combate.</td></tr>\n<tr><td>10</td><td>Vozes</td><td>Ouve comandos. Role 1d4: mate, fuja, esconda-se, ou aja normalmente sussurrando respostas.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "corrupcao",
+          "numero": "07",
+          "titulo": "Métodos de Corrupção",
+          "html": "<p class=\"lead\">A Corrupção é distinta da Sanidade: uma mede o preço do poder e do contato oculto; a outra mede a resiliência mental.</p>\n<p>Apesar disso, ambas interagem. Uma mente quebrada é uma porta mais fácil de abrir.</p>\n<div class=\"table-wrap\"><table><caption>Fontes de Corrupção</caption><thead><tr><th>Fonte</th><th>Corrupção</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Falha em Ritual de Transcendência</td><td>1–3</td><td>Conforme descrito nos Caminhos.</td></tr>\n<tr><td>Contato Direto com Entidade</td><td>1–4</td><td>Encarar deus menor ou tocar artefato profano.</td></tr>\n<tr><td>Habilidade de Caminho Proibido</td><td>1</td><td>Usar poder fora do Caminho via Empréstimo de Poder do Mundo.</td></tr>\n<tr><td>Quebrar Contrato do Diabo</td><td>1–2</td><td>Consequência do Caminho do Diabo.</td></tr>\n<tr><td>Ser Possuído</td><td>1–3</td><td>Depende do tempo e da entidade.</td></tr>\n<tr><td>Falha Crítica em Horror Extremo</td><td>1</td><td>A mente se quebra e algo entra.</td></tr>\n<tr><td>Usar Item Amaldiçoado</td><td>1 por uso</td><td>Itens que concedem poder, mas corrompem.</td></tr>\n<tr><td>Ritual Proibido</td><td>1–2</td><td>Rituais com sacrifício humano ou entidades malignas.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Progressão da Corrupção</caption><thead><tr><th>Pontos</th><th>Nível</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>1–2</td><td>Manchado</td><td>Pequenas manifestações. Sem efeito mecânico.</td></tr>\n<tr><td>3–4</td><td>Marcado</td><td>Marca visível. -2 em Presença contra criaturas do oculto.</td></tr>\n<tr><td>5–7</td><td>Corrompido</td><td>Ganha Traço de Corrupção Permanente. Espíritos são atraídos: +20% de chance de encontro.</td></tr>\n<tr><td>8–10</td><td>Perdido</td><td>Segundo Traço Permanente. Criaturas ocultas reconhecem o personagem. Testes de Sanidade têm +2 de dificuldade.</td></tr>\n<tr><td>11+</td><td>Transfigurado</td><td>Traço Terminal, perda de 1 atributo permanente e risco de virar monstro NPC.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Traços de Corrupção Terminal</caption><thead><tr><th>Traço</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Olhos do Abismo</td><td>Olhos brilham no escuro. -4 em furtividade.</td></tr>\n<tr><td>Sussurros Constantes</td><td>Vozes incentivam ações. -4 em Presença para resistir a tentações.</td></tr>\n<tr><td>Pele de Sombra</td><td>Sombras se movem pela pele. Objetos sagrados causam 1d6 de dano ao toque.</td></tr>\n<tr><td>Fome de Alma</td><td>Precisa consumir energia vital. Sem alimentar por 1 dia: -2 em todos os testes.</td></tr>\n<tr><td>Porta Aberta</td><td>Entidades possuem com mais facilidade. -6 em testes contra possessão.</td></tr>\n</tbody></table></div>\n<h4>Removendo Corrupção</h4>\n<ul class=\"rpg-list\">\n<li><strong>Rituais de Purificação — Seq 5+:</strong> reduzem 1–2 pontos, mas exigem ingredientes raros e caros.</li>\n<li><strong>Arrependimento Verdadeiro:</strong> ato de sacrifício ou redenção pode reduzir Corrupção.</li>\n<li><strong>Artefatos Sagrados:</strong> absorvem Corrupção, geralmente sendo destruídos.</li>\n<li><strong>Morte e Renascimento:</strong> Morte, Julgamento e Mundo podem reiniciar a Corrupção com preço.</li>\n</ul>"
+        },
+        {
+          "id": "coletivo",
+          "numero": "08",
+          "titulo": "Eventos Coletivos de Horror",
+          "html": "<p class=\"lead\">Nem todo horror é individual. Às vezes, toda a equipe testemunha algo terrível.</p>\n<p>Cada personagem faz seu teste individual, mas os resultados podem criar dinâmicas coletivas.</p>\n<div class=\"table-wrap\"><table><caption>Horror em Grupo</caption><thead><tr><th>Situação</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Metade do grupo falha</td><td>O grupo fica dividido. Quem passou pode tentar acalmar os outros com Presença vs. 14.</td></tr>\n<tr><td>Todos falham</td><td>Pânico coletivo. Todos ganham Trauma Temporário relacionado ao evento.</td></tr>\n<tr><td>Alguém tem Falha Crítica</td><td>A Insanidade Temporária afeta o grupo: ataque, fuga, exposição ou atração de inimigos.</td></tr>\n<tr><td>Alguém passa com crítico — 24</td><td>Inspira os outros. Aliados ganham +2 no próximo Teste de Sanidade uma vez.</td></tr>\n</tbody></table></div>\n<div class=\"callout danger\"><div class=\"callout-title\">Contágio de Pânico</div><p>Quando um personagem entra em Insanidade Temporária, todos os aliados em 5m fazem Teste de Sanidade Dif 10 ou ganham Trauma Temporário de Hesitação por 1 rodada.</p></div>"
+        },
+        {
+          "id": "recuperacao",
+          "numero": "09",
+          "titulo": "Recuperação de Sanidade",
+          "html": "<p class=\"lead\">A Sanidade pode ser recuperada, mas lentamente. O horror não desaparece da noite para o dia.</p>\n<div class=\"table-wrap\"><table><caption>Métodos de Recuperação</caption><thead><tr><th>Método</th><th>Quantidade Recuperada</th><th>Condições</th></tr></thead><tbody>\n<tr><td>Descanso em local seguro</td><td>1d4 por dia</td><td>Sem exposição a horror.</td></tr>\n<tr><td>Conversa com aliados</td><td>1d4 por sessão</td><td>Desabafo e apoio. Presença vs. 12 para +1d4.</td></tr>\n<tr><td>Ritual de Purificação</td><td>1d6 por ritual</td><td>Estrela, Hierofante ou Temperança. Requer ingredientes e tempo.</td></tr>\n<tr><td>Artefatos de Cura Mental</td><td>1d8 por uso</td><td>Itens raros e caros.</td></tr>\n<tr><td>Completar Marco de Personagem</td><td>2d6</td><td>Supera trauma pessoal.</td></tr>\n<tr><td>Avançar de Sequência</td><td>Recupera toda a Sanidade</td><td>O poder e a compreensão aumentam.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "caminhos",
+          "numero": "10",
+          "titulo": "Interação entre Sanidade, Corrupção e Caminhos",
+          "html": "<p class=\"lead\">Cada Caminho reage ao horror de forma própria. Aquilo que protege um personagem pode quebrar outro.</p>\n<div class=\"table-wrap\"><table><caption>Bônus e Penalidades por Caminho</caption><thead><tr><th>Caminho</th><th>Relação com Horror</th><th>Bônus/Penalidade</th></tr></thead><tbody>\n<tr><td>Louco</td><td>O caos já é amigo.</td><td>+2 contra eventos caóticos; -2 contra eventos ordenados.</td></tr>\n<tr><td>Mago</td><td>Conhecimento é poder e perigo.</td><td>-2 ao encontrar conhecimento proibido; +2 ao usá-lo.</td></tr>\n<tr><td>Sacerdotisa</td><td>Os sonhos já são estranhos.</td><td>+4 em sonhos; -2 ao acordar.</td></tr>\n<tr><td>Imperatriz</td><td>A vida é resiliente.</td><td>+2 contra morte; -2 contra profanação da natureza.</td></tr>\n<tr><td>Imperador</td><td>A ordem protege.</td><td>-2 em caos; +2 quando está no comando.</td></tr>\n<tr><td>Hierofante</td><td>A fé protege.</td><td>+2 contra profano; -4 ao questionar a própria fé.</td></tr>\n<tr><td>Enamorados</td><td>Laços protegem e machucam.</td><td>-4 quando amado está em perigo; +2 ao proteger alguém.</td></tr>\n<tr><td>Carruagem</td><td>Ação é remédio.</td><td>+2 em movimento; -2 parado.</td></tr>\n<tr><td>Justiça</td><td>A verdade pode doer.</td><td>-4 ao descobrir verdade terrível; +2 ao punir culpado.</td></tr>\n<tr><td>Eremita</td><td>A solidão é abrigo.</td><td>+2 sozinho; -2 em multidões.</td></tr>\n<tr><td>Roda da Fortuna</td><td>Sorte e azar se equilibram.</td><td>Rerrola um Teste de Sanidade por dia, ficando com o melhor.</td></tr>\n<tr><td>Força</td><td>Domínio interior.</td><td>+4 contra medo; -2 contra tristeza ou desespero.</td></tr>\n<tr><td>Enforcado</td><td>A dor é companheira.</td><td>+2 ao sofrer dano; -2 ao ver outros sofrerem.</td></tr>\n<tr><td>Morte</td><td>A morte é velha conhecida.</td><td>+4 contra mortos-vivos e espíritos; -2 contra a própria morte.</td></tr>\n<tr><td>Temperança</td><td>Equilíbrio é tudo.</td><td>+2 contra extremos; -2 em situações de desequilíbrio.</td></tr>\n<tr><td>Diabo</td><td>Tentação é domínio.</td><td>-2 contra tentações; +2 para resistir à própria tentação.</td></tr>\n<tr><td>Torre</td><td>A destruição é libertadora.</td><td>+2 ao testemunhar destruição; -2 ao ver algo belo destruído.</td></tr>\n<tr><td>Estrela</td><td>A esperança protege.</td><td>+4 em desespero; -4 quando a esperança é quebrada.</td></tr>\n<tr><td>Lua</td><td>Ilusão e realidade se confundem.</td><td>-4 para distinguir ilusão de realidade; +4 dentro de sonhos.</td></tr>\n<tr><td>Sol</td><td>A verdade ilumina.</td><td>+4 contra mentiras e ilusões; -2 contra verdades terríveis.</td></tr>\n<tr><td>Julgamento</td><td>O fim é novo começo.</td><td>+2 ao testemunhar morte ou renascimento; -4 contra sofrimento sem propósito.</td></tr>\n<tr><td>Mundo</td><td>A totalidade inclui o horror.</td><td>+2 geral; falhas críticas causam +1 Corrupção adicional.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "mestre",
+          "numero": "11",
+          "titulo": "Eventos de Horror — Tabelas para o Mestre",
+          "html": "<p class=\"lead\">Tabelas rápidas para improvisar eventos de horror por ambiente.</p>\n<div class=\"table-wrap\"><table><caption>Eventos Urbanos — Londres</caption><thead><tr><th>1d10</th><th>Evento</th><th>Dif</th><th>Efeito Adicional</th></tr></thead><tbody>\n<tr><td>1</td><td>Encontrar cadáver em viela.</td><td>10</td><td>—</td></tr>\n<tr><td>2</td><td>Ver espírito atravessar parede.</td><td>12</td><td>Trauma Temporário: Confusão Leve.</td></tr>\n<tr><td>3</td><td>Testemunhar assassinato.</td><td>14</td><td>Trauma Leve: Medo do Local.</td></tr>\n<tr><td>4</td><td>Amigo próximo morre inexplicavelmente.</td><td>14</td><td>Trauma Moderado: Pesadelos Constantes.</td></tr>\n<tr><td>5</td><td>Símbolo profano aparece no quarto.</td><td>12</td><td>1 Corrupção se tocar.</td></tr>\n<tr><td>6</td><td>Ser seguido por figura sem rosto.</td><td>14</td><td>Paranoia Leve.</td></tr>\n<tr><td>7</td><td>Carruagem vazia dirige sozinha.</td><td>10</td><td>—</td></tr>\n<tr><td>8</td><td>Criança entrega mensagem em língua morta.</td><td>12</td><td>Mensagem causa 1d4 psicológico.</td></tr>\n<tr><td>9</td><td>Testemunhar ritual de invocação.</td><td>16</td><td>1 Corrupção.</td></tr>\n<tr><td>10</td><td>Encarar agente do Caos — Seq 5+.</td><td>18</td><td>Trauma Moderado: Fobia da criatura.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Eventos Rurais/Naturais</caption><thead><tr><th>1d10</th><th>Evento</th><th>Dif</th><th>Efeito Adicional</th></tr></thead><tbody>\n<tr><td>1</td><td>Animais mortos em círculo.</td><td>10</td><td>—</td></tr>\n<tr><td>2</td><td>Árvores com rostos.</td><td>12</td><td>Trauma Temporário: Confusão Leve.</td></tr>\n<tr><td>3</td><td>Lago de sangue.</td><td>14</td><td>Trauma Leve: Medo do Local.</td></tr>\n<tr><td>4</td><td>Ser perseguido por lobos que falam.</td><td>14</td><td>Trauma Moderado: Fobia de Lobos.</td></tr>\n<tr><td>5</td><td>Cabana que não estava ali antes.</td><td>12</td><td>1 Corrupção se entrar.</td></tr>\n<tr><td>6</td><td>O céu escurece ao meio-dia.</td><td>10</td><td>—</td></tr>\n<tr><td>7</td><td>Estrelas formam padrão impossível.</td><td>14</td><td>Paranoia Leve.</td></tr>\n<tr><td>8</td><td>Corvo entrega mensagem em sangue.</td><td>12</td><td>Mensagem causa 1d4 psicológico.</td></tr>\n<tr><td>9</td><td>Testemunhar sacrifício druídico.</td><td>16</td><td>1 Corrupção.</td></tr>\n<tr><td>10</td><td>Encarar espírito da floresta — Seq 5+.</td><td>18</td><td>Trauma Moderado: Fobia da criatura.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Eventos Sobrenaturais/Ocultos</caption><thead><tr><th>1d10</th><th>Evento</th><th>Dif</th><th>Efeito Adicional</th></tr></thead><tbody>\n<tr><td>1</td><td>Espelho mostra versão distorcida de você.</td><td>12</td><td>Trauma Temporário: Hesitação.</td></tr>\n<tr><td>2</td><td>Grimório se abre sozinho.</td><td>12</td><td>1 Corrupção se ler.</td></tr>\n<tr><td>3</td><td>Portal para o além se abre.</td><td>16</td><td>1–2 Corrupção.</td></tr>\n<tr><td>4</td><td>Entidade sussurra seu nome.</td><td>14</td><td>Trauma Leve: Insônia Leve.</td></tr>\n<tr><td>5</td><td>Você é puxado para sonho de outro.</td><td>14</td><td>—</td></tr>\n<tr><td>6</td><td>O tempo para por 1 minuto.</td><td>10</td><td>—</td></tr>\n<tr><td>7</td><td>Sua sombra se move sozinha.</td><td>12</td><td>Paranoia Leve.</td></tr>\n<tr><td>8</td><td>Visão do próprio futuro terrível.</td><td>16</td><td>Trauma Moderado: Pesadelos Constantes.</td></tr>\n<tr><td>9</td><td>Tocar artefato amaldiçoado.</td><td>14</td><td>2 Corrupção.</td></tr>\n<tr><td>10</td><td>Encarar Avatar de Arcano — Seq 3+.</td><td>20</td><td>Trauma Grave + 3 Corrupção.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "exemplo",
+          "numero": "12",
+          "titulo": "Exemplo de Resolução — Cena de Horror",
+          "html": "<p class=\"lead\">Cenário: o grupo investiga uma mansão abandonada.</p>\n<p>Elias, Mago com Presença 3 e SAN 34, abre uma porta e encontra um quarto onde uma mulher flutua no ar, contorcendo-se em silêncio. O Mestre define Dificuldade 14, Horror Forte.</p>\n<div class=\"callout violet\"><div class=\"callout-title\">Resolução</div>\n<p><strong>1.</strong> Elias faz Teste de Sanidade: 2d12 + Presença 3 vs. 14. Rola 5 + 7 + 3 = 15. Sucesso. Mantém a compostura.</p>\n<p><strong>2.</strong> Margaret, Sacerdotisa com Presença 4 e SAN 36, rola 3 + 4 + 4 = 11. Falha por 3. Perde 1d4 = 3 de SAN e ganha Confusão Leve até o fim da cena.</p>\n<p><strong>3.</strong> Rebecca, Torre com Presença 2 e SAN 32, falha por 8. Perde 1d6 = 5 de SAN e ganha Medo do Local por 1d4 = 3 horas.</p>\n<p><strong>4.</strong> Elias tenta acalmar Rebecca: Presença vs. 14. Rola 8 + 6 + 3 = 17. Sucesso. Rebecca enfrenta o medo, mas continua abalada.</p>\n</div>"
+        },
+        {
+          "id": "resumo",
+          "numero": "13",
+          "titulo": "Resumo do Sistema de Horror e Sanidade",
+          "html": "<div class=\"table-wrap\"><table><caption>Síntese Geral</caption><thead><tr><th>Elemento</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Sanidade Base</td><td>(Presença × 2) + (Sequência × 2) + 10.</td></tr>\n<tr><td>Teste de Sanidade</td><td>2d12 + Presença vs. Dificuldade 10–20+.</td></tr>\n<tr><td>Falha</td><td>Perda de Sanidade + Trauma.</td></tr>\n<tr><td>Falha Crítica</td><td>Perda dobrada + Insanidade Temporária + Trauma.</td></tr>\n<tr><td>Sanidade 0</td><td>Colapso Mental + Trauma Grave permanente.</td></tr>\n<tr><td>Insanidade Temporária</td><td>1d10 efeitos: catatonia, fuga, agressão, vozes etc.</td></tr>\n<tr><td>Corrupção</td><td>Vem de rituais, contato com entidades, itens e falhas em horror.</td></tr>\n<tr><td>Traços de Corrupção</td><td>Manchado, Marcado, Corrompido, Perdido, Transfigurado.</td></tr>\n<tr><td>Recuperação</td><td>Descanso, conversa, rituais, artefatos, marcos e avanço de Sequência.</td></tr>\n</tbody></table></div>\n<div class=\"callout danger\"><div class=\"callout-title\">✧ Dica Final para o Mestre</div><p>Use o horror com moderação e propósito. Nem todo evento precisa ser traumático; às vezes, um calafrio basta. O objetivo não é punir os jogadores, mas criar tensão e vulnerabilidade. Recompense a coragem: enfrentar o medo deve trazer XP, informações, aliados ou crescimento.</p></div>"
+        }
+      ],
+      "fonteOriginal": "Sistema de Horror e Sanidade.html"
+    },
+    {
+      "id": "equipamentos-reliquias",
+      "ordem": 3,
+      "titulo": "Sistema de Equipamento e Relíquias",
+      "subtitulo": "Ferramentas de poder · Artefatos amaldiçoados · Legados dos Arcanos",
+      "heroTexto": "Uma relíquia não é encontrada por acaso. Ela é merecida, conquistada ou herdada. Cada item carrega uma história, um preço e, às vezes, uma vontade própria.",
+      "tema": "theme-reliquias",
+      "essencia": "Itens comuns são ferramentas. Relíquias são personagens: têm história, preço, desejo e consequência.",
+      "nav": [
+        {
+          "label": "Filosofia",
+          "href": "#filosofia"
+        },
+        {
+          "label": "Classificação",
+          "href": "#classificacao"
+        },
+        {
+          "label": "Estrutura de Relíquia",
+          "href": "#estrutura"
+        },
+        {
+          "label": "Exemplos por Arcano",
+          "href": "#exemplos"
+        },
+        {
+          "label": "Equipamento Comum",
+          "href": "#comum"
+        },
+        {
+          "label": "Criação pelo Mestre",
+          "href": "#criacao"
+        },
+        {
+          "label": "Impacto Narrativo",
+          "href": "#narrativo"
+        },
+        {
+          "label": "Resumo",
+          "href": "#resumo"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Sistema",
+          "html": "<p class=\"lead\">Em Arcanos do Destino, equipamento não é apenas estatística — é extensão da narrativa.</p>\n<p>Uma relíquia não é encontrada por acaso; ela é merecida, conquistada ou herdada. Cada item tem uma história, um preço e, muitas vezes, uma vontade própria. A filosofia é simples: itens comuns são ferramentas; relíquias são personagens.</p>\n<div class=\"callout\"><div class=\"callout-title\">◆ Princípios do Equipamento</div>\n<ul class=\"rpg-list\">\n<li><strong>Todo poder tem preço:</strong> relíquias poderosas exigem sacrifícios — Sanidade, Corrupção, memórias ou sangue.</li>\n<li><strong>Sequência como requisito:</strong> itens mais fortes exigem Sequências mais altas.</li>\n<li><strong>Itens contam histórias:</strong> uma relíquia tem origem, propósito e antigo dono.</li>\n<li><strong>Itens evoluem:</strong> relíquias podem despertar novos poderes conforme a jornada avança.</li>\n<li><strong>Preço é narrativo:</strong> o sacrifício deve gerar drama, não apenas números.</li>\n</ul>\n</div>"
+        },
+        {
+          "id": "classificacao",
+          "numero": "02",
+          "titulo": "Classificação dos Itens",
+          "html": "<p class=\"lead\">Nem todo item é mágico. Nem todo item mágico é uma relíquia. E nem toda relíquia quer ser usada.</p>\n<div class=\"table-wrap\"><table><caption>Tipos de Equipamento</caption><thead><tr><th>Tipo</th><th>Descrição</th><th>Exemplo</th></tr></thead><tbody>\n<tr><td>Comum</td><td>Itens mundanos, comprados em lojas. Sem poderes especiais.</td><td>Revólver, faca, casaco de couro.</td></tr>\n<tr><td>Refinado</td><td>Itens de alta qualidade, mas não mágicos. +1 em testes específicos.</td><td>Bengala de prata, sobretudo de lã de ovelha.</td></tr>\n<tr><td>Arcano</td><td>Itens imbuídos de energia mágica. +1 a +2.</td><td>Pingente de proteção, grimório de bolso.</td></tr>\n<tr><td>Relíquia</td><td>Itens ligados a um Arcano Maior. Têm poderes únicos e preços.</td><td>Lâmina do Imperador, Véu da Sacerdotisa.</td></tr>\n<tr><td>Artefato Lendário</td><td>Itens de poder imenso, ligados a Sequências superiores.</td><td>Coroa do Sol, Livro do Julgamento.</td></tr>\n<tr><td>Artefato Amaldiçoado</td><td>Itens poderosos que corrompem o usuário.</td><td>Anel do Diabo, Espelho da Lua.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Raridade vs. Poder</caption><thead><tr><th>Raridade</th><th>Bônus Máximo</th><th>Sequência Mínima</th><th>Preço Típico</th></tr></thead><tbody>\n<tr><td>Comum</td><td>0</td><td>9</td><td>1–50£</td></tr>\n<tr><td>Refinado</td><td>+1</td><td>9</td><td>50–200£</td></tr>\n<tr><td>Arcano</td><td>+1 a +2</td><td>8</td><td>200–1000£</td></tr>\n<tr><td>Relíquia</td><td>+2 a +3</td><td>7</td><td>1000–5000£ ou impossível de comprar</td></tr>\n<tr><td>Artefato Lendário</td><td>+3 a +5</td><td>5</td><td>Inestimável</td></tr>\n<tr><td>Artefato Amaldiçoado</td><td>+2 a +6</td><td>6</td><td>Não se compra: encontra-se ou herda-se</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "estrutura",
+          "numero": "03",
+          "titulo": "Estrutura de uma Relíquia",
+          "html": "<p class=\"lead\">O modelo abaixo serve para criar qualquer Relíquia ou Artefato único.</p>\n<pre>NOME: _________________________\nTIPO: [Arma / Armadura / Acessório / Grimório / Utensílio]\nARCANO ASSOCIADO: [Louco, Mago, Sacerdotisa... ou \"Neutro\"]\nSEQUÊNCIA MÍNIMA: [9 a 5]\nBÔNUS: [+X em testes específicos, dano ou defesa]\n\nPODERES ATIVOS:\n  • [Nome do Poder] ([Custo PE]) — [Descrição, dano, duração, alcance]\n\nPODERES PASSIVOS:\n  • [Nome] — [Descrição do efeito constante]\n\nPREÇO (Sacrifício):\n  • Sanidade: -X ao usar/possuir\n  • Corrupção: +X ao usar/possuir\n  • Vitalidade: perde X PV ao usar\n  • Memória: esquece algo importante\n  • Vínculo: o item se liga ao usuário\n\nCONDIÇÕES ESPECIAIS:\n  • [Ex: só funciona à noite, exige ritual, requer trauma específico]\n\nORIGEM/HISTÓRIA:\n  • [Quem criou, por quê, que eventos testemunhou]\n\nDESPERTAR (opcional):\n  • [Em Sequência X, ou após completar Y, ganha novo poder]</pre>"
+        },
+        {
+          "id": "exemplos",
+          "numero": "04",
+          "titulo": "Exemplos de Relíquias por Arcano",
+          "html": "<p class=\"lead\">Relíquias devem parecer únicas. O poder importa, mas a história é o que faz o item ser lembrado.</p>\n<h4>Relíquias Comuns e Arcanas</h4>\n<div class=\"relic-grid\">\n<article class=\"item-card\">\n<h5>Anel do Vigilante</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Acessório</span><span class=\"pill\">Neutro</span><span class=\"pill\">Seq 9</span></div>\n<p><strong>Bônus:</strong> +1 em Argúcia para perceber perigos.</p>\n<p><strong>Ativo:</strong> Alerta Mental, 1 PE. Recebe aviso mental 1 rodada antes de ataque surpresa.</p>\n<p><strong>Passivo:</strong> Visão Noturna em penumbra até 10m.</p>\n<p><strong>Preço:</strong> nenhum. Item arcano simples.</p>\n<p><strong>Origem:</strong> forjado por antigo vigia de Whitechapel. Todos os donos morreram de causas naturais — ou assim se diz.</p>\n</article>\n<article class=\"item-card\">\n<h5>Bengala do Andarilho</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Arma</span><span class=\"pill\">Louco</span><span class=\"pill\">Seq 7</span></div>\n<p><strong>Bônus:</strong> +1 em Destreza para equilíbrio.</p>\n<p><strong>Ativo:</strong> Passo do Louco, 2 PE. Uma vez por dia, teleporta até 10m para local visível.</p>\n<p><strong>Passivo:</strong> Sorte do Caminhante. Uma vez por dia, rerrola falha não crítica de Destreza ou Argúcia.</p>\n<p><strong>Preço:</strong> a cada teletransporte, esquece um pequeno detalhe da vida.</p>\n<p><strong>Condição:</strong> funciona para Arcano Alma Louco ou Sorte 2+.</p>\n</article>\n</div>\n<h4>Relíquias de Caminho</h4>\n<div class=\"relic-grid\">\n<article class=\"item-card\">\n<h5>Selo do Imperador</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Acessório</span><span class=\"pill\">Imperador</span><span class=\"pill\">Seq 6</span></div>\n<p><strong>Bônus:</strong> +1 em Presença para intimidar ou liderar.</p>\n<p><strong>Ativo:</strong> Ordem Inquebrável, 3 PE. Impõe uma regra em área de 5m por 1 rodada. Resistência: Presença Dif 14.</p>\n<p><strong>Passivos:</strong> aliados em 5m recebem +1 em Presença; documentos assinados com o selo parecem oficiais.</p>\n<p><strong>Preço:</strong> se aliado próximo morre enquanto usa o selo, perde 1d6 de Sanidade.</p>\n<p><strong>Despertar:</strong> em Sequência 5, bônus vira +2 e área aumenta para 10m.</p>\n</article>\n<article class=\"item-card\">\n<h5>Véu da Sacerdotisa</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Acessório</span><span class=\"pill\">Sacerdotisa</span><span class=\"pill\">Seq 6</span></div>\n<p><strong>Bônus:</strong> +2 em furtividade.</p>\n<p><strong>Ativo:</strong> Ilusão Real, 3 PE. Cria ilusão visual e sonora com +2 na Dificuldade para perceber.</p>\n<p><strong>Passivos:</strong> passa despercebida em multidões; imune a invasão de sonhos enquanto dorme com o véu.</p>\n<p><strong>Preço:</strong> uso prolongado faz esquecer o próprio rosto. Após 1 semana, Presença Dif 14 para lembrar quem é.</p>\n<p><strong>Condição:</strong> o véu funciona apenas para mulheres ou quem se identifica como tal.</p>\n</article>\n<article class=\"item-card\">\n<h5>Frasco da Temperança</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Utensílio</span><span class=\"pill\">Temperança</span><span class=\"pill\">Seq 7</span></div>\n<p><strong>Bônus:</strong> +2 em Argúcia para identificar ingredientes alquímicos.</p>\n<p><strong>Ativo:</strong> Criação de Elixir, 2–4 PE. Cura 2d6, antídoto ou +2 em atributo por 10 minutos.</p>\n<p><strong>Passivos:</strong> ingredientes não estragam; líquidos são purificados.</p>\n<p><strong>Preço:</strong> após usar, sofre -1 em Presença por 1 hora por insatisfação.</p>\n<p><strong>Despertar:</strong> em Sequência 5, cria cura 4d6 e elixires de +4.</p>\n</article>\n<article class=\"item-card\">\n<h5>Lâmina do Enforcado</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Arma</span><span class=\"pill\">Enforcado</span><span class=\"pill\">Seq 6</span></div>\n<p><strong>Bônus:</strong> +1 em dano.</p>\n<p><strong>Ativo:</strong> Transferência de Dor, 2 PE. Transfere até 2d6 de dano de aliado para si como reação.</p>\n<p><strong>Passivos:</strong> +2 em Vigor contra dor e venenos; sacrifícios concedem +4 em testes ao aliado salvo por 1 minuto.</p>\n<p><strong>Preço:</strong> quando alguém está em risco, Presença Dif 12 para não se oferecer como escudo.</p>\n<p><strong>Despertar:</strong> em Sequência 5, transfere 4d6 e condições negativas leves.</p>\n</article>\n</div>\n<h4>Artefatos Amaldiçoados</h4>\n<div class=\"relic-grid\">\n<article class=\"item-card cursed\">\n<h5>Anel do Diabo</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Amaldiçoado</span><span class=\"pill\">Diabo</span><span class=\"pill\">Seq 6</span></div>\n<p><strong>Bônus:</strong> +3 em Presença para intimidar, seduzir ou negociar.</p>\n<p><strong>Ativo:</strong> Contrato Instantâneo, 4 PE. Faz pacto sem consentimento, com teste de Presença vs. Presença. Dura 1 hora ou até cumprir promessa.</p>\n<p><strong>Passivos:</strong> inimigos em 5m sofrem -1 em Presença; sabe localização geral de contratados até 1km.</p>\n<p><strong>Preço:</strong> +1 Corrupção por dia de uso; -1d4 Sanidade por semana; após 30 dias, alma pertence ao Diabo.</p>\n<p><strong>Condição:</strong> não pode ser removido sem ritual de purificação Seq 5+.</p>\n</article>\n<article class=\"item-card cursed\">\n<h5>Espelho da Lua</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Amaldiçoado</span><span class=\"pill\">Lua</span><span class=\"pill\">Seq 7</span></div>\n<p><strong>Bônus:</strong> +2 em Argúcia para perceber ilusões.</p>\n<p><strong>Ativo:</strong> Prisão Onírica, 4 PE. Prende alvo em pesadelo por 1 minuto, causando 2d6 psicológico por rodada.</p>\n<p><strong>Passivos:</strong> uma vez por dia, revela pista sobre segredo; atacantes próximos a espelho veem pior pesadelo e sofrem -2 no ataque.</p>\n<p><strong>Preço:</strong> perde 1 Sanidade por uso. Após 10 usos, ganha Trauma Permanente: Alucinações Leves.</p>\n<p><strong>Condição:</strong> só funciona sob luz da lua. De dia é comum, mas ainda amaldiçoado.</p>\n</article>\n</div>"
+        },
+        {
+          "id": "comum",
+          "numero": "05",
+          "titulo": "Equipamento Comum e Refinado",
+          "html": "<p class=\"lead\">Itens mundanos ainda importam. Em um mundo de horrores, uma boa lâmina, uma vela certa ou um casaco resistente podem salvar uma vida.</p>\n<div class=\"table-wrap\"><table><caption>Armas Corpo a Corpo Refinadas</caption><thead><tr><th>Arma</th><th>Dano</th><th>Bônus</th><th>Preço</th><th>Notas</th></tr></thead><tbody>\n<tr><td>Faca de prata</td><td>1d6 + Destreza</td><td>+1 contra criaturas das trevas</td><td>50£</td><td>A prata queima criaturas profanas.</td></tr>\n<tr><td>Bengala com estoque de metal</td><td>1d8 + Vigor</td><td>+1 para desarmar</td><td>80£</td><td>Pode ser escudo improvisado: +1 DB.</td></tr>\n<tr><td>Damasco refinado</td><td>1d8 + Destreza</td><td>+1 em intimidar</td><td>150£</td><td>Espada curta de alta qualidade.</td></tr>\n<tr><td>Soqueira de bronze</td><td>1d6 + Vigor</td><td>Ignora 1 RD</td><td>40£</td><td>Simples, mas eficaz.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Armas de Fogo Refinadas</caption><thead><tr><th>Arma</th><th>Dano</th><th>Bônus</th><th>Preço</th><th>Notas</th></tr></thead><tbody>\n<tr><td>Revólver de precisão</td><td>2d6</td><td>+1 em acerto a curto alcance — 10m</td><td>200£</td><td>Recarga: ação bônus para 2 tiros.</td></tr>\n<tr><td>Rifle de longo alcance</td><td>2d8</td><td>+1 em acerto a longo alcance — 60m+</td><td>300£</td><td>Recarga: ação padrão, 1 tiro.</td></tr>\n<tr><td>Derringer</td><td>1d8</td><td>+2 em furtividade para esconder</td><td>100£</td><td>2 tiros. Recarga: ação completa.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Armaduras e Vestuário</caption><thead><tr><th>Item</th><th>RD</th><th>Bônus</th><th>Preço</th><th>Notas</th></tr></thead><tbody>\n<tr><td>Casacão de couro pesado</td><td>1</td><td>+1 em Presença, impõe respeito</td><td>60£</td><td>-1 em Destreza.</td></tr>\n<tr><td>Colete de seda com metal</td><td>2 contra balas, 1 contra lâminas</td><td>—</td><td>300£</td><td>-2 em Destreza.</td></tr>\n<tr><td>Sobretudo de lã com capuz</td><td>0</td><td>+2 em furtividade à noite</td><td>40£</td><td>—</td></tr>\n<tr><td>Manto de proteção arcano</td><td>1 mágico</td><td>+1 em Presença contra magia</td><td>500£</td><td>Raro.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Utensílios e Kits</caption><thead><tr><th>Item</th><th>Preço</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Kit de Alquimia Portátil</td><td>150£</td><td>Permite criar poções em campo com Argúcia vs. 12 e ingredientes.</td></tr>\n<tr><td>Kit de Investigação</td><td>50£</td><td>+2 para coletar pistas físicas.</td></tr>\n<tr><td>Grimório em Branco</td><td>100£</td><td>Registra rituais. +1 em Argúcia para lembrar rituais.</td></tr>\n<tr><td>Vela de Proteção</td><td>10£ cada</td><td>Em círculo, +2 em Presença contra criaturas das trevas por 1 hora.</td></tr>\n<tr><td>Pó de Prata</td><td>20£ por dose</td><td>Cria barreira de 1m que criaturas das trevas não atravessam.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "criacao",
+          "numero": "06",
+          "titulo": "Criação de Relíquias pelo Mestre",
+          "html": "<p class=\"lead\">Uma boa relíquia começa com função, mas só fica memorável quando recebe história, condição e preço.</p>\n<h4>Passo a Passo</h4>\n<ol class=\"rpg-list\">\n<li>Defina o Arcano associado, ou marque como Neutro.</li>\n<li>Determine a Sequência Mínima: Seq 9 para fracos, Seq 7 para médios, Seq 5 para poderosos.</li>\n<li>Escolha 1–3 poderes, misturando ativos e passivos.</li>\n<li>Defina o preço: Sanidade, Corrupção, memória, dano, vínculo ou dependência.</li>\n<li>Adicione uma condição especial que torne o item único.</li>\n<li>Crie uma história de origem em pelo menos um parágrafo.</li>\n<li>Opcionalmente, defina um Despertar.</li>\n</ol>\n<div class=\"table-wrap\"><table><caption>Tipos de Poder — role 1d10</caption><thead><tr><th>1d10</th><th>Tipo</th><th>Exemplo</th></tr></thead><tbody>\n<tr><td>1</td><td>Dano</td><td>+X de dano ou tipo adicional.</td></tr>\n<tr><td>2</td><td>Defesa</td><td>+X em DB ou RD.</td></tr>\n<tr><td>3</td><td>Cura</td><td>Cura X PV por uso.</td></tr>\n<tr><td>4</td><td>Buff</td><td>+X em atributo por tempo limitado.</td></tr>\n<tr><td>5</td><td>Controle</td><td>Paralisia, medo, confusão, sono.</td></tr>\n<tr><td>6</td><td>Mobilidade</td><td>Teletransporte, velocidade, voo.</td></tr>\n<tr><td>7</td><td>Percepção</td><td>Visão no escuro, ver ilusões, detectar criaturas.</td></tr>\n<tr><td>8</td><td>Social</td><td>+X em Presença, intimidação, sedução.</td></tr>\n<tr><td>9</td><td>Invocação</td><td>Chama aliado temporário.</td></tr>\n<tr><td>10</td><td>Transcendência</td><td>Poder único relacionado ao Arcano.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Preços e Sacrifícios — role 1d10</caption><thead><tr><th>1d10</th><th>Preço</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>1</td><td>Sanidade</td><td>Perde X de Sanidade ao usar ou possuir.</td></tr>\n<tr><td>2</td><td>Corrupção</td><td>Ganha X pontos de Corrupção.</td></tr>\n<tr><td>3</td><td>Vitalidade</td><td>Perde X PV ao usar.</td></tr>\n<tr><td>4</td><td>Memória</td><td>Esquece algo importante.</td></tr>\n<tr><td>5</td><td>Vínculo</td><td>O item se liga ao usuário.</td></tr>\n<tr><td>6</td><td>Dependência</td><td>Precisa usar diariamente ou sofre penalidades.</td></tr>\n<tr><td>7</td><td>Fardo Narrativo</td><td>Atrai inimigos, espíritos ou atenção indesejada.</td></tr>\n<tr><td>8</td><td>Trapaça</td><td>O item age por conta própria, 5% de chance por uso.</td></tr>\n<tr><td>9</td><td>Sacrifício Ritualístico</td><td>Exige sangue, memórias ou itens valiosos.</td></tr>\n<tr><td>10</td><td>Condição Temporal</td><td>Só funciona em certas luas, horas ou locais.</td></tr>\n</tbody></table></div>\n<div class=\"callout silver\"><div class=\"callout-title\">Exemplo de Geração — Colar do Orador</div>\n<p><strong>Rolagens:</strong> Poder 8, Social. Preço 6, Dependência.</p>\n<p><strong>Resultado:</strong> acessório neutro de Seq 8 com +2 em Presença para persuadir. Seu poder ativo, Voz Poderosa, custa 2 PE e força um alvo a testar Presença vs. Presença ou seguir uma ordem simples. Seu preço: o usuário precisa vestir o colar todos os dias ou sofre -2 em Presença até usá-lo novamente.</p>\n<p><strong>Origem:</strong> encontrado em um cemitério antigo, pendurado em uma lápide com os dizeres: “Ele falava bem demais.”</p>\n</div>"
+        },
+        {
+          "id": "narrativo",
+          "numero": "07",
+          "titulo": "Impacto Narrativo das Relíquias",
+          "html": "<p class=\"lead\">Relíquias não são apenas itens: são ganchos de história.</p>\n<p>Cada relíquia deve carregar consigo pelo menos uma tensão narrativa capaz de gerar cenas, escolhas e consequências.</p>\n<ul class=\"rpg-list\">\n<li><strong>Um antigo dono:</strong> aliado, inimigo ou vítima cuja história pode ser descoberta aos poucos.</li>\n<li><strong>Uma missão:</strong> recuperar, purificar, destruir ou consertar a relíquia pode ser uma aventura inteira.</li>\n<li><strong>Um preço não pago:</strong> alguém ainda deve algo à relíquia — ou ela deve algo a alguém.</li>\n<li><strong>Uma vontade própria:</strong> algumas relíquias falam, sentem ou manipulam o usuário.</li>\n<li><strong>Um destino:</strong> o item pode estar destinado a selar um portal, matar uma criatura ou salvar um reino.</li>\n</ul>\n<div class=\"callout danger\"><div class=\"callout-title\">Ideias para Aventuras com Relíquias</div>\n<ul class=\"rpg-list\">\n<li>A relíquia foi roubada por um culto que quer invocar um demônio.</li>\n<li>O antigo dono retorna como fantasma para reivindicá-la.</li>\n<li>A relíquia está quebrada e precisa de componentes raros.</li>\n<li>A relíquia possui uma irmã gêmea perdida.</li>\n<li>Usar a relíquia chamou a atenção de algo muito maior.</li>\n</ul>\n</div>"
+        },
+        {
+          "id": "resumo",
+          "numero": "08",
+          "titulo": "Resumo do Sistema de Equipamento e Relíquias",
+          "html": "<div class=\"table-wrap\"><table><caption>Síntese Geral</caption><thead><tr><th>Elemento</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Comum</td><td>Sem poderes, comprado em lojas.</td></tr>\n<tr><td>Refinado</td><td>+1 em testes específicos, qualidade superior.</td></tr>\n<tr><td>Arcano</td><td>+1 a +2, pequenos poderes mágicos.</td></tr>\n<tr><td>Relíquia</td><td>+2 a +3, poderes únicos, preço narrativo, Sequência 7–9.</td></tr>\n<tr><td>Artefato Lendário</td><td>+3 a +5, poderes fortes, preço grave, Sequência 5+.</td></tr>\n<tr><td>Artefato Amaldiçoado</td><td>+2 a +6, preço severo, Corrupção, perda de alma e vínculo perigoso.</td></tr>\n<tr><td>Preços Comuns</td><td>Sanidade, Corrupção, Vitalidade, Memória, Vínculo e Dependência.</td></tr>\n</tbody></table></div>\n<div class=\"callout\"><div class=\"callout-title\">◆ Dica Final para o Mestre</div><p>Relíquias são personagens. Dê a elas nomes, histórias e personalidade. O melhor item é aquele que gera novas aventuras, não apenas números na ficha. Um anel que sussurra, uma espada que chora, um espelho que mostra o pior pesadelo do dono: esses são os itens que os jogadores lembrarão por anos.</p></div>"
+        }
+      ],
+      "fonteOriginal": "Equipamentos e Reliquias.html"
+    },
+    {
+      "id": "rituais-magia",
+      "ordem": 4,
+      "titulo": "Sistema de Rituais e Magia Expandida",
+      "subtitulo": "A Arte de Invocar, Selar e Transcender",
+      "heroTexto": "Magia não é um recurso infinito. É um preço a ser pago. Rituais são atos solenes, perigosos e transformadores: não substituem os Caminhos, mas permitem feitos maiores, mais lentos e mais caros.",
+      "tema": "theme-rituais",
+      "essencia": "Habilidades vencem cenas. Rituais mudam o mundo — e o mundo sempre cobra.",
+      "nav": [
+        {
+          "label": "Filosofia",
+          "href": "#filosofia"
+        },
+        {
+          "label": "Estrutura",
+          "href": "#estrutura"
+        },
+        {
+          "label": "Componentes",
+          "href": "#componentes"
+        },
+        {
+          "label": "Tipos de Rituais",
+          "href": "#tipos"
+        },
+        {
+          "label": "Grimórios",
+          "href": "#grimorios"
+        },
+        {
+          "label": "Preços e Falhas",
+          "href": "#precos"
+        },
+        {
+          "label": "Rituais Avançados",
+          "href": "#avancados"
+        },
+        {
+          "label": "Aprendizado",
+          "href": "#aprendizado"
+        },
+        {
+          "label": "Magia em Combate",
+          "href": "#combate"
+        },
+        {
+          "label": "Criando Rituais",
+          "href": "#criacao"
+        },
+        {
+          "label": "Resumo",
+          "href": "#resumo"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Sistema",
+          "html": "<p class=\"lead\">Em Arcanos do Destino, magia não é um recurso infinito — é um preço a ser pago.</p>\n<p>Rituais são atos solenes, perigosos e transformadores. Eles não substituem as habilidades dos Caminhos; eles as complementam, permitindo feitos maiores, mais lentos e mais caros. A filosofia é: habilidades são para combate; rituais são para mudar o mundo.</p>\n<div class=\"callout violet\"><div class=\"callout-title\">✶ Princípios dos Rituais</div>\n<ul class=\"rpg-list\">\n<li><strong>Rituais são lentos:</strong> levam minutos, horas ou dias. Não se fazem em combate, exceto se preparados.</li>\n<li><strong>Rituais exigem componentes:</strong> símbolos, ingredientes, sacrifícios e condições.</li>\n<li><strong>Rituais podem falhar:</strong> quanto maior o poder, maior a chance de algo dar errado.</li>\n<li><strong>Rituais conectam-se aos Arcanos:</strong> cada ritual tem um ou mais Arcanos associados.</li>\n<li><strong>Rituais podem ser aprendidos:</strong> grimórios, pergaminhos e mestres carregam esse conhecimento.</li>\n</ul>\n</div>"
+        },
+        {
+          "id": "estrutura",
+          "numero": "02",
+          "titulo": "Estrutura de um Ritual",
+          "html": "<p class=\"lead\">Todo ritual precisa de nome, Arcano, duração, custo, componentes, testes, efeito e consequência.</p>\n<pre>NOME: _________________________\nARCANO ASSOCIADO: [Louco, Mago, Sacerdotisa... ou Múltiplos]\nDURAÇÃO DO RITUAL: [Minutos, Horas, Dias]\nCUSTO EM PE: [X — rituais custam PE mesmo fora de combate]\nCOMPONENTES: [Lista de ingredientes, símbolos, condições]\n\nTESTES NECESSÁRIOS:\n  • [Teste 1: Argúcia vs. Dif X para preparar os símbolos]\n  • [Teste 2: Presença vs. Dif X para canalizar a energia]\n  • [Teste 3 opcional: outro atributo]\n\nEFEITO EM CASO DE SUCESSO:\n  • [O que acontece]\n\nEFEITO EM CASO DE FALHA:\n  • [O que acontece — sempre algo ruim]\n\nFALHA CRÍTICA (2 natural):\n  • [Consequência grave — invocação descontrolada, perda de Sanidade, Corrupção]\n\nPREÇO ESPECIAL (opcional):\n  • [Sacrifício adicional — Sanidade, Corrupção, memórias]</pre>"
+        },
+        {
+          "id": "componentes",
+          "numero": "03",
+          "titulo": "Componentes de Ritual",
+          "html": "<p class=\"lead\">Nada vem de graça. Todo ritual exige algo que concentre, simbolize ou pague a magia.</p>\n<div class=\"table-wrap\"><table><caption>Tipos de Componentes</caption><thead><tr><th>Tipo</th><th>Descrição</th><th>Exemplo</th></tr></thead><tbody>\n<tr><td>Simbólicos</td><td>Símbolos do Arcano, velas, selos e desenhos.</td><td>Círculo de giz, incenso, água benta.</td></tr>\n<tr><td>Materiais</td><td>Ingredientes físicos e consumíveis.</td><td>Sangue, cinzas, pó de prata, ervas raras.</td></tr>\n<tr><td>Temporais</td><td>Condições de tempo, fase lunar ou hora.</td><td>Lua cheia, meia-noite, solstício.</td></tr>\n<tr><td>Sacrificiais</td><td>Algo valioso é consumido, não necessariamente vivo.</td><td>Memória preciosa, objeto de valor, um ano de vida.</td></tr>\n<tr><td>Locacionais</td><td>O ritual deve ocorrer em local específico.</td><td>Cemitério, encruzilhada, topo de colina.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "tipos",
+          "numero": "04",
+          "titulo": "Tipos de Rituais",
+          "html": "<p class=\"lead\">Rituais podem ser exclusivos de Caminho, comuns ou ligados à Transcendência.</p>\n<h4>Rituais de Caminho</h4>\n<div class=\"ritual-grid\">\n<article class=\"ritual-item\">\n<h5>Dança do Caos</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Louco</span><span class=\"pill\">10 min</span><span class=\"pill\">3 PE</span></div>\n<p><strong>Componentes:</strong> um dado, uma moeda e um objeto pessoal do alvo.</p>\n<p><strong>Teste:</strong> Presença vs. 14 para dançar e canalizar o caos.</p>\n<p><strong>Sucesso:</strong> por 24h, profecias contra o alvo falham e suas ações têm 20% de chance de dar errado ou certo, a critério do Mestre.</p>\n<p><strong>Falha:</strong> invocador sofre 1d6 psicológico.</p>\n<p><strong>Falha crítica:</strong> invocador é teleportado para local aleatório em 1km.</p>\n</article>\n<article class=\"ritual-item danger\">\n<h5>Comunhão com os Mortos</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Morte</span><span class=\"pill\">30 min</span><span class=\"pill\">4 PE</span></div>\n<p><strong>Componentes:</strong> vela preta, objeto do falecido e local de morte ou cemitério.</p>\n<p><strong>Testes:</strong> Argúcia vs. 15 para abrir o portal; Presença vs. 16 para controlar o espírito.</p>\n<p><strong>Sucesso:</strong> invoca o espírito por 10 minutos. Ele responde 3 perguntas honestamente ou se recusa.</p>\n<p><strong>Falha:</strong> espírito furioso ataca ou fornece informações falsas.</p>\n<p><strong>Falha crítica:</strong> portal não fecha; 1d4 espíritos furiosos emergem.</p>\n<p><strong>Preço:</strong> perde 1d4 de Sanidade.</p>\n</article>\n<article class=\"ritual-item\">\n<h5>Santuário de Cura</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Estrela</span><span class=\"pill\">1 hora</span><span class=\"pill\">5 PE</span></div>\n<p><strong>Componentes:</strong> água benta, velas brancas, ervas curativas e local limpo.</p>\n<p><strong>Testes:</strong> Presença vs. 14 para consagrar; Presença vs. 16 para canalizar cura.</p>\n<p><strong>Sucesso:</strong> cria santuário por 24h. Quem descansa nele cura 2d8 PV e 1d6 Sanidade por hora.</p>\n<p><strong>Falha:</strong> o local continua comum.</p>\n<p><strong>Falha crítica:</strong> cura vira dor; quem entra sofre 2d6 radiante.</p>\n</article>\n<article class=\"ritual-item danger\">\n<h5>Colapso Programado</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Torre</span><span class=\"pill\">10 min + 1 min</span><span class=\"pill\">4 PE</span></div>\n<p><strong>Componentes:</strong> cinzas de estrutura desabada, martelo e desenho da estrutura alvo.</p>\n<p><strong>Testes:</strong> Argúcia vs. 14 para pontos fracos; Vigor vs. 15 para aplicar força.</p>\n<p><strong>Sucesso:</strong> estrutura desaba em 1d10 minutos, causando 5d10 a quem estiver dentro ou embaixo.</p>\n<p><strong>Falha:</strong> estrutura racha e atrai atenção.</p>\n<p><strong>Falha crítica:</strong> desaba antes do esperado, com invocador na área.</p>\n</article>\n</div>\n<h4>Rituais Comuns</h4>\n<div class=\"ritual-grid\">\n<article class=\"ritual-item\">\n<h5>Purificação</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Neutro</span><span class=\"pill\">10 min</span><span class=\"pill\">2 PE</span></div>\n<p><strong>Componentes:</strong> água benta, incenso e símbolo sagrado.</p>\n<p><strong>Teste:</strong> Presença vs. 12. Hierofante e Estrela recebem +2.</p>\n<p><strong>Sucesso:</strong> remove maldições fracas, possessão leve e contaminação espiritual.</p>\n<p><strong>Falha:</strong> nada acontece.</p>\n<p><strong>Falha crítica:</strong> alvo sofre 1d6 radiante.</p>\n</article>\n<article class=\"ritual-item\">\n<h5>Círculo de Proteção</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Neutro</span><span class=\"pill\">30 min</span><span class=\"pill\">3 PE</span></div>\n<p><strong>Componentes:</strong> giz ou carvão, água benta e quatro velas.</p>\n<p><strong>Teste:</strong> Argúcia vs. 13 para desenhar corretamente.</p>\n<p><strong>Sucesso:</strong> círculo de 5m de raio; criaturas das trevas não entram. Dura 8 horas.</p>\n<p><strong>Falha:</strong> círculo tem falha; criaturas entram com Presença vs. 14.</p>\n<p><strong>Falha crítica:</strong> círculo atrai 1d4 espíritos menores.</p>\n</article>\n<article class=\"ritual-item\">\n<h5>Leitura de Runas ou Tarô</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Neutro</span><span class=\"pill\">10 min</span><span class=\"pill\">2 PE</span></div>\n<p><strong>Componentes:</strong> baralho de Tarô ou runas e uma vela.</p>\n<p><strong>Teste:</strong> Argúcia vs. 14. Sacerdotisa e Roda da Fortuna recebem +2.</p>\n<p><strong>Sucesso:</strong> recebe visão vaga sobre evento nas próximas 24h.</p>\n<p><strong>Falha:</strong> visão falsa ou enganosa.</p>\n<p><strong>Falha crítica:</strong> visão terrível causa 1d4 psicológico e Trauma Temporário: Hesitação.</p>\n</article>\n</div>\n<h4>Rituais de Transcendência</h4>\n<pre>RITUAL: Transcendência para Sequência X\nARCANO: Específico de cada Caminho\nDURAÇÃO: 1 hora a 1 dia\nCUSTO: PE variável, geralmente 5+\nCOMPONENTES: Ingredientes raros, partes de criaturas, objetos de poder, local apropriado e ato simbólico.\n\nTESTES:\n  • Dependem do Caminho. Ex: Presença vs. 16 para Imperador, Argúcia vs. 16 para Mago.\n\nEFEITO (SUCESSO):\n  • Avança para a próxima Sequência. Ganha novas habilidades, atributos e recursos.\n\nEFEITO (FALHA):\n  • Ganha Traço de Corrupção leve ou moderado. Não avança.\n\nFALHA CRÍTICA:\n  • Ganha Traço de Corrupção grave e pode perder uma habilidade da Sequência atual por 1 mês.</pre>"
+        },
+        {
+          "id": "grimorios",
+          "numero": "05",
+          "titulo": "Grimórios e Pergaminhos",
+          "html": "<p class=\"lead\">Grimórios são livros mágicos que contêm rituais. Alguns ensinam. Outros sussurram. Alguns escolhem seus leitores.</p>\n<div class=\"table-wrap\"><table><caption>Tipos de Grimórios</caption><thead><tr><th>Tipo</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Comuns</td><td>Contêm 1–3 rituais comuns.</td></tr>\n<tr><td>Especializados</td><td>Contêm 3–6 rituais de um Caminho específico.</td></tr>\n<tr><td>Lendários</td><td>Contêm rituais poderosos e perdidos; podem conter 1–2 rituais de Transcendência.</td></tr>\n<tr><td>Amaldiçoados</td><td>Falam com o dono, exigem sacrifícios ou contêm rituais perigosos.</td></tr>\n</tbody></table></div>\n<h4>Regras para Grimórios</h4>\n<ul class=\"rpg-list\">\n<li><strong>Aprender um ritual:</strong> 1 semana para comuns, 1 mês para rituais de Caminho. Teste de Argúcia vs. 12.</li>\n<li><strong>Usar como fonte:</strong> pode executar direto do grimório sem aprender, mas leva o dobro do tempo e tem -2 nos testes.</li>\n<li><strong>Grimórios como relíquias:</strong> podem conceder +1 a +3 em Argúcia para rituais, mas cobram Sanidade ou Corrupção.</li>\n</ul>\n<div class=\"callout danger\"><div class=\"callout-title\">Exemplo — Grimório das Sombras</div>\n<p><strong>Tipo:</strong> Especializado em Lua e Morte.</p>\n<p><strong>Rituais:</strong> Comunhão com os Mortos, Círculo de Proteção contra espíritos e Visão de Pesadelo.</p>\n<p><strong>Bônus:</strong> +2 em Argúcia para rituais de invocação espiritual.</p>\n<p><strong>Preço:</strong> cada uso provoca sussurros. Teste de Sanidade Dif 12 ou perde 1d4 de Sanidade.</p>\n<p><strong>Origem:</strong> encontrado em um cemitério abandonado. Dizem que pertenceu a uma necromante que foi queimada na fogueira.</p>\n<p><strong>Condição:</strong> não pode ser destruído por fogo, água ou ácido. Apenas ritual de purificação Seq 5+ pode selá-lo.</p>\n</div>"
+        },
+        {
+          "id": "precos",
+          "numero": "06",
+          "titulo": "Preços e Consequências",
+          "html": "<p class=\"lead\">Um ritual nunca falha em silêncio. Mesmo quando nada acontece, algo foi gasto.</p>\n<div class=\"table-wrap\"><table><caption>Preços por Tipo de Ritual</caption><thead><tr><th>Tipo</th><th>Custo PE</th><th>Sanidade</th><th>Corrupção</th><th>Componentes Raros</th></tr></thead><tbody>\n<tr><td>Comum — Dif 10–12</td><td>1–2</td><td>0–1</td><td>0</td><td>Não</td></tr>\n<tr><td>Moderado — Dif 13–15</td><td>2–4</td><td>1–2</td><td>0–1</td><td>Simples</td></tr>\n<tr><td>Poderoso — Dif 16–18</td><td>4–6</td><td>2–4</td><td>1–2</td><td>Raros</td></tr>\n<tr><td>Transcendência — Dif 18–20</td><td>5–8</td><td>3–5</td><td>1–3</td><td>Muito raros</td></tr>\n<tr><td>Lendário — Dif 20+</td><td>8+</td><td>5+</td><td>3+</td><td>Lendários</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Consequências de Falha por Tipo</caption><thead><tr><th>Tipo de Falha</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Falha Simples</td><td>O ritual não funciona. Componentes são consumidos.</td></tr>\n<tr><td>Falha Moderada</td><td>Efeito reverso, como cura virando dano, ou invocação indesejada.</td></tr>\n<tr><td>Falha Grave</td><td>Invocador sofre 2d6 de dano, perde 1d6 de Sanidade ou ganha 1 Corrupção.</td></tr>\n<tr><td>Falha Catastrófica</td><td>Invocação descontrolada, portal aberto ou maldição em área. O Mestre decide.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "avancados",
+          "numero": "07",
+          "titulo": "Rituais Avançados por Nível de Poder",
+          "html": "<p class=\"lead\">Quanto maior o ritual, mais raro o componente, mais difícil o teste e mais cruel a consequência.</p>\n<h4>Sequência 9–8 — Fraco a Moderado</h4>\n<div class=\"ritual-grid\">\n<article class=\"ritual-item\">\n<h5>Selo Menor</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Mago</span><span class=\"pill\">10 min</span><span class=\"pill\">2 PE</span></div>\n<p><strong>Componentes:</strong> giz ou carvão e superfície plana.</p>\n<p><strong>Teste:</strong> Argúcia vs. 12.</p>\n<p><strong>Efeito:</strong> cria selo que alerta o conjurador se alguém passar até 100m. Dura 24 horas.</p>\n</article>\n<article class=\"ritual-item\">\n<h5>Bênção da Colheita</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Imperatriz</span><span class=\"pill\">30 min</span><span class=\"pill\">3 PE</span></div>\n<p><strong>Componentes:</strong> sementes, água e terra fértil.</p>\n<p><strong>Teste:</strong> Presença vs. 13.</p>\n<p><strong>Efeito:</strong> uma área de 10m² de plantação cresce em 1 dia em vez de meses.</p>\n</article>\n</div>\n<h4>Sequência 7–6 — Moderado a Poderoso</h4>\n<div class=\"ritual-grid\">\n<article class=\"ritual-item\">\n<h5>Amarração do Destino</h5>\n<div class=\"ability-meta\"><span class=\"pill\">Enamorados/Roda</span><span class=\"pill\">1 hora</span><span class=\"pill\">4 PE</span></div>\n<p><strong>Componentes:</strong> dois objetos pessoais das pessoas ligadas e um fio vermelho.</p>\n<p><strong>Teste:</strong> Presença vs. 15.</p>\n<p><strong>Efeito:</strong> cria vínculo fraco por 1 mês. Uma pessoa sente emoções fortes da outra à distância.</p>\n<p><strong>Preço:</strong> perde 1d4 de Sanidade.</p>\n</article>\n<article class=\"ritual-item danger\">\n<h5>Forja de Arma Arcana</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Mago/Força</span><span class=\"pill\">8 horas</span><span class=\"pill\">5 PE</span></div>\n<p><strong>Componentes:</strong> arma comum, pó de prata, sangue do conjurador e selo do Arcano desejado.</p>\n<p><strong>Testes:</strong> Argúcia vs. 16 para o selo; Vigor vs. 14 para forjar.</p>\n<p><strong>Efeito:</strong> a arma se torna Arcana, com bônus +1 e poder menor a critério do Mestre.</p>\n<p><strong>Preço:</strong> 1 ponto de Corrupção.</p>\n</article>\n</div>\n<h4>Sequência 5+ — Lendários</h4>\n<div class=\"ritual-grid\">\n<article class=\"ritual-item danger\">\n<h5>Invocação de Entidade Menor</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Diabo/Morte</span><span class=\"pill\">1 hora</span><span class=\"pill\">6 PE</span></div>\n<p><strong>Componentes:</strong> círculo de proteção, incenso negro, sacrifício de 500£+ e selo da entidade.</p>\n<p><strong>Teste:</strong> Presença vs. 18.</p>\n<p><strong>Sucesso:</strong> invoca entidade Seq 6–5 por 1 hora para comandos simples.</p>\n<p><strong>Falha:</strong> entidade furiosa ataca e tenta quebrar o círculo.</p>\n<p><strong>Falha crítica:</strong> entidade escapa, invoca 1d4 criaturas e conjurador ganha 2 Corrupção.</p>\n<p><strong>Preço:</strong> perde 2d6 Sanidade e 1 ponto permanente de Sorte.</p>\n</article>\n<article class=\"ritual-item danger\">\n<h5>Ressurreição</h5>\n<div class=\"ability-meta\"><span class=\"pill danger\">Julgamento/Estrela</span><span class=\"pill\">1 dia</span><span class=\"pill\">10 PE</span></div>\n<p><strong>Componentes:</strong> corpo em bom estado, objeto pessoal, água sagrada, diamante de 2000£+ e local de poder.</p>\n<p><strong>Teste:</strong> Presença vs. 20.</p>\n<p><strong>Sucesso:</strong> traz aliado morto nos últimos 7 dias. Volta com 1 PV, -4 em testes por 1 mês e dívida kármica.</p>\n<p><strong>Falha:</strong> espírito fica preso e conjurador perde 2d6 Sanidade.</p>\n<p><strong>Falha crítica:</strong> espírito maligno ocupa o corpo; ressuscitado vira NPC hostil.</p>\n<p><strong>Preço:</strong> conjurador perde 2 Sanidade permanentes e ganha 2 Corrupção. Ressuscitado perde 1 atributo permanente.</p>\n</article>\n</div>"
+        },
+        {
+          "id": "aprendizado",
+          "numero": "08",
+          "titulo": "Aprendendo Rituais",
+          "html": "<p class=\"lead\">Rituais podem ser ensinados, encontrados, intuídos ou copiados — mas conhecimento oculto nunca é neutro.</p>\n<div class=\"table-wrap\"><table><caption>Métodos de Aprendizado</caption><thead><tr><th>Método</th><th>Tempo</th><th>Teste</th><th>Custo</th></tr></thead><tbody>\n<tr><td>Instrutor</td><td>1 semana por ritual</td><td>Argúcia vs. 12</td><td>100–500£</td></tr>\n<tr><td>Grimório</td><td>1 mês por ritual</td><td>Argúcia vs. 14</td><td>Grimório necessário</td></tr>\n<tr><td>Descoberta em aventura</td><td>Instantâneo, se encontrar pergaminho</td><td>—</td><td>Pergaminho é consumido</td></tr>\n<tr><td>Intuição — Louco/Roda</td><td>1 dia</td><td>Sorte vs. 16</td><td>1 ponto de Sorte permanente</td></tr>\n</tbody></table></div>\n<div class=\"callout\"><div class=\"callout-title\">Limite de Conhecimento</div><p>Um personagem pode conhecer um número de rituais igual a <strong>Argúcia × 2</strong>, mínimo 1. Rituais de Caminho não contam para esse limite, pois são inatos ao Caminho.</p></div>"
+        },
+        {
+          "id": "combate",
+          "numero": "09",
+          "titulo": "Magia em Combate e Diferença de Rituais",
+          "html": "<p class=\"lead\">Habilidades de Caminho e rituais não ocupam o mesmo papel.</p>\n<div class=\"table-wrap\"><table><caption>Habilidades de Caminho vs. Rituais</caption><thead><tr><th>Elemento</th><th>Habilidades de Caminho</th><th>Rituais</th></tr></thead><tbody>\n<tr><td>Tempo</td><td>Ação padrão ou bônus, segundos.</td><td>Minutos a horas.</td></tr>\n<tr><td>Custo</td><td>PE.</td><td>PE + componentes.</td></tr>\n<tr><td>Flexibilidade</td><td>Fixas, conforme ficha.</td><td>Variáveis, conforme rituais aprendidos.</td></tr>\n<tr><td>Preço</td><td>Normal.</td><td>Frequentemente Sanidade ou Corrupção.</td></tr>\n<tr><td>Uso em combate</td><td>Sim.</td><td>Não, salvo preparado antes.</td></tr>\n</tbody></table></div>\n<div class=\"callout violet\"><div class=\"callout-title\">Regra Especial — Rituais Rápidos</div><p>Algumas habilidades de Caminho são versões aceleradas de rituais mais poderosos. Um Mago pode fazer um Selo de Alarme em 1 ação, mas um Selo de Proteção duradouro exige um ritual de 10 minutos.</p></div>"
+        },
+        {
+          "id": "criacao",
+          "numero": "10",
+          "titulo": "Criando seus Próprios Rituais",
+          "html": "<p class=\"lead\">Para criar um ritual memorável, comece pelo objetivo e termine pelo preço.</p>\n<ol class=\"rpg-list\">\n<li>Defina o objetivo: invocar, curar, proteger, amaldiçoar, selar, revelar ou transcender.</li>\n<li>Escolha o Arcano associado para definir tema, bônus e penalidades.</li>\n<li>Determine a potência comparando com rituais existentes.</li>\n<li>Defina duração e custo em PE.</li>\n<li>Liste componentes específicos e raros.</li>\n<li>Defina testes necessários, normalmente Argúcia e Presença.</li>\n<li>Determine consequências de falha, sempre progressivamente piores.</li>\n<li>Adicione preço especial: Sanidade, Corrupção ou preço narrativo.</li>\n<li>Escreva uma descrição narrativa vívida.</li>\n</ol>\n<div class=\"table-wrap\"><table><caption>Tabela de Balanceamento para Mestres</caption><thead><tr><th>Potência</th><th>Dano Máximo</th><th>Cura Máxima</th><th>Duração</th><th>Custo PE</th><th>Dificuldade</th></tr></thead><tbody>\n<tr><td>Fraca</td><td>2d6</td><td>2d8</td><td>Instantânea</td><td>2</td><td>12</td></tr>\n<tr><td>Moderada</td><td>4d6</td><td>4d8</td><td>1 hora</td><td>4</td><td>14</td></tr>\n<tr><td>Forte</td><td>6d6</td><td>6d8</td><td>1 dia</td><td>6</td><td>16</td></tr>\n<tr><td>Muito Forte</td><td>8d6</td><td>8d8</td><td>1 semana</td><td>8</td><td>18</td></tr>\n<tr><td>Lendário</td><td>10d6+</td><td>10d8+</td><td>Permanente</td><td>10+</td><td>20+</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "resumo",
+          "numero": "11",
+          "titulo": "Resumo do Sistema de Rituais e Magia Expandida",
+          "html": "<div class=\"table-wrap\"><table><caption>Síntese Geral</caption><thead><tr><th>Elemento</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Rituais de Caminho</td><td>Exclusivos de cada Arcano. Poderosos, temáticos e com preço.</td></tr>\n<tr><td>Rituais Comuns</td><td>Qualquer um pode aprender. Úteis, mas menos fortes.</td></tr>\n<tr><td>Rituais de Transcendência</td><td>Necessários para avançar de Sequência.</td></tr>\n<tr><td>Grimórios</td><td>Livros que contêm rituais. Podem funcionar como relíquias.</td></tr>\n<tr><td>Componentes</td><td>Simbólicos, materiais, temporais, sacrificiais e locacionais.</td></tr>\n<tr><td>Preços</td><td>Sanidade, Corrupção, memórias, objetos valiosos e destino.</td></tr>\n<tr><td>Falhas</td><td>Desde nada acontecer até invocações descontroladas.</td></tr>\n<tr><td>Aprendizado</td><td>Instrutor, grimório, pergaminho ou intuição.</td></tr>\n</tbody></table></div>\n<div class=\"callout danger\"><div class=\"callout-title\">✶ Dica Final para o Mestre</div><p>Rituais são o coração do oculto em Arcanos do Destino. Use-os para criar tensão: o círculo que pode falhar, a invocação que pode se voltar contra o grupo, a cura que exige um preço terrível. Um ritual bem-sucedido deve ser uma conquista memorável. Um ritual mal-sucedido deve ser uma história contada por anos.</p></div>"
+        }
+      ],
+      "fonteOriginal": "Rituais.html"
+    },
+    {
+      "id": "investigacao-pistas",
+      "ordem": 5,
+      "titulo": "Sistema de Investigação e Pistas",
+      "subtitulo": "A Arte de Desvendar Segredos, Conectar Pontos e Enfrentar o Desconhecido",
+      "heroTexto": "Investigar é observar, deduzir e conectar peças aparentemente desconexas. O mistério é uma corrente: cada pista abre uma pergunta, cada pergunta aproxima os personagens de uma verdade que talvez não devesse ser encontrada.",
+      "tema": "theme-investigacao",
+      "essencia": "Toda pista é uma peça. Toda peça leva à verdade. E toda verdade cobra algo de quem a encontra.",
+      "nav": [
+        {
+          "label": "Filosofia",
+          "href": "#filosofia"
+        },
+        {
+          "label": "Estrutura",
+          "href": "#estrutura"
+        },
+        {
+          "label": "Relógio do Mistério",
+          "href": "#relogio"
+        },
+        {
+          "label": "Coleta de Pistas",
+          "href": "#coleta"
+        },
+        {
+          "label": "Interrogação",
+          "href": "#interrogacao"
+        },
+        {
+          "label": "Teorias",
+          "href": "#teorias"
+        },
+        {
+          "label": "Pistas Arcanas",
+          "href": "#arcanas"
+        },
+        {
+          "label": "Investigação em Grupo",
+          "href": "#grupo"
+        },
+        {
+          "label": "Exemplo Completo",
+          "href": "#exemplo"
+        },
+        {
+          "label": "Ferramentas",
+          "href": "#ferramentas"
+        },
+        {
+          "label": "Criando Mistérios",
+          "href": "#mestre"
+        },
+        {
+          "label": "Pistas Aleatórias",
+          "href": "#aleatorias"
+        },
+        {
+          "label": "Resumo",
+          "href": "#resumo"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Sistema",
+          "html": "<p class=\"lead\">Em Arcanos do Destino, investigação não é complemento — é o coração do jogo.</p>\n<p>Inspirado por O Senhor dos Mistérios, este sistema recompensa observação, dedução e conexão de pistas aparentemente desconexas. A filosofia é: toda pista é uma peça de um quebra-cabeça; o quebra-cabeça é o caminho para a verdade; e a verdade sempre tem um preço.</p>\n<div class=\"callout blue\"><div class=\"callout-title\">⌕ Princípios da Investigação</div>\n<ul class=\"rpg-list\">\n<li><strong>Pistas são conquistadas:</strong> não se rola para “achar a pista”; jogadores descrevem como procuram.</li>\n<li><strong>Toda pista leva a outra:</strong> uma boa investigação é uma corrente de perguntas.</li>\n<li><strong>O tempo é inimigo:</strong> quanto mais demora, mais o vilão age.</li>\n<li><strong>Pistas têm camadas:</strong> superficiais, ocultas e arcanas.</li>\n<li><strong>Consequências são reais:</strong> pistas podem atrair atenção, custar Sanidade ou despertar algo adormecido.</li>\n</ul>\n</div>"
+        },
+        {
+          "id": "estrutura",
+          "numero": "02",
+          "titulo": "Estrutura da Investigação",
+          "html": "<p class=\"lead\">Uma investigação é um ciclo de descoberta, coleta, teoria, confronto e consequência.</p>\n<h4>O Ciclo da Investigação</h4>\n<ol class=\"rpg-list\">\n<li><strong>Descoberta do Incidente:</strong> crime, desaparecimento ou fenômeno estranho chama atenção.</li>\n<li><strong>Coleta de Pistas:</strong> locais, testemunhas, objetos e documentos são investigados.</li>\n<li><strong>Formação de Teorias:</strong> jogadores conectam pistas e formulam hipóteses.</li>\n<li><strong>Confronto ou Revelação:</strong> a teoria é testada contra o culpado, mistério ou horror.</li>\n<li><strong>Consequências:</strong> resolução gera reputação, inimigos, conhecimento ou novas ameaças.</li>\n</ol>\n<h4>Os Três Níveis de Pista</h4>\n<div class=\"table-wrap\"><table><caption>Níveis de Pista</caption><thead><tr><th>Nível</th><th>Descrição</th><th>Como Encontrar</th><th>Exemplo</th></tr></thead><tbody>\n<tr><td>Superficial</td><td>Óbvia, visível a olho nu.</td><td>Descrição simples, como “examino o corpo”.</td><td>Mancha de sangue, porta arrombada, bilhete deixado.</td></tr>\n<tr><td>Oculta</td><td>Exige exame cuidadoso ou equipamento.</td><td>Argúcia Dif 10–14 ou kit de investigação.</td><td>Pegada no parapeito, fibra de tecido, cheiro de pólvora.</td></tr>\n<tr><td>Arcana</td><td>Visível apenas com habilidades especiais.</td><td>Habilidades, rituais ou relíquias.</td><td>Resíduo de selo mágico, aura de Corrupção, sussurro de espírito.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "relogio",
+          "numero": "03",
+          "titulo": "O Relógio do Mistério",
+          "html": "<p class=\"lead\">O Relógio do Mistério é um contador de tensão que avança conforme os personagens investigam, falham ou perdem tempo.</p>\n<ul class=\"rpg-list\">\n<li>Começa em 0 de 6 a 12 segmentos, dependendo da complexidade.</li>\n<li>Cada ação significativa pode avançar 1 ou mais segmentos.</li>\n<li>Ao atingir o limite, algo ruim acontece: testemunha morre, local é destruído, vilão escapa ou ritual termina.</li>\n</ul>\n<div class=\"table-wrap\"><table><caption>Eventos por Avanço do Relógio — exemplo de 8 segmentos</caption><thead><tr><th>Segmento</th><th>Evento</th></tr></thead><tbody>\n<tr><td>1</td><td>Uma testemunha chave desaparece.</td></tr>\n<tr><td>2</td><td>O local do crime é limpo ou alterado.</td></tr>\n<tr><td>3</td><td>O vilão descobre que estão investigando.</td></tr>\n<tr><td>4</td><td>Um personagem é seguido.</td></tr>\n<tr><td>5</td><td>Uma pista importante é destruída.</td></tr>\n<tr><td>6</td><td>Um aliado do grupo é atacado.</td></tr>\n<tr><td>7</td><td>O vilão conclui parte do plano.</td></tr>\n<tr><td>8</td><td>O vilão escapa ou o ritual é concluído.</td></tr>\n</tbody></table></div>\n<h4>Como Avançar o Relógio</h4>\n<ul class=\"rpg-list\">\n<li>Falha em teste de investigação: avança 1.</li>\n<li>Tempo demais em uma cena: geralmente 1 a cada 30 minutos de jogo real.</li>\n<li>Escolher caminho errado: avança 1–2.</li>\n<li>Sofrer consequência narrativa: avança 1.</li>\n</ul>\n<div class=\"callout danger\"><div class=\"callout-title\">Dica de Mestre</div><p>O Relógio não é castigo; é tensão. Avise quando ele avança: “vocês sentem que algo mudou no ar”. Deixe os jogadores saberem quantos segmentos faltam. A ansiedade faz parte da diversão.</p></div>"
+        },
+        {
+          "id": "coleta",
+          "numero": "04",
+          "titulo": "Coleta de Pistas",
+          "html": "<p class=\"lead\">Quando os personagens examinam uma cena, o Mestre descreve o ambiente e pergunta: “o que vocês procuram?”</p>\n<div class=\"table-wrap\"><table><caption>Ações Comuns de Investigação</caption><thead><tr><th>Ação</th><th>Teste</th><th>Dificuldade</th><th>Pista Encontrada</th></tr></thead><tbody>\n<tr><td>Examinar visualmente</td><td>Argúcia</td><td>10–14</td><td>Pistas superficiais e ocultas.</td></tr>\n<tr><td>Usar kit de investigação</td><td>Argúcia + kit</td><td>12–16</td><td>Impressões digitais, fibras, marcas pequenas.</td></tr>\n<tr><td>Interrogar testemunha</td><td>Presença</td><td>10–16</td><td>Informações, contradições e medo.</td></tr>\n<tr><td>Pesquisar arquivos</td><td>Argúcia</td><td>12–16</td><td>Registros, documentos e antecedentes.</td></tr>\n<tr><td>Usar habilidade de Caminho</td><td>Variável</td><td>Variável</td><td>Pistas arcanas.</td></tr>\n<tr><td>Realizar ritual</td><td>Presença + PE</td><td>14–18</td><td>Revelações sobrenaturais.</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Habilidades de Caminho e Pistas Específicas</caption><thead><tr><th>Caminho</th><th>Habilidade</th><th>Pista que Revela</th></tr></thead><tbody>\n<tr><td>Mago</td><td>Olhos de Sigilo</td><td>Selos mágicos, escritas ocultas, resíduos de rituais.</td></tr>\n<tr><td>Sacerdotisa</td><td>Visão do Véu</td><td>Emoções residuais: medo, raiva, tristeza.</td></tr>\n<tr><td>Morte</td><td>Visão Espiritual</td><td>Espíritos de testemunhas e conversa com mortos.</td></tr>\n<tr><td>Lua</td><td>Ilusão Sensorial</td><td>O que estava escondido por ilusão.</td></tr>\n<tr><td>Sol</td><td>Visão da Verdade</td><td>Mentiras, falsificações e disfarces.</td></tr>\n<tr><td>Justiça</td><td>Análise de Cena</td><td>Reconstrói a sequência exata dos eventos.</td></tr>\n<tr><td>Imperador</td><td>Presença Imponente</td><td>Intimida testemunhas a falar a verdade.</td></tr>\n<tr><td>Eremita</td><td>Toque da Memória</td><td>Flashes do passado de um objeto.</td></tr>\n<tr><td>Roda</td><td>Visão das Possibilidades</td><td>Diferentes desfechos de uma ação.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "interrogacao",
+          "numero": "05",
+          "titulo": "Interrogação de Testemunhas",
+          "html": "<p class=\"lead\">Interrogar uma testemunha é uma cena social estendida: obter informação, identificar mentiras ou conseguir cooperação.</p>\n<ol class=\"rpg-list\">\n<li><strong>Abordagem:</strong> gentil, intimidadora, manipuladora ou persuasiva.</li>\n<li><strong>Perguntas:</strong> jogador faz perguntas específicas.</li>\n<li><strong>Testes:</strong> a cada 2–3 perguntas, Presença vs. Dif 10–16.</li>\n<li><strong>Resultado:</strong> sucesso revela; falha fecha a testemunha, provoca mentira ou chama ajuda.</li>\n</ol>\n<div class=\"table-wrap\"><table><caption>Técnicas de Interrogação</caption><thead><tr><th>Técnica</th><th>Teste</th><th>Dificuldade</th><th>Efeito em Sucesso</th></tr></thead><tbody>\n<tr><td>Empatia</td><td>Presença</td><td>12</td><td>Testemunha se abre e revela emoções.</td></tr>\n<tr><td>Intimidação</td><td>Presença</td><td>14</td><td>Revela informações por medo.</td></tr>\n<tr><td>Manipulação</td><td>Presença + Engano</td><td>14</td><td>Revela sem perceber.</td></tr>\n<tr><td>Persuasão</td><td>Presença</td><td>12</td><td>Coopera voluntariamente.</td></tr>\n<tr><td>Detecção de Mentira</td><td>Argúcia vs. Presença</td><td>Variável</td><td>Percebe se está mentindo.</td></tr>\n</tbody></table></div>\n<div class=\"callout blue\"><div class=\"callout-title\">Exemplo de Interrogação</div>\n<p><strong>Jogador:</strong> “Vou abordar o porteiro com gentileza. Pergunto se viu algo estranho na noite do crime.”</p>\n<p><strong>Mestre:</strong> “Ele parece nervoso. Teste de Presença vs. 12.”</p>\n<p><strong>Rolagem:</strong> 2d12 + Presença 3 = 8 + 7 + 3 = 18. Sucesso.</p>\n<p><strong>Mestre:</strong> “Ele viu uma figura de capuz saindo pelas escadas dos fundos. Mas, quando você menciona o capuz, ele desvia o olhar...”</p>\n<p><strong>Jogador:</strong> “Uso Detecção de Mentira.” Rola Argúcia 4: 5 + 9 + 4 = 18 contra Dif 14.</p>\n<p><strong>Mestre:</strong> “Ele mentiu sobre não ver o rosto. Ele viu — e está com medo.”</p>\n</div>"
+        },
+        {
+          "id": "teorias",
+          "numero": "06",
+          "titulo": "Formação de Teorias",
+          "html": "<p class=\"lead\">Os jogadores devem manter um quadro de pistas. Quando acreditam ter peças suficientes, declaram uma teoria.</p>\n<div class=\"callout\"><div class=\"callout-title\">Regra da Teoria</div>\n<ul class=\"rpg-list\">\n<li><strong>Teoria correta:</strong> mistério resolvido ou próximo disso.</li>\n<li><strong>Teoria parcialmente correta:</strong> faltam pistas; Mestre revela aproximadamente quantas.</li>\n<li><strong>Teoria errada:</strong> Mestre diz que está errada, mas não revela o quê.</li>\n<li><strong>Teoria catastrófica:</strong> seguem pista falsa e o Relógio avança 2 segmentos.</li>\n</ul>\n</div>\n<h4>Bônus por Teoria</h4>\n<ul class=\"rpg-list\">\n<li>Primeira teoria da sessão: +1 Sorte temporária, gasta na mesma sessão.</li>\n<li>Teoria correta na primeira tentativa: +2 XP extra para o grupo.</li>\n<li>Teoria que leva a nova pista: Mestre pode revelar pista escondida por criatividade.</li>\n</ul>"
+        },
+        {
+          "id": "arcanas",
+          "numero": "07",
+          "titulo": "Pistas Arcanas e Horror",
+          "html": "<p class=\"lead\">Algumas pistas não estão escondidas no mundo físico. Estão presas ao medo, ao espírito, ao futuro ou à Corrupção.</p>\n<div class=\"table-wrap\"><table><caption>Pistas Arcanas e Sanidade</caption><thead><tr><th>Tipo</th><th>Exemplo</th><th>Teste para Encontrar</th><th>Sanidade ao Encontrar</th></tr></thead><tbody>\n<tr><td>Resíduo de Ritual</td><td>Selo queimado no chão.</td><td>Olhos de Sigilo — Mago</td><td>—</td></tr>\n<tr><td>Aura de Corrupção</td><td>Névoa escura em objeto.</td><td>Visão do Véu — Sacerdotisa</td><td>-1d4</td></tr>\n<tr><td>Espírito Testemunha</td><td>Fantasma que viu o crime.</td><td>Visão Espiritual — Morte</td><td>-1d4</td></tr>\n<tr><td>Memória de Objeto</td><td>Flashback ao tocar item.</td><td>Toque da Memória — Eremita</td><td>-1d6</td></tr>\n<tr><td>Verdade Oculta</td><td>Informação que não deveria ser conhecida.</td><td>Julgamento / Justiça</td><td>-2d4</td></tr>\n<tr><td>Visão do Futuro</td><td>Premonição.</td><td>Roda da Fortuna</td><td>-1d6</td></tr>\n</tbody></table></div>\n<div class=\"callout danger\"><div class=\"callout-title\">O Preço do Conhecimento</div><p>Algumas pistas são tão terríveis que custam Sanidade apenas por serem encontradas. Exemplo: ao tocar o diário do assassino, o personagem vê flashes de seus crimes, perde 1d6 Sanidade e ganha Trauma Temporário: Náusea.</p></div>"
+        },
+        {
+          "id": "grupo",
+          "numero": "08",
+          "titulo": "Investigação em Grupo",
+          "html": "<p class=\"lead\">O grupo pode se dividir para investigar mais rápido, mas isso também aumenta vulnerabilidade.</p>\n<h4>Dividir para Investigar</h4>\n<ul class=\"rpg-list\">\n<li>Cada subgrupo realiza suas próprias ações e testes.</li>\n<li>Pistas são compartilhadas quando os grupos se reencontram.</li>\n<li>Personagens sozinhos ficam mais vulneráveis a ataques e horrores.</li>\n</ul>\n<h4>Ações Cooperativas</h4>\n<div class=\"callout blue\"><div class=\"callout-title\">Regra de Ação Cooperativa</div><p>Um personagem faz o teste principal. Outro ajuda: se tiver habilidade relevante, concede +2; se tiver a mesma habilidade, concede +4. Ambos gastam a ação se estiverem em combate.</p></div>\n<p><strong>Exemplo:</strong> um Mago usa Olhos de Sigilo para ver um selo oculto, enquanto alguém do Caminho da Morte usa Visão Espiritual para ver o espírito preso ao selo. Juntos, descobrem que o selo foi feito para aprisionar a testemunha morta.</p>"
+        },
+        {
+          "id": "exemplo",
+          "numero": "09",
+          "titulo": "Exemplo Completo — Investigação de um Assassinato",
+          "html": "<p class=\"lead\">Cenário: um membro do Clube do Tarô foi encontrado morto em seu escritório.</p>\n<pre>PISTAS SUPERFICIAIS:\n  • Corpo com ferida de faca no peito.\n  • Porta arrombada.\n  • Documentos espalhados pelo chão.\n\nPISTAS OCULTAS — Argúcia vs. 12–14:\n  • Pegada ensanguentada levando à janela.\n  • Fibra de tecido azul presa na maçaneta.\n  • O cofre está vazio — algo foi roubado.\n\nPISTAS ARCANAS:\n  • Mago: selo de silêncio na parede. O assassino abafou o som.\n  • Morte: espírito da vítima ainda está no local. Interrogá-lo custa 1d4 Sanidade.\n  • Justiça: reconstrução revela que a vítima estava sentada; não houve luta.\n\nTEORIA:\n  O assassino entrou pela janela, usou um selo de silêncio, matou a vítima, roubou algo do cofre e fugiu pela janela. O tecido azul indica casaco caro, talvez de um nobre.\n\nPRÓXIMOS PASSOS:\n  • Investigar quem usava azul na noite do crime.\n  • Interrogar a costureira que fez o casaco.\n  • Descobrir o que foi roubado.\n\nRELÓGIO DO MISTÉRIO — 8 segmentos:\n  1. A costureira desaparece.\n  2. O cofre é limpo.\n  3. O assassino descobre que estão investigando.\n  4. Um personagem é seguido.\n  ...</pre>"
+        },
+        {
+          "id": "ferramentas",
+          "numero": "10",
+          "titulo": "Ferramentas de Investigação",
+          "html": "<p class=\"lead\">Uma boa investigação depende de olhos atentos, mas equipamentos certos ampliam o alcance da verdade.</p>\n<div class=\"table-wrap\"><table><caption>Ferramentas de Investigação</caption><thead><tr><th>Item</th><th>Preço</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Lupa</td><td>10£</td><td>+2 em Argúcia para examinar detalhes pequenos.</td></tr>\n<tr><td>Kit de Impressões Digitais</td><td>50£</td><td>Permite coletar impressões digitais. Argúcia vs. 12.</td></tr>\n<tr><td>Frascos de Amostra</td><td>5£ — 5 frascos</td><td>Coleta sangue, fibras e poeira.</td></tr>\n<tr><td>Diário de Investigação</td><td>20£</td><td>+1 em testes para lembrar pistas antigas.</td></tr>\n<tr><td>Câmera Fotográfica Rudimentar</td><td>200£</td><td>Tira fotos da cena. Revelação leva 1 dia.</td></tr>\n<tr><td>Binóculos</td><td>40£</td><td>+2 em Argúcia para observar à distância.</td></tr>\n<tr><td>Mapa da Cidade</td><td>15£</td><td>+2 em testes para encontrar locais específicos.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "mestre",
+          "numero": "11",
+          "titulo": "Mestre — Criando Mistérios",
+          "html": "<p class=\"lead\">Um mistério funciona melhor quando o Mestre sabe a verdade antes dos jogadores, mas permite que eles escolham o caminho até ela.</p>\n<pre>NOME DO MISTÉRIO: _________________________\nINCITANTE: [O que chama a atenção dos personagens]\nVILÃO/CAUSA: [Quem ou o quê está por trás]\nPISTAS MÍNIMAS NECESSÁRIAS: [X]\nRELÓGIO DO MISTÉRIO: [Y segmentos]\n\nPISTAS SUPERFICIAIS:\n  • [Lista]\n\nPISTAS OCULTAS:\n  • [Lista]\n\nPISTAS ARCANAS (por Caminho):\n  • [Lista]\n\nTEORIA CORRETA:\n  • [O que os jogadores precisam concluir]\n\nCONSEQUÊNCIAS DA RESOLUÇÃO:\n  • [O que acontece se resolverem]\n  • [O que acontece se o Relógio acabar]\n\nRECOMPENSAS:\n  • XP: [X]\n  • Sanidade recuperada: [X]\n  • Item/Relíquia/Informação: [Lista]</pre>\n<div class=\"callout\"><div class=\"callout-title\">Exemplo — O Assassinato no Clube do Tarô</div>\n<p><strong>Incitante:</strong> um membro do clube é encontrado morto.</p>\n<p><strong>Vilão:</strong> espião de facção rival buscando documento secreto.</p>\n<p><strong>Pistas mínimas:</strong> 5. <strong>Relógio:</strong> 8 segmentos.</p>\n<p><strong>Teoria correta:</strong> assassino entrou pela janela, usou selo de silêncio, matou, roubou documento e fugiu.</p>\n<p><strong>Resolver:</strong> recuperam documento e ganham +2 sociais com membros do clube.</p>\n<p><strong>Falhar:</strong> documento é usado contra o clube; grupo perde reputação.</p>\n<p><strong>Recompensas:</strong> XP 3, Sanidade 1d6, carta de Tarô do clube que concede +2 em Presença com membros uma vez.</p>\n</div>"
+        },
+        {
+          "id": "aleatorias",
+          "numero": "12",
+          "titulo": "Tabelas de Pistas Aleatórias",
+          "html": "<p class=\"lead\">Use estas tabelas para improvisar ou enriquecer cenas de investigação.</p>\n<div class=\"table-wrap\"><table><caption>Pistas em Locais Urbanos — role 1d10</caption><thead><tr><th>1d10</th><th>Pista</th><th>Tipo</th></tr></thead><tbody>\n<tr><td>1</td><td>Bilhete rasgado com endereço.</td><td>Superficial</td></tr>\n<tr><td>2</td><td>Pegada de sapato caro.</td><td>Oculta</td></tr>\n<tr><td>3</td><td>Cheiro de pólvora.</td><td>Oculta</td></tr>\n<tr><td>4</td><td>Testemunha viu algo, mas tem medo.</td><td>Social</td></tr>\n<tr><td>5</td><td>Símbolo de culto na parede.</td><td>Arcana — Mago</td></tr>\n<tr><td>6</td><td>Espírito presenciou o crime.</td><td>Arcana — Morte</td></tr>\n<tr><td>7</td><td>Documento oficial com carimbo falso.</td><td>Oculta</td></tr>\n<tr><td>8</td><td>Relógio quebrado na hora do crime.</td><td>Superficial</td></tr>\n<tr><td>9</td><td>Botão de casaco arrancado.</td><td>Oculta</td></tr>\n<tr><td>10</td><td>Resíduo de pó de prata.</td><td>Arcana — Hierofante</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\"><table><caption>Pistas em Arquivos e Bibliotecas — role 1d10</caption><thead><tr><th>1d10</th><th>Pista</th><th>Tipo</th></tr></thead><tbody>\n<tr><td>1</td><td>Registro de crime similar no passado.</td><td>Superficial</td></tr>\n<tr><td>2</td><td>Nome do suspeito em documento de propriedade.</td><td>Oculta</td></tr>\n<tr><td>3</td><td>Jornal com artigo rasgado.</td><td>Superficial</td></tr>\n<tr><td>4</td><td>Mapa com anotações em código.</td><td>Oculta — Argúcia vs. 14</td></tr>\n<tr><td>5</td><td>Livro de rituais proibidos na biblioteca.</td><td>Arcana — Mago</td></tr>\n<tr><td>6</td><td>Fotografia antiga com o vilão.</td><td>Superficial</td></tr>\n<tr><td>7</td><td>Carta de amor comprometedora.</td><td>Oculta</td></tr>\n<tr><td>8</td><td>Registro de pagamento de suborno.</td><td>Oculta</td></tr>\n<tr><td>9</td><td>Anotação sobre local secreto.</td><td>Superficial</td></tr>\n<tr><td>10</td><td>Página arrancada de um grimório.</td><td>Arcana</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "resumo",
+          "numero": "13",
+          "titulo": "Resumo do Sistema de Investigação",
+          "html": "<div class=\"table-wrap\"><table><caption>Síntese Geral</caption><thead><tr><th>Elemento</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Níveis de Pista</td><td>Superficial, Oculta e Arcana.</td></tr>\n<tr><td>Relógio do Mistério</td><td>Contador de tensão com 6–12 segmentos. Avança com tempo, falhas e más escolhas.</td></tr>\n<tr><td>Coleta de Pistas</td><td>Argúcia, Presença, equipamento ou habilidades de Caminho.</td></tr>\n<tr><td>Interrogação</td><td>Presença vs. dificuldade da testemunha; técnicas alteram o tom.</td></tr>\n<tr><td>Formação de Teoria</td><td>Jogadores conectam pistas e declaram teoria; Mestre avalia.</td></tr>\n<tr><td>Pistas Arcanas</td><td>Reveladas por habilidades específicas e podem custar Sanidade.</td></tr>\n<tr><td>Ferramentas</td><td>Lupa, kit de impressão, câmera, binóculos, mapa e diário.</td></tr>\n<tr><td>Criação de Mistérios</td><td>Incitante, pistas, relógio, teoria correta, consequências e recompensas.</td></tr>\n</tbody></table></div>\n<div class=\"callout danger\"><div class=\"callout-title\">Dica Final para o Mestre</div><p>Investigação é a alma de Arcanos do Destino. Recompense criatividade, puna negligência com o Relógio e sempre deixe espaço para o horror. A pior verdade não é a que se revela: é a que os jogadores descobrem por si mesmos, tarde demais.</p></div>"
+        }
+      ],
+      "fonteOriginal": "SISTEMA DE INVESTIGAÇÃO E PISTAS.html"
+    },
+    {
+      "id": "sonhos-pactos",
+      "ordem": 6,
+      "titulo": "Sistema de Sonhos e Pactos",
+      "subtitulo": "Sonhos Premonitórios · Memórias Presas · Contratos Sobrenaturais",
+      "heroTexto": "Entre sono, memória e destino, a mente se torna cenário. Sonhos revelam pistas, visões fragmentam o futuro, memórias ficam presas em objetos e pactos transformam promessas em correntes invisíveis.",
+      "tema": "theme-sonhos",
+      "essencia": "Sonhos revelam o que a mente esconde. Pactos registram o que a alma promete. Ambos cobram.",
+      "nav": [
+        {
+          "label": "Filosofia",
+          "href": "#filosofia"
+        },
+        {
+          "label": "Cenas de Sonho",
+          "href": "#sonhos"
+        },
+        {
+          "label": "Visões e Premonições",
+          "href": "#visoes"
+        },
+        {
+          "label": "Memórias Presas",
+          "href": "#memorias"
+        },
+        {
+          "label": "Invasão de Sonhos",
+          "href": "#invasao"
+        },
+        {
+          "label": "Viagens ao Inconsciente",
+          "href": "#inconsciente"
+        },
+        {
+          "label": "Pistas Simbólicas",
+          "href": "#simbolos"
+        },
+        {
+          "label": "Sanidade e Distorção",
+          "href": "#sanidade"
+        },
+        {
+          "label": "Sistema de Pactos",
+          "href": "#pactos"
+        },
+        {
+          "label": "Contratos e Quebra",
+          "href": "#contratos"
+        },
+        {
+          "label": "Exemplo Completo",
+          "href": "#exemplo"
+        },
+        {
+          "label": "Guia do Mestre",
+          "href": "#mestre"
+        },
+        {
+          "label": "Resumo",
+          "href": "#resumo"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Sistema",
+          "html": "<p class=\"lead\">Sonhos, visões, memórias e pactos são pontes entre personagem, mistério e horror psicológico.</p>\n<p>Em Arcanos do Destino, nem toda pista está no mundo físico. Algumas surgem em sonhos, outras vivem presas em objetos, outras aparecem como futuros possíveis e outras são oferecidas por entidades que cobram caro por respostas. Este sistema existe para transformar o inconsciente em cenário jogável e o compromisso em mecânica narrativa.</p>\n<div class=\"callout dream\"><div class=\"callout-title\">☽ Princípios do Sistema</div>\n<ul class=\"rpg-list\">\n<li><strong>Sonhos são simbólicos:</strong> eles raramente mostram a verdade inteira; revelam metáforas, ecos e avisos.</li>\n<li><strong>Visões são fragmentadas:</strong> o futuro não é fixo, apenas provável.</li>\n<li><strong>Memórias deixam resíduos:</strong> objetos, lugares e pessoas podem guardar ecos do passado.</li>\n<li><strong>Pactos têm cláusulas:</strong> todo benefício exige promessa, preço e punição.</li>\n<li><strong>O inconsciente cobra Sanidade:</strong> ver demais por dentro pode ser tão perigoso quanto ver o oculto por fora.</li>\n</ul>\n</div>"
+        },
+        {
+          "id": "sonhos",
+          "numero": "02",
+          "titulo": "Cenas de Sonho",
+          "html": "<p class=\"lead\">Uma cena de sonho é uma sequência simbólica, estranha e instável, usada para revelar pistas, manifestar traumas ou colocar o personagem diante de verdades internas.</p>\n<div class=\"table-wrap\"><table><caption>Tipos de Sonho</caption><thead><tr><th>Tipo</th><th>Função</th><th>Exemplo</th><th>Risco</th></tr></thead><tbody>\n<tr><td>Sonho Premonitório</td><td>Mostra evento possível das próximas 24h a 7 dias.</td><td>Um relógio sem ponteiros dentro de uma igreja em chamas.</td><td>-1d4 Sanidade se a visão envolver morte ou entidade.</td></tr>\n<tr><td>Sonho de Trauma</td><td>Reencena dor, culpa ou perda do personagem.</td><td>O personagem volta ao dia em que falhou com alguém.</td><td>Teste de Sanidade Dif 12 ou Trauma Temporário.</td></tr>\n<tr><td>Sonho de Pista</td><td>Entrega pista simbólica sobre investigação atual.</td><td>Uma chave afundando em leite negro.</td><td>Pista pode vir distorcida se falhar em Argúcia.</td></tr>\n<tr><td>Sonho de Entidade</td><td>Contato com ser oculto, Arcano, espírito ou patrono.</td><td>Uma figura sem rosto oferecendo uma pena e uma faca.</td><td>Possível Corrupção ou pacto involuntário.</td></tr>\n<tr><td>Sonho Compartilhado</td><td>Dois ou mais personagens entram no mesmo sonho.</td><td>O grupo acorda dentro de uma estação vazia.</td><td>O dano psicológico pode afetar todos.</td></tr>\n</tbody></table></div>\n<h4>Estrutura de uma Cena de Sonho</h4>\n<ol class=\"rpg-list\">\n<li><strong>Gatilho:</strong> sono, ritual, trauma, relíquia, habilidade de Caminho ou intervenção de entidade.</li>\n<li><strong>Cenário simbólico:</strong> o Mestre descreve um lugar impossível, ligado ao tema do sonho.</li>\n<li><strong>Três símbolos principais:</strong> pessoas, objetos ou cenas que representam pistas reais.</li>\n<li><strong>Escolha interna:</strong> o personagem precisa tocar, fugir, perguntar, sacrificar ou lembrar.</li>\n<li><strong>Revelação:</strong> uma pista, aviso, memória ou proposta de pacto aparece.</li>\n<li><strong>Preço:</strong> Sanidade, marca, trauma, Corrupção leve ou consequência narrativa.</li>\n</ol>"
+        },
+        {
+          "id": "visoes",
+          "numero": "03",
+          "titulo": "Visões Fragmentadas e Premonições",
+          "html": "<p class=\"lead\">Visões não são respostas absolutas. Elas mostram futuros possíveis, versões distorcidas de eventos e avisos que ainda podem ser evitados.</p>\n<div class=\"table-wrap\"><table><caption>Fontes de Visão</caption><thead><tr><th>Fonte</th><th>Caminhos Associados</th><th>Teste</th><th>Resultado</th></tr></thead><tbody>\n<tr><td>Sonho espontâneo</td><td>Lua, Sacerdotisa, Estrela</td><td>Argúcia vs. 12</td><td>Interpreta símbolo principal.</td></tr>\n<tr><td>Ritual de adivinhação</td><td>Sacerdotisa, Roda, Mago</td><td>Argúcia vs. 14</td><td>Recebe uma pista sobre futuro próximo.</td></tr>\n<tr><td>Relíquia oracular</td><td>Roda, Mundo, Julgamento</td><td>Presença vs. 14</td><td>Vê consequência provável de uma ação.</td></tr>\n<tr><td>Trauma ativado</td><td>Lua, Eremita, Morte</td><td>Sanidade Dif 12</td><td>Revê passado com pista escondida.</td></tr>\n<tr><td>Entidade sussurrante</td><td>Diabo, Lua, Morte</td><td>Presença vs. 16</td><td>Recebe verdade útil, mas perigosa.</td></tr>\n</tbody></table></div>\n<div class=\"callout blue\"><div class=\"callout-title\">Regra — Futuro Possível</div><p>Quando uma visão mostra o futuro, ela revela uma consequência provável, não inevitável. Se os jogadores mudarem as condições da cena, o futuro pode mudar. A visão é uma bússola, não uma sentença.</p></div>\n<h4>Precisão da Visão</h4>\n<div class=\"table-wrap\"><table><caption>Resultado do Teste de Interpretação</caption><thead><tr><th>Resultado</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Sucesso por 5+</td><td>Visão clara: o Mestre revela uma pista objetiva e um símbolo.</td></tr>\n<tr><td>Sucesso</td><td>Visão simbólica: o Mestre revela uma metáfora útil.</td></tr>\n<tr><td>Falha por 1–4</td><td>Visão incompleta: uma pista real e um detalhe falso.</td></tr>\n<tr><td>Falha por 5+</td><td>Visão distorcida: a pista existe, mas parece apontar para conclusão errada.</td></tr>\n<tr><td>Falha crítica</td><td>Visão invasiva: perde 1d6 Sanidade e ganha Trauma Temporário.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "memorias",
+          "numero": "04",
+          "titulo": "Memórias Presas em Objetos",
+          "html": "<p class=\"lead\">Certos objetos guardam memórias emocionais. Uma carta, uma faca, uma máscara ou um anel podem reter o instante mais forte que viveram.</p>\n<div class=\"table-wrap\"><table><caption>Intensidade da Memória</caption><thead><tr><th>Intensidade</th><th>Tipo de Memória</th><th>Teste</th><th>Preço</th></tr></thead><tbody>\n<tr><td>Fraca</td><td>Uso frequente, emoção leve.</td><td>Argúcia vs. 10</td><td>Nenhum.</td></tr>\n<tr><td>Marcante</td><td>Discussão, despedida, promessa.</td><td>Argúcia vs. 12</td><td>-1 Sanidade se for dolorosa.</td></tr>\n<tr><td>Traumática</td><td>Morte, traição, violência.</td><td>Argúcia vs. 14</td><td>-1d4 Sanidade.</td></tr>\n<tr><td>Arcana</td><td>Ritual, possessão, pacto, Corrupção.</td><td>Argúcia vs. 16</td><td>-1d6 Sanidade ou +1 Corrupção.</td></tr>\n<tr><td>Impossível</td><td>Contato com entidade, deus menor, Arcano.</td><td>Argúcia vs. 18+</td><td>-2d4 Sanidade e Trauma Temporário.</td></tr>\n</tbody></table></div>\n<h4>Ação — Ler Memória</h4>\n<div class=\"callout blue\"><div class=\"callout-title\">Toque da Memória</div><p>Qualquer personagem pode tentar sentir uma memória fraca ou marcante com Argúcia. Porém, Caminhos como Eremita, Sacerdotisa, Lua, Morte e Mundo podem acessar memórias mais profundas, inclusive arcanas, com menor risco ou maior clareza.</p></div>\n<div class=\"dream-grid\">\n<article class=\"dream-item blue\"><h5>Memória Visual</h5><div class=\"ability-meta\"><span class=\"pill blue\">Imagem</span></div><p>O personagem vê flashes rápidos: uma mão, uma porta, um rosto coberto, sangue sobre papel.</p></article>\n<article class=\"dream-item blue\"><h5>Memória Emocional</h5><div class=\"ability-meta\"><span class=\"pill blue\">Sensação</span></div><p>O personagem sente medo, culpa, raiva ou amor que não lhe pertencem.</p></article>\n<article class=\"dream-item blue\"><h5>Memória Auditiva</h5><div class=\"ability-meta\"><span class=\"pill blue\">Som</span></div><p>Uma frase, uma canção, uma oração ou o último suspiro ecoa no objeto.</p></article>\n<article class=\"dream-item blue\"><h5>Memória Arcana</h5><div class=\"ability-meta\"><span class=\"pill blue\">Oculto</span></div><p>O personagem vê símbolos, selos, entidades ou padrões que não deveriam ser lembrados.</p></article>\n</div>"
+        },
+        {
+          "id": "invasao",
+          "numero": "05",
+          "titulo": "Invasão de Sonhos",
+          "html": "<p class=\"lead\">Invadir um sonho é entrar no território mental de alguém. É uma ferramenta de investigação, manipulação e horror.</p>\n<p>Invasões podem ser feitas por rituais, relíquias, entidades ou habilidades ligadas à Lua, Sacerdotisa, Diabo, Morte e Mundo.</p>\n<div class=\"table-wrap\"><table><caption>Etapas da Invasão</caption><thead><tr><th>Etapa</th><th>Teste</th><th>Falha</th><th>Sucesso</th></tr></thead><tbody>\n<tr><td>Localizar a mente</td><td>Argúcia vs. 12</td><td>Entra em sonho errado ou fragmentado.</td><td>Encontra o alvo.</td></tr>\n<tr><td>Atravessar o véu</td><td>Presença vs. 14</td><td>Perde 1d4 Sanidade.</td><td>Entra no sonho sem ser notado.</td></tr>\n<tr><td>Interagir com símbolos</td><td>Argúcia vs. 14</td><td>Interpreta pista falsa.</td><td>Descobre pista, segredo ou medo.</td></tr>\n<tr><td>Sair do sonho</td><td>Presença vs. 12</td><td>Traz resíduo onírico ou Trauma Temporário.</td><td>Acorda em segurança.</td></tr>\n</tbody></table></div>\n<h4>Defesas do Sonhador</h4>\n<ul class=\"rpg-list\">\n<li><strong>Vontade:</strong> o alvo pode resistir com Presença.</li>\n<li><strong>Trauma:</strong> sonhos traumáticos atacam invasores com imagens dolorosas.</li>\n<li><strong>Entidade:</strong> se o alvo estiver pactuado, seu patrono pode vigiar o sonho.</li>\n<li><strong>Relíquia:</strong> itens como véus, espelhos ou amuletos podem bloquear entrada.</li>\n</ul>\n<div class=\"callout danger\"><div class=\"callout-title\">Risco — Prisioneiro do Sonho</div><p>Em falha crítica durante invasão, o invasor fica preso por 1d6 horas. Seu corpo não acorda e sofre -2 em testes físicos por 24h após retornar.</p></div>"
+        },
+        {
+          "id": "inconsciente",
+          "numero": "06",
+          "titulo": "Viagens ao Inconsciente",
+          "html": "<p class=\"lead\">Uma viagem ao inconsciente é uma exploração simbólica da mente de alguém — geralmente para curar trauma, encontrar memória perdida ou enfrentar uma entidade interna.</p>\n<div class=\"table-wrap\"><table><caption>Regiões do Inconsciente</caption><thead><tr><th>Região</th><th>Descrição</th><th>Desafio</th><th>Recompensa</th></tr></thead><tbody>\n<tr><td>Salão das Máscaras</td><td>Identidades falsas, papéis sociais, mentiras pessoais.</td><td>Presença vs. 12 para manter identidade.</td><td>Descobre mentira que o personagem conta a si mesmo.</td></tr>\n<tr><td>Arquivo Afogado</td><td>Memórias perdidas submersas.</td><td>Argúcia vs. 14 para recuperar lembrança.</td><td>Recupera pista ou memória bloqueada.</td></tr>\n<tr><td>Quarto Fechado</td><td>Trauma central protegido pela mente.</td><td>Sanidade Dif 14.</td><td>Reduz duração de um Trauma.</td></tr>\n<tr><td>Jardim de Estrelas</td><td>Esperança, sonhos futuros, vínculos.</td><td>Presença vs. 12.</td><td>Recupera 1d4 Sanidade.</td></tr>\n<tr><td>Porta Sem Nome</td><td>Algo externo entrou na mente.</td><td>Presença vs. 16.</td><td>Identifica entidade, pacto ou Corrupção.</td></tr>\n</tbody></table></div>\n<div class=\"callout dream\"><div class=\"callout-title\">Regra — Mapa Interno</div><p>Ao entrar no inconsciente de alguém, o Mestre deve criar de 3 a 5 regiões simbólicas. Cada região revela um aspecto: medo, desejo, culpa, memória, pacto ou trauma. A viagem termina quando os jogadores encontram o núcleo simbólico.</p></div>"
+        },
+        {
+          "id": "simbolos",
+          "numero": "07",
+          "titulo": "Pistas Simbólicas",
+          "html": "<p class=\"lead\">Pistas em sonhos e visões raramente são literais. Elas devem ser interpretadas pelos jogadores.</p>\n<div class=\"table-wrap\"><table><caption>Símbolos Oníricos</caption><thead><tr><th>Símbolo</th><th>Pode Representar</th><th>Exemplo de Uso</th></tr></thead><tbody>\n<tr><td>Relógio parado</td><td>Tempo perdido, morte iminente, ritual em andamento.</td><td>O vilão concluirá algo ao amanhecer.</td></tr>\n<tr><td>Chave enferrujada</td><td>Segredo antigo, acesso negado, memória bloqueada.</td><td>Há uma sala esquecida no local investigado.</td></tr>\n<tr><td>Água negra</td><td>Corrupção, culpa, entidade escondida.</td><td>O objeto foi contaminado por ritual.</td></tr>\n<tr><td>Pássaro sem olhos</td><td>Mensageiro, testemunha cega, profecia falha.</td><td>A testemunha viu algo, mas não entendeu.</td></tr>\n<tr><td>Fio vermelho</td><td>Pacto, destino, vínculo afetivo ou manipulação.</td><td>Duas pessoas estão ligadas sobrenaturalmente.</td></tr>\n<tr><td>Espelho quebrado</td><td>Identidade fragmentada, mentira, ilusão.</td><td>O suspeito não é quem parece ser.</td></tr>\n<tr><td>Porta sem maçaneta</td><td>Verdade inacessível, trauma reprimido.</td><td>É preciso outro método para acessar a pista.</td></tr>\n<tr><td>Contrato molhado de sangue</td><td>Promessa quebrada, pacto ativo, cobrança iminente.</td><td>Alguém descumpriu uma cláusula.</td></tr>\n</tbody></table></div>\n<div class=\"callout blue\"><div class=\"callout-title\">Dica para o Mestre</div><p>Uma pista simbólica deve apontar para algo real. Não use símbolos apenas para confundir. O jogador precisa poder dizer depois: “era óbvio, estava no sonho”.</p></div>"
+        },
+        {
+          "id": "sanidade",
+          "numero": "08",
+          "titulo": "Sanidade, Distorção e Consequências",
+          "html": "<p class=\"lead\">Quanto mais profundo o personagem entra em sonhos e memórias, maior o risco de confundir o simbólico com o real.</p>\n<div class=\"table-wrap\"><table><caption>Risco Onírico</caption><thead><tr><th>Evento</th><th>Teste</th><th>Falha</th><th>Falha Crítica</th></tr></thead><tbody>\n<tr><td>Sonho perturbador</td><td>Sanidade Dif 10</td><td>-1 Sanidade.</td><td>Trauma Temporário.</td></tr>\n<tr><td>Premonição de morte</td><td>Sanidade Dif 12</td><td>-1d4 Sanidade.</td><td>Fobia leve relacionada.</td></tr>\n<tr><td>Memória traumática</td><td>Sanidade Dif 14</td><td>-1d6 Sanidade.</td><td>Flashback por 1d4 horas.</td></tr>\n<tr><td>Contato com entidade no sonho</td><td>Sanidade Dif 16</td><td>-1d6 Sanidade e +1 Corrupção.</td><td>Pacto involuntário ou possessão parcial.</td></tr>\n<tr><td>Viagem ao inconsciente corrompido</td><td>Sanidade Dif 18</td><td>-2d4 Sanidade.</td><td>Trauma Grave temporário até purificação.</td></tr>\n</tbody></table></div>\n<h4>Distorções Narrativas</h4>\n<ul class=\"rpg-list\">\n<li><strong>Eco:</strong> um som do sonho continua sendo ouvido acordado por 1 cena.</li>\n<li><strong>Marca:</strong> símbolo do sonho aparece na pele ou em objeto próximo.</li>\n<li><strong>Déjà-vu:</strong> o personagem reconhece uma cena antes de acontecer.</li>\n<li><strong>Troca:</strong> um detalhe pequeno do sonho aparece no mundo real.</li>\n<li><strong>Véu Fino:</strong> por 24h, entidades oníricas têm mais facilidade para contatar o personagem.</li>\n</ul>"
+        },
+        {
+          "id": "pactos",
+          "numero": "09",
+          "titulo": "Sistema de Pactos",
+          "html": "<p class=\"lead\">Um pacto é uma promessa transformada em força sobrenatural. Ele concede benefício, mas cria obrigação.</p>\n<p>Pactos podem ser firmados com entidades, espíritos, Arcanos, relíquias conscientes, mortos, facções ocultas ou até entre personagens, desde que uma força testemunhe o acordo.</p>\n<div class=\"table-wrap\"><table><caption>Estrutura de um Pacto</caption><thead><tr><th>Elemento</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Partes</td><td>Quem firma o pacto e quem testemunha ou concede poder.</td></tr>\n<tr><td>Cláusula</td><td>O que o personagem promete fazer, evitar ou entregar.</td></tr>\n<tr><td>Benefício</td><td>Poder, proteção, informação, cura, relíquia ou vantagem temporária.</td></tr>\n<tr><td>Preço</td><td>Sanidade, Corrupção, sangue, memória, vínculo, serviço ou Sorte.</td></tr>\n<tr><td>Duração</td><td>Cena, sessão, arco, até cumprimento ou permanente.</td></tr>\n<tr><td>Punição</td><td>Consequência caso a cláusula seja quebrada.</td></tr>\n<tr><td>Marca</td><td>Sinal físico, espiritual ou narrativo deixado pelo pacto.</td></tr>\n</tbody></table></div>\n<h4>Tipos de Pactos</h4>\n<div class=\"dream-grid\">\n<article class=\"dream-item danger\"><h5>Pacto de Sangue</h5><div class=\"ability-meta\"><span class=\"pill danger\">Vínculo</span></div><p>Firma lealdade entre duas partes. Benefício: +2 em testes para proteger ou encontrar o pactuado. Preço: se trair, perde 1d6 Sanidade e ganha 1 Corrupção.</p></article>\n<article class=\"dream-item danger\"><h5>Pacto de Silêncio</h5><div class=\"ability-meta\"><span class=\"pill danger\">Segredo</span></div><p>Impede revelar uma informação. Benefício: +2 contra leitura mental sobre o segredo. Preço: tentar revelar causa 1d6 dano psicológico.</p></article>\n<article class=\"dream-item danger\"><h5>Pacto de Serviço</h5><div class=\"ability-meta\"><span class=\"pill danger\">Dívida</span></div><p>Recebe ajuda agora em troca de favor futuro. Benefício variável. Preço: recusar o favor futuro gera maldição ou perda de Sorte.</p></article>\n<article class=\"dream-item danger\"><h5>Pacto de Proteção</h5><div class=\"ability-meta\"><span class=\"pill danger\">Guardião</span></div><p>Uma entidade protege o personagem de um perigo específico. Preço: a entidade pode exigir acesso aos sonhos do protegido.</p></article>\n<article class=\"dream-item danger\"><h5>Pacto de Memória</h5><div class=\"ability-meta\"><span class=\"pill danger\">Esquecimento</span></div><p>Recebe conhecimento proibido em troca de uma memória importante. Quanto mais poderosa a informação, mais preciosa a memória perdida.</p></article>\n<article class=\"dream-item danger\"><h5>Pacto de Destino</h5><div class=\"ability-meta\"><span class=\"pill danger\">Sorte</span></div><p>Altera um evento futuro. Benefício: rerrolagem decisiva ou mudança de cena. Preço: -1 Sorte permanente ou cobrança futura do Mestre.</p></article>\n</div>"
+        },
+        {
+          "id": "contratos",
+          "numero": "10",
+          "titulo": "Contratos, Marcas e Quebra de Pacto",
+          "html": "<p class=\"lead\">Um pacto precisa ser claro o suficiente para gerar consequência, mas misterioso o bastante para gerar tensão.</p>\n<pre>NOME DO PACTO: _________________________\nPARTES ENVOLVIDAS: [Personagem, entidade, espírito, relíquia, facção]\nTESTEMUNHA SOBRENATURAL: [Arcano, entidade, ritual, relíquia]\nCLÁUSULA PRINCIPAL: [O que deve ser feito ou proibido]\nBENEFÍCIO: [O que o personagem recebe]\nPREÇO: [Sanidade, Corrupção, sangue, memória, serviço, Sorte]\nDURAÇÃO: [Cena, sessão, arco, permanente]\nMARCA DO PACTO: [Sinal físico, sonho recorrente, símbolo, cicatriz]\nPUNIÇÃO POR QUEBRA: [Efeito mecânico e narrativo]\nCONDIÇÃO DE ENCERRAMENTO: [Como cumprir, quebrar, purificar ou renegociar]</pre>\n<div class=\"table-wrap\"><table><caption>Quebra de Pacto</caption><thead><tr><th>Gravidade</th><th>Exemplo</th><th>Punição</th></tr></thead><tbody>\n<tr><td>Leve</td><td>Atrasar cumprimento, omitir detalhe.</td><td>-1d4 Sanidade ou -2 em testes relacionados por 1 cena.</td></tr>\n<tr><td>Moderada</td><td>Agir contra o espírito do pacto.</td><td>+1 Corrupção, perda temporária do benefício e marca visível.</td></tr>\n<tr><td>Grave</td><td>Trair diretamente a cláusula principal.</td><td>+2 Corrupção, Trauma Moderado e perseguição da entidade.</td></tr>\n<tr><td>Catastrófica</td><td>Matar a parte protegida, profanar o contrato ou quebrar pacto de alma.</td><td>Traço de Corrupção, perda permanente de Sorte ou transformação em alvo sobrenatural.</td></tr>\n</tbody></table></div>\n<h4>Marcas de Pacto</h4>\n<ul class=\"rpg-list\">\n<li>Assinatura invisível que aparece sob luz da lua.</li>\n<li>Cicatriz em forma de fio, olho, pena, chave ou corrente.</li>\n<li>Sonho recorrente com a entidade testemunha.</li>\n<li>Voz que sussurra quando a cláusula está perto de ser quebrada.</li>\n<li>Objeto que não pode mais ser perdido ou removido.</li>\n</ul>"
+        },
+        {
+          "id": "exemplo",
+          "numero": "11",
+          "titulo": "Exemplo Completo",
+          "html": "<p class=\"lead\">O grupo investiga uma criança que sonha todas as noites com uma cidade submersa e acorda com sal nos olhos.</p>\n<pre>CENA 1 — SONHO PREMONITÓRIO\nA criança descreve uma torre afundada, um sino tocando debaixo d'água e um homem sem reflexo segurando uma chave.\n\nPISTAS SIMBÓLICAS:\n  • Torre afundada: local antigo soterrado ou esquecido.\n  • Sino submerso: igreja abandonada ligada ao caso.\n  • Homem sem reflexo: suspeito ligado à Lua, ilusão ou pacto.\n  • Chave: acesso a uma sala ou memória bloqueada.\n\nCENA 2 — LEITURA DO SONHO\nSacerdotisa faz Argúcia vs. 14.\nSucesso: descobre que o sonho não pertence à criança; foi implantado.\nPreço: -1d4 Sanidade ao ver um olho abrindo dentro do mar.\n\nCENA 3 — INVASÃO DO SONHO\nO grupo usa ritual para entrar no sonho compartilhado.\nDentro, encontram a cidade submersa e uma porta sem maçaneta.\nEremita toca a porta e acessa uma memória: um homem assinando contrato com sangue dentro da igreja.\n\nCENA 4 — PACTO REVELADO\nO suspeito firmou um Pacto de Silêncio com uma entidade lunar.\nCláusula: ninguém poderia lembrar seu rosto.\nPreço: ele entregou a memória do próprio filho.\n\nCONSEQUÊNCIA:\nQuebrar o pacto exige recuperar a memória roubada, tocar o sino real da igreja abandonada e enfrentar a entidade no sonho antes do amanhecer.</pre>"
+        },
+        {
+          "id": "mestre",
+          "numero": "12",
+          "titulo": "Guia do Mestre",
+          "html": "<p class=\"lead\">Sonhos e pactos funcionam melhor quando revelam algo sobre o mistério e algo sobre o personagem ao mesmo tempo.</p>\n<h4>Como Criar uma Cena de Sonho</h4>\n<ol class=\"rpg-list\">\n<li>Escolha a verdade que precisa ser revelada.</li>\n<li>Transforme essa verdade em símbolo visual.</li>\n<li>Adicione um elemento pessoal do personagem.</li>\n<li>Inclua uma escolha ou tentação.</li>\n<li>Defina o risco de Sanidade ou Corrupção.</li>\n<li>Permita que os jogadores interpretem antes de explicar.</li>\n</ol>\n<h4>Como Criar um Pacto</h4>\n<ol class=\"rpg-list\">\n<li>Defina o desejo do personagem ou necessidade da cena.</li>\n<li>Escolha quem oferece o pacto.</li>\n<li>Determine o benefício imediato.</li>\n<li>Escreva uma cláusula simples e perigosa.</li>\n<li>Defina o preço inicial e a punição por quebra.</li>\n<li>Crie uma marca física, onírica ou social.</li>\n<li>Planeje como o pacto pode ser cumprido, renegociado ou destruído.</li>\n</ol>\n<div class=\"callout danger\"><div class=\"callout-title\">Dica de Tom</div><p>Não use sonhos apenas para confundir. Use sonhos para revelar com poesia. Não use pactos apenas para punir. Use pactos para dar poder com culpa, solução com dívida e vitória com sombra.</p></div>"
+        },
+        {
+          "id": "resumo",
+          "numero": "13",
+          "titulo": "Resumo do Sistema de Sonhos e Pactos",
+          "html": "<div class=\"table-wrap\"><table><caption>Síntese Geral</caption><thead><tr><th>Elemento</th><th>Descrição</th></tr></thead><tbody>\n<tr><td>Cenas de Sonho</td><td>Sequências simbólicas que revelam pistas, traumas, entidades ou futuros possíveis.</td></tr>\n<tr><td>Visões Fragmentadas</td><td>Mostram futuros prováveis, não inevitáveis.</td></tr>\n<tr><td>Memórias Presas</td><td>Objetos, lugares e relíquias podem guardar ecos do passado.</td></tr>\n<tr><td>Invasão de Sonhos</td><td>Permite investigar ou manipular a mente, mas traz risco de Sanidade.</td></tr>\n<tr><td>Viagem ao Inconsciente</td><td>Exploração simbólica de trauma, identidade, esperança e Corrupção.</td></tr>\n<tr><td>Pistas Simbólicas</td><td>Metáforas visuais que apontam para verdades reais.</td></tr>\n<tr><td>Risco Onírico</td><td>Sanidade, Trauma, Corrupção, distorções e marcas.</td></tr>\n<tr><td>Pactos</td><td>Contratos sobrenaturais com partes, cláusula, benefício, preço, marca e punição.</td></tr>\n</tbody></table></div>\n<div class=\"callout dream\"><div class=\"callout-title\">☽ Dica Final para o Mestre</div><p>Sonhos são portas. Memórias são fantasmas. Pactos são correntes. Use este sistema para tornar a verdade mais íntima, o horror mais psicológico e cada promessa mais perigosa do que qualquer lâmina.</p></div>"
+        }
+      ],
+      "fonteOriginal": "Sistema de Sonhos e Pactos.html"
+    },
+    {
+      "id": "guia-arcanos",
+      "ordem": 7,
+      "titulo": "Guia dos Arcanos Maiores Simbolismo e Interpretação",
+      "subtitulo": "Compreendendo as 22 Cartas que Regem o Destino",
+      "heroTexto": "Um grimório visual para interpretar os arquétipos vivos do Tarô dentro de Arcanos do Destino: Alma, Mente, Corpo, Caminhos, Corrupção e Arcano da Sessão.",
+      "tema": "theme-arcane",
+      "essencia": "Cada carta é uma força viva. Leia primeiro como símbolo, depois como mecânica. O Arcano não responde com números: ele responde com destino.",
+      "nav": [
+        {
+          "label": "Introdução",
+          "href": "#introducao"
+        },
+        {
+          "label": "Os 22 Arcanos",
+          "href": "#arcanos"
+        },
+        {
+          "label": "Como Usar na Mesa",
+          "href": "#uso-na-mesa"
+        },
+        {
+          "label": "Glossário Simbólico",
+          "href": "#glossario"
+        }
+      ],
+      "secoes": [
+        {
+          "id": "introducao",
+          "numero": "I",
+          "titulo": "ntrodução — O que são os Arcanos Maiores",
+          "html": "<p class=\"lead\">Os 22 Arcanos Maiores são mais que cartas de adivinhação. Neste sistema, eles são arquétipos vivos — forças fundamentais que moldam a realidade, a psique e o destino.</p>\n<p>Cada Arcano carrega um espectro de significados que vão do luminoso ao sombrio, dependendo de sua posição, Direita ou Invertida, e do contexto narrativo.</p>\n<p>Para além da mecânica, entender o simbolismo de cada carta ajuda jogadores a interpretar seus personagens e mestres a tecer narrativas mais ricas.</p>\n<ul class=\"rpg-list\">\n<li><strong>Significado essencial:</strong> o coração do Arcano.</li>\n<li><strong>Palavras-chave:</strong> referências rápidas para consulta durante a sessão.</li>\n<li><strong>Direita vs. Invertida:</strong> como a energia se manifesta em luz e sombra.</li>\n<li><strong>Exemplo narrativo:</strong> uma cena ou situação que encarna a carta.</li>\n</ul>"
+        },
+        {
+          "id": "arcanos",
+          "numero": "22",
+          "titulo": "Os 22 Arcanos Maiores",
+          "html": "<p class=\"lead\">Passe o mouse sobre uma carta para ativar o brilho ritual. Abra os detalhes para consultar interpretação narrativa e aplicação mecânica.</p>\n<div class=\"arcana-grid\" id=\"arcanaGrid\"></div>"
+        },
+        {
+          "id": "uso-na-mesa",
+          "numero": "III",
+          "titulo": "Como Usar este Guia na Mesa",
+          "html": "<p>Para jogadores, este guia ajuda a interpretar a Tríade do Ser: sua Alma, sua Mente e seu Corpo. Use os exemplos narrativos para criar frases de atuação e entender como sua Corrupção pode se manifestar.</p>\n<p>Para mestres, este guia é uma ferramenta para o Arcano da Sessão e para primeiras impressões de NPCs. Quando uma carta aparece, leia seu significado essencial e pergunte-se: “Como isso se manifesta neste momento da história?”</p>\n<div class=\"callout\">\n<div class=\"callout-title\">✦ Dica de Mestre</div>\n<p>Uma tiragem de Arcano não precisa ser literal. A Torre puxada como primeira impressão de um NPC não significa que ele vai explodir — mas que sua presença é perturbadora, que ele carrega o potencial de colapso. Use o simbolismo com liberdade poética.</p>\n</div>"
+        },
+        {
+          "id": "glossario",
+          "numero": "IV",
+          "titulo": "Glossário Simbólico Rápido",
+          "html": "<div class=\"table-wrap\">\n<table>\n<caption>Resumo de Palavras-chave</caption>\n<thead><tr><th>Arcano</th><th>Direita</th><th>Invertida</th></tr></thead>\n<tbody id=\"glossaryRows\"></tbody>\n</table>\n</div>"
+        }
+      ],
+      "fonteOriginal": "Guia de Arcanos.html"
+    },
+    {
+      "id": "pericias",
+      "titulo": "Sistema de Perícias",
+      "subtitulo": "A especialização prática dos atributos em ações concretas",
+      "heroTexto": "Perícias transformam Vigor, Destreza, Argúcia e Presença em ações aplicáveis: combate, investigação, furtividade, diplomacia e sobrevivência.",
+      "tema": "theme-arcane",
+      "essencia": "As perícias são a ponte entre atributo bruto e competência narrativa.",
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia das Perícias",
+          "html": "<p>Em <strong>Arcanos do Destino</strong>, perícias representam treinamento, hábito e método. Elas não substituem os atributos: elas refinam o modo como cada atributo se manifesta no mundo.</p><div class=\"callout callout-gold\"><h3>Regra base</h3><p>Quando uma ação exige especialização, role <strong>2d12 + Atributo Base + bônus da Perícia</strong> contra a dificuldade definida pelo Mestre.</p></div>"
+        },
+        {
+          "id": "tabela-pericias",
+          "numero": "02",
+          "titulo": "Tabela de Perícias",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Perícia</th><th>Atributo Base</th><th>Descrição</th><th>Exemplo de Uso</th></tr></thead><tbody><tr><td>Atletismo</td><td></td><td>Correr, saltar, nadar, escalar.</td><td>Perseguição, superar obstáculos.</td></tr><tr><td>Briga</td><td></td><td>Socos, chutes, agarramentos, luta corporal.</td><td>Combate desarmado.</td></tr><tr><td>Armas Brancas</td><td></td><td>Facas, espadas, bengalas, machados.</td><td>Combate corpo a corpo com armas.</td></tr><tr><td>Armas de Fogo</td><td></td><td>Revólveres, rifles, pistolas.</td><td>Combate à distância.</td></tr><tr><td>Sobrevivência</td><td></td><td>Caça, pesca, acampamento, rastreamento.</td><td>Encontrar comida, se orientar na natureza.</td></tr><tr><td>Alquimia</td><td></td><td>Identificar ingredientes, criar poções.</td><td>Preparar antídotos, curas, explosivos.</td></tr><tr><td>Ocultismo</td><td></td><td>Conhecimento de rituais, criaturas, selos.</td><td>Identificar um selo mágico, saber fraqueza de um demônio.</td></tr><tr><td>Furtividade</td><td></td><td>Andar em silêncio, se esconder, desaparecer.</td><td>Evitar guardas, emboscar inimigos.</td></tr><tr><td>Percepção</td><td></td><td>Observar detalhes, sentir perigos, notar pistas.</td><td>Encontrar armadilhas, notar alguém escondido.</td></tr><tr><td>Investigação</td><td></td><td>Examinar cenas, conectar pistas, interrogar.</td><td>Resolver mistérios, encontrar evidências.</td></tr><tr><td>Intimidação</td><td></td><td>Ameaçar, impor medo, coagir.</td><td>Fazer alguém falar pela força da ameaça.</td></tr><tr><td>Persuasão</td><td></td><td>Convencer, argumentar, negociar.</td><td>Convencer um guarda a deixar você passar.</td></tr><tr><td>Engano</td><td></td><td>Mentir, blefar, disfarçar.</td><td>Fingir ser outra pessoa, enganar um inimigo.</td></tr><tr><td>Liderança</td><td></td><td>Comandar, inspirar, organizar grupos.</td><td>Liderar uma equipe em combate, acalmar uma multidão.</td></tr><tr><td>Empatia</td><td></td><td>Sentir emoções alheias, entender motivações.</td><td>Perceber que alguém está mentindo, entender um trauma.</td></tr></tbody></table></div>"
+        },
+        {
+          "id": "uso-pratico",
+          "numero": "03",
+          "titulo": "Uso Prático",
+          "html": "<ul class=\"rpg-list\"><li><strong>Perícia treinada:</strong> concede bônus fixo definido na ficha.</li><li><strong>Ação sem perícia:</strong> usa apenas o atributo base.</li><li><strong>Ação cooperativa:</strong> um aliado com perícia relevante concede +2; com a mesma perícia, +4.</li><li><strong>Ferramentas:</strong> kits apropriados podem conceder bônus situacionais.</li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "caracteristicas",
+      "titulo": "Sistema de Características",
+      "subtitulo": "A Soma das Suas Qualidades e Defeitos Define Quem Você É",
+      "heroTexto": "Características representam talentos, peculiaridades, traumas, hábitos e limitações que moldam o personagem além dos atributos numéricos.",
+      "tema": "theme-arcane",
+      "essencia": "O personagem não é apenas Vigor, Destreza, Argúcia e Presença; ele é a soma de virtudes, falhas, marcas e escolhas.",
+      "secoes": [
+        {
+          "id": "filosofia",
+          "numero": "01",
+          "titulo": "Filosofia do Sistema",
+          "html": "<p>Em <strong>Arcanos do Destino</strong>, características vão além de bônus. Elas representam peculiaridades, talentos inatos, traumas e hábitos que moldam como você interage com o mundo.</p><div class=\"callout callout-gold\"><h3>Regras de Ouro</h3><ul class=\"rpg-list\"><li>Características positivas custam pontos.</li><li>Características negativas concedem pontos.</li><li>O total inicial precisa ser 0 ou positivo.</li><li>Máximo de 5 positivas e 5 negativas.</li><li>Características interagem com Sanidade, Corrupção, Caminhos e Perícias.</li></ul></div>"
+        },
+        {
+          "id": "positivas-fisicas",
+          "numero": "02",
+          "titulo": "Características Positivas — Físicas",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Valor</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Atlético</td><td>-8</td><td>+2 em Vigor (máx 7). Reduz o custo de PE para ações de movimento em 1.</td></tr>\n<tr><td>Em Forma</td><td>-6</td><td>+1 em Vigor. Recupera PE 50% mais rápido durante descanso leve.</td></tr>\n<tr><td>Forte</td><td>-8</td><td>+2 em Força. +1d4 de dano corpo a corpo.</td></tr>\n<tr><td>Robusto</td><td>-4</td><td>+1 em Força. +10% PV.</td></tr>\n<tr><td>Pele Espessa</td><td>-6</td><td>RD 1 contra todos os tipos. Reduz chance de infecção em 50%.</td></tr>\n<tr><td>Corredor</td><td>-4</td><td>+5m de deslocamento base. -1 PE em corrida/perseguição.</td></tr>\n<tr><td>Ginasta</td><td>-4</td><td>+2 em Destreza para equilíbrio, escalada e fuga. Levanta como ação bônus.</td></tr>\n<tr><td>Demônio da Velocidade</td><td>-2</td><td>+1 em Destreza para controlar veículos. +20% velocidade máxima em perseguições.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "positivas-mentais",
+          "numero": "03",
+          "titulo": "Características Positivas — Mentais e Percepção",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Valor</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Aprendizagem Rápida</td><td>-6</td><td>+30% de XP em perícias, exceto atributos físicos.</td></tr>\n<tr><td>Afortunado</td><td>-4</td><td>+10% em Sorte. Uma vez por sessão, rerrole um teste de Sorte falho.</td></tr>\n<tr><td>Olho de Águia</td><td>-4</td><td>+2 em Argúcia para percepção à distância. Alcance visual +50%.</td></tr>\n<tr><td>Boa Audição</td><td>-4</td><td>+2 em Argúcia para percepção auditiva. Não pode ser surpreendido por trás salvo situação extrema.</td></tr>\n<tr><td>Acordado</td><td>-2</td><td>Precisa de 2 horas a menos de sono. Imune a penalidades de sono leve.</td></tr>\n<tr><td>Corajoso</td><td>-4</td><td>+2 em Presença contra medo. Penalidade de Sanidade por horror reduzida em 1d4.</td></tr>\n<tr><td>Desperto</td><td>-2</td><td>Percebe naturalmente quando está sonhando. Em sonhos lúcidos, +2 para controlar o sonho.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "positivas-sociais",
+          "numero": "04",
+          "titulo": "Características Positivas — Sociais e Utilidade",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Valor</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Organizado</td><td>-4</td><td>+30% de capacidade em inventário. Encontrar itens específicos é ação bônus.</td></tr>\n<tr><td>Manhoso</td><td>-6</td><td>+2 em Presença para enganar, blefar ou manipular. +1 em furtividade.</td></tr>\n<tr><td>Sobrevivencialista</td><td>-4</td><td>Conhecimentos de herbalismo, caça e rastreamento. +2 para encontrar comida.</td></tr>\n<tr><td>Herbalista</td><td>-2</td><td>Identifica plantas venenosas e medicinais automaticamente. Prepara remédios simples.</td></tr>\n<tr><td>Pé Leve</td><td>-4</td><td>Passos silenciosos. +4 em furtividade para se mover sem ruído.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "negativas-fisicas",
+          "numero": "05",
+          "titulo": "Características Negativas — Físicas",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Valor</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Frágil</td><td>+6</td><td>-2 em Vigor (mín. 1). -5% PV.</td></tr>\n<tr><td>Acima do Peso</td><td>+6</td><td>-1 em Destreza. -5m deslocamento. Pode ser superado narrativamente.</td></tr>\n<tr><td>Obeso</td><td>+10</td><td>-2 em Destreza. -10m deslocamento. +1 PE em ações físicas.</td></tr>\n<tr><td>Abaixo do Peso</td><td>+6</td><td>-1 em Vigor. Consome 50% mais rações.</td></tr>\n<tr><td>Pele Fina</td><td>+4</td><td>Ferimentos causam +1d4 de dano inicial. 50% mais chance de infecção.</td></tr>\n<tr><td>Míope</td><td>+2</td><td>-2 em Argúcia para percepção à distância. Sem óculos, penalidade dobra.</td></tr>\n<tr><td>Dificuldade de Audição</td><td>+4</td><td>-4 em Argúcia para percepção auditiva. Não ouve sussurros ou passos leves.</td></tr>\n<tr><td>Curandeiro Lento</td><td>+4</td><td>Ferimentos cicatrizam no dobro do tempo. Curas recebidas curam metade.</td></tr>\n<tr><td>Estômago Fraco</td><td>+3</td><td>100% de chance de intoxicação ao comer comida estragada. -2 contra venenos.</td></tr>\n<tr><td>Propenso a Doenças</td><td>+4</td><td>Pega doenças com o dobro da frequência. -2 em Vigor quando doente.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "negativas-mentais",
+          "numero": "06",
+          "titulo": "Características Negativas — Mentais e Psicológicas",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Valor</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Azarado</td><td>+4</td><td>-10% em Sorte. Mestre pode impor -1 em um teste por sessão.</td></tr>\n<tr><td>Aprendizagem Lenta</td><td>+6</td><td>-30% de XP em perícias, exceto atributos físicos.</td></tr>\n<tr><td>Covarde</td><td>+4</td><td>-2 em Presença contra medo. Pânico aumenta 50% mais rápido.</td></tr>\n<tr><td>Fumante</td><td>+4</td><td>Precisa fumar a cada 4h. Sem fumar: -2 em Presença e risco de tossir.</td></tr>\n<tr><td>Insone</td><td>+4</td><td>Precisa de 50% mais sono. -1 em testes se dormir menos de 8h.</td></tr>\n<tr><td>Claustrofóbico</td><td>+4</td><td>-4 em testes em espaços fechados pequenos.</td></tr>\n<tr><td>Agorafóbico</td><td>+4</td><td>-4 em testes em espaços abertos, ruas largas ou multidões.</td></tr>\n<tr><td>Desorganizado</td><td>+4</td><td>-30% de capacidade em inventário. Encontrar item é ação padrão.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "negativas-sociais",
+          "numero": "07",
+          "titulo": "Características Negativas — Sociais e Personalidade",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Valor</th><th>Efeito</th></tr></thead><tbody>\n<tr><td>Pacifista</td><td>+4</td><td>Hesita em causar dano letal. -2 em dano corpo a corpo. Não executa indefesos sem teste Dif 16.</td></tr>\n<tr><td>Desengonçado</td><td>+2</td><td>-2 em Destreza para coordenação fina.</td></tr>\n<tr><td>Analfabeto</td><td>+8</td><td>Não lê livros, grimórios ou textos. Não aprende rituais por grimórios.</td></tr>\n<tr><td>Notável</td><td>+2</td><td>Chama atenção. -2 em furtividade. NPCs lembram do rosto.</td></tr>\n<tr><td>Péssimo Motorista</td><td>+2</td><td>-4 em Destreza para veículos. -20% velocidade máxima.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "pratica",
+          "numero": "08",
+          "titulo": "Como Funciona na Prática",
+          "html": "<ol class=\"rpg-list numbered\"><li>Distribua seus 8 pontos de atributo.</li><li>Escolha até 5 características positivas.</li><li>Escolha até 5 características negativas.</li><li>Some os valores. Positivas custam pontos negativos; negativas dão pontos positivos.</li><li>O total inicial deve ser <strong>0 ou positivo</strong>.</li></ol><div class=\"callout callout-gold\"><h3>Exemplo</h3><p>Atlético (-8) + Afortunado (-4) = -12. Fumante (+4) + Estômago Fraco (+3) + Míope (+2) + Aprendizagem Lenta (+6) = +15. Total: <strong>+3 válido</strong>.</p></div>"
+        },
+        {
+          "id": "caminhos",
+          "numero": "09",
+          "titulo": "Características e Caminhos",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Característica</th><th>Caminho</th><th>Efeito Especial</th></tr></thead><tbody>\n<tr><td>Afortunado</td><td>Roda da Fortuna, Louco</td><td>Rerrolar testes falhos pode ser usado duas vezes por sessão.</td></tr>\n<tr><td>Corajoso</td><td>Imperador, Força</td><td>Imune a medo de criaturas de Sequência 7 ou inferior.</td></tr>\n<tr><td>Claustrofóbico</td><td>Eremita, Lua</td><td>Pânico em espaços fechados é menor: -2 em vez de -4.</td></tr>\n<tr><td>Pacifista</td><td>Enforcado, Estrela</td><td>Converte dano reduzido em +1d4 de cura para aliados próximos.</td></tr>\n<tr><td>Fumante</td><td>Diabo, Morte</td><td>Fumar pode servir como componente em rituais menores.</td></tr>\n<tr><td>Analfabeto</td><td>Mago, Hierofante</td><td>Não aprende por grimórios, mas ganha +2 em Presença para recitar juramentos de memória.</td></tr>\n</tbody></table></div>"
+        },
+        {
+          "id": "aquisicao",
+          "numero": "10",
+          "titulo": "Aquisição Durante o Jogo",
+          "html": "<div class=\"table-wrap\"><table><thead><tr><th>Como Adquirir</th><th>Exemplo</th><th>Efeito</th></tr></thead><tbody><tr><td>Trauma</td><td>Testemunhar a morte de um amigo</td><td>Adquire Covarde permanentemente.</td></tr><tr><td>Corrupção</td><td>5+ pontos</td><td>Adquire uma manifestação física ou mental.</td></tr><tr><td>Treinamento</td><td>Meses treinando luta</td><td>Adquire Forte após arco de treino.</td></tr><tr><td>Ritual</td><td>Pacto com o Diabo</td><td>Adquire um efeito colateral.</td></tr><tr><td>Superação</td><td>Enfrentar medo repetidamente</td><td>Remove uma característica negativa.</td></tr><tr><td>Artefato</td><td>Usar relíquia poderosa</td><td>Adquire característica enquanto usa o item.</td></tr></tbody></table></div>"
+        }
+      ]
+    }
+  ]
+}
